@@ -37,7 +37,7 @@ Ablauf
    2 Zeilen (gestapelt, zweite Zeile "sperrung": "bündig", groesse ca. 15).
    Bei Kreisen/Zahnformen Koordinaten per kleinem node-Skript berechnen statt schätzen.
 4. Rendern:
-     LOGO_WERKZEUG=/tmp/logo-werkzeug npm run logo -- --site sites/<domain> <a.json> <b.json> --aus <scratchpad>/logo
+     LOGO_WERKZEUG=/tmp/logo-werkzeug npm run logo -- --site sites/<ordner> <a.json> <b.json> --aus <scratchpad>/logo
    Ergebnis: je Entwurf logo.svg, logo-zeichen.svg, logo.json und vorschau.png (Kopfzeile
    Desktop/Handy, Favicon 16/32 px, Zeichen auf hell und dunkel).
 5. vorschau.png selbst ansehen (Read). Prüfen: Favicon in 16 px erkennbar, nichts
@@ -47,15 +47,15 @@ Ablauf
    (Bildidee, Schrift, Anordnung). Mehrere Blogs in einer Runde: eine Frage je Blog.
    Wünscht der Nutzer Änderungen („Other“), Entwurf anpassen und erneut zeigen.
 7. Gewählten Entwurf einbauen:
-   - logo.svg und logo-zeichen.svg nach sites/<domain>/src/inhalte/
-   - logo.json als sites/<domain>/src/inhalte/logo-entwurf.json (für spätere Änderungen)
+   - logo.svg und logo-zeichen.svg nach sites/<ordner>/src/inhalte/
+   - logo.json als sites/<ordner>/src/inhalte/logo-entwurf.json (für spätere Änderungen)
    - site.config.json: "logo": { "datei": "logo.svg", "zeichen": "logo-zeichen.svg" }
-8. npm run check -w sites/<domain> und npm run build -w sites/<domain>; die gebaute
+8. npm run check -w sites/<ordner> und npm run build -w sites/<ordner>; die gebaute
    Startseite auf Desktop- und Handybreite ansehen (Screenshot).
 9. Commit auf dem claude/…-Branch („<domain>: Logo“), Pull Request, mergen (squash) wie bei
    Artikeln (CLAUDE.md „Veröffentlichen“), außer der Nutzer will erst prüfen.
 
-Was das Logo im Blog macht (sites/<domain>/src/lib/logo.ts)
+Was das Logo im Blog macht (sites/<ordner>/src/lib/logo.ts)
 - Kopfzeile: logo.svg eingebettet (Link zur Startseite, data-logo), Höhe 2,25 rem / 2,75 rem.
 - Favicon (/favicon.svg): logo-zeichen.svg.
 - /logo.png (512 × 512, Seitenhintergrund): Organization-Logo im JSON-LD und Apple-Touch-Icon.

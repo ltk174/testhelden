@@ -11,13 +11,13 @@ Argumente: $ARGUMENTS (Blog-ID, Standard: alle aktiven Blogs; --nur-lesen = nur 
 nichts in Sheet oder Repository schreiben).
 
 Grundlage: CLAUDE.md, Abschnitte „Regeln aus dem Sheet“ und „Partnernetzwerke (APIs)“.
-Konto-IDs je Blog stehen in sites/<domain>/site.config.json unter "partnernetzwerke".
+Konto-IDs je Blog stehen in sites/<ordner>/site.config.json unter "partnernetzwerke".
 
 1. Laden
    - site.config.json des Blogs: partnernetzwerke.awin.publisherId, partnernetzwerke.financeads.adspaceId.
    - Content-Plan: Tab Anbieter und Tab Partnerprogramme (nur Zeilen dieses Blogs bzw. dessen
      Anbieter-Schlüssel), Tab Keywords (Spalte „Anbieter“, Status) für den Bericht.
-   - sites/<domain>/affiliate/anbieter.json.
+   - sites/<ordner>/affiliate/anbieter.json.
 
 2. Awin (Awin-MCP; ohne publisherId diesen Teil überspringen und im Bericht nennen)
    a. Programm-ID je Anbieter: aus Tab Partnerprogramme, Spalte „Quelle / Stand“, Muster
@@ -94,7 +94,7 @@ Konto-IDs je Blog stehen in sites/<domain>/site.config.json unter "partnernetzwe
      Artikel durch den Namen als Text ersetzen (updatedDate nicht ändern).
    - Artikel mit affiliate: false, deren Vergleichstabelle jetzt Tracking-Links enthält:
      affiliate: true setzen (Prüfskript).
-   - npm run check -w sites/<domain> und npm run build -w sites/<domain>; Fehler beheben.
+   - npm run check -w sites/<ordner> und npm run build -w sites/<ordner>; Fehler beheben.
 
 6. Veröffentlichen (nur wenn sich Dateien geändert haben, nicht bei --nur-lesen)
    - Branch claude/…, Commit „<Name>: Partner-Abgleich <heute>“, Pull Request mit Tabelle

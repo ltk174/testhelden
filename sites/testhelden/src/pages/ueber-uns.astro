@@ -1,0 +1,23 @@
+---
+import AutorBox from '../components/AutorBox.astro';
+import { Content } from '../inhalte/ueber-uns.md';
+import Seite from '../layouts/Seite.astro';
+import { autoren } from '../lib/autor';
+import { site } from '../site';
+---
+
+<!-- Text steht in src/inhalte/ueber-uns.md; die Personen kommen aus site.config.json ("autoren"). -->
+<Seite title="Über uns" description={`Wer hinter ${site.name} steht.`}>
+	<div class="prose eng">
+		<h1>Über uns</h1>
+		<Content />
+		{
+			autoren.length > 0 && (
+				<>
+					<h2 id="autoren">Unsere Autorinnen und Autoren</h2>
+					{autoren.map((a) => <AutorBox autor={a} />)}
+				</>
+			)
+		}
+	</div>
+</Seite>

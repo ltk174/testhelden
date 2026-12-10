@@ -187,9 +187,13 @@ describe('pruefeBlog', () => {
 		assert.match(text, /"preis" muss/);
 	});
 
-	test('amazonTag ist Pflicht und endet auf -21', () => {
+	test('amazonTag ist Pflicht für produkt:-Links und endet auf -21', () => {
 		const { amazonTag, ...ohneTag } = SITE;
-		assert.match(meldungen(pruefeBlog(blog({}, { site: ohneTag }))), /"amazonTag" \(Amazon-Tracking-ID\) fehlt/);
+		assert.doesNotMatch(meldungen(pruefeBlog(blog({}, { site: ohneTag }))), /Tracking-ID/);
+		assert.match(
+			meldungen(pruefeBlog(blog(dreiArtikel({ daten: { affiliate: true }, text: `${LINKS_AB} [Gaskocher](produkt:gaskocher)` }), { site: ohneTag }))),
+			/Amazon-Link ohne Tracking-ID/,
+		);
 		assert.match(meldungen(pruefeBlog(blog({}, { site: { ...SITE, amazonTag: 'Camping_20' } }))), /Tracking-ID "Camping_20" ist ungültig/);
 	});
 

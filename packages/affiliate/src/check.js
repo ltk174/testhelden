@@ -452,6 +452,7 @@ function pruefeArtikel(a, k) {
 			} else if (!istGueltigesDatum(produkt.geprueft)) {
 				k.fehler(`Produkt „${schluessel}“ hat kein Prüfdatum (geprueft) in affiliate/produkte.json.`, zeile(knoten));
 			}
+			if (!k.site?.amazonTag) k.fehler('Amazon-Link ohne Tracking-ID: "amazonTag" in site.config.json eintragen.', zeile(knoten));
 			const merker = `${abschnitt}:produkt:${schluessel}`;
 			if (anbieterJeAbschnitt.has(merker)) k.fehler(`Produkt „${schluessel}“ ist in diesem Abschnitt mehrfach verlinkt (höchstens 1 Link je Produkt und Abschnitt).`, zeile(knoten));
 			anbieterJeAbschnitt.add(merker);

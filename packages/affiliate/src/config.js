@@ -61,7 +61,8 @@ import path from 'node:path';
  * @property {Farben} farben
  * @property {Betreiber} betreiber
  * @property {{ anbieter: string, sitz: string }} hosting
- * @property {string} amazonTag     Amazon-Tracking-ID, endet auf -21 (eigene ID dieses Blogs, legt der Nutzer fest)
+ * @property {string} [amazonTag]   Amazon-Tracking-ID, endet auf -21 (eigene ID dieses Blogs, legt der Nutzer fest;
+ *                                  Pflicht, sobald ein Artikel produkt:-Links enthält)
  * @property {{ awin?: { publisherId?: number | string }, financeads?: { adspaceId?: string } }} [partnernetzwerke]
  * @property {{ ordnerId?: string, vorlageId?: string }} [canva]  Canva-Ordner und Titelbild-Vorlage des Blogs
  * @property {Record<string, Autor>} [autoren]  Pflicht, sobald der Blog Artikel hat (Prüfskript)
@@ -179,9 +180,8 @@ export function pruefeSiteConfig(c) {
 	if (c.anrede !== 'du' && c.anrede !== 'Sie') {
 		fehler.push(`Feld "anrede" muss "du" oder "Sie" sein (ist: ${JSON.stringify(c.anrede)}).`);
 	}
-	if (!istText(c.amazonTag)) {
-		fehler.push('Feld "amazonTag" (Amazon-Tracking-ID) fehlt.');
-	} else if (!TAG_MUSTER.test(/** @type {string} */ (c.amazonTag))) {
+	// Ohne Tracking-ID baut der Blog keine Amazon-Links (Prüfskript: Fehler bei produkt:-Links).
+	if (c.amazonTag !== undefined && (!istText(c.amazonTag) || !TAG_MUSTER.test(/** @type {string} */ (c.amazonTag)))) {
 		fehler.push(`Tracking-ID "${c.amazonTag}" ist ungültig: nur Kleinbuchstaben, Ziffern und Bindestriche, Ende auf "-21".`);
 	}
 	if (c.autor !== undefined) {

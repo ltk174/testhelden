@@ -11,7 +11,7 @@ export const PRODUKT_PRAEFIX = 'produkt:';
 /**
  * @typedef {object} Optionen
  * @property {import('./config.js').Produkte} produkte  Inhalt von affiliate/produkte.json
- * @property {string} tag                               Amazon-Tracking-ID aus site.config.json
+ * @property {string} [tag]                              Amazon-Tracking-ID aus site.config.json
  */
 
 /**
@@ -19,8 +19,8 @@ export const PRODUKT_PRAEFIX = 'produkt:';
  */
 export default function remarkProduktLinks(optionen) {
 	const { produkte, tag } = optionen ?? {};
-	if (!produkte || !tag) {
-		throw new Error('remarkProduktLinks braucht die Optionen { produkte, tag }.');
+	if (!produkte) {
+		throw new Error('remarkProduktLinks braucht die Option { produkte }.');
 	}
 
 	/**
@@ -46,6 +46,9 @@ export default function remarkProduktLinks(optionen) {
 				);
 			}
 
+			if (!tag) {
+				datei.fail('Amazon-Tracking-ID fehlt: "amazonTag" in site.config.json eintragen (eigene ID des Blogs).', knoten);
+			}
 			knoten.url = amazonLink(produkt.asin, tag);
 			knoten.title = null;
 			knoten.data = {

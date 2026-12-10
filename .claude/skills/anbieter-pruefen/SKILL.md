@@ -26,7 +26,7 @@ deren „Geprüft am“ älter als 90 Tage ist oder die das Prüfskript als vera
 3. Nur die Spalten H bis N und P beschreiben. „Partnerschaft“ und „Tracking-Link“ setzt
    der Nutzer oder /partner-abgleich, „Freigegeben“ nur der Nutzer (Ausnahme: neue Zeilen,
    die Claude anlegt, mit Freigegeben „nein“ und Partnerschaft „nicht beantragt“).
-4. Übernahme nach sites/<domain>/affiliate/anbieter.json für alle Anbieter des Blogs mit
+4. Übernahme nach sites/<ordner>/affiliate/anbieter.json für alle Anbieter des Blogs mit
    Freigegeben = ja und vollständigen Angaben (Quelle, Geprüft am, Kategorien):
    - "kategorien": aus Tab Kategorien (Schlüssel, Name, Merkmale als Liste).
    - Anbieter-Schlüssel = Spalte A; name, netzwerk, quelle, kategorien (Liste),
@@ -35,7 +35,7 @@ deren „Geprüft am“ älter als 90 Tage ist oder die das Prüfskript als vera
    - "link" nur, wenn Partnerschaft = aktiv und ein Tracking-Link eingetragen ist.
      Anbieter ohne Link erscheinen in Tabellen ohne Link und dürfen nicht mit anbieter:
      verlinkt werden (Prüfskript).
-   Danach npm run check -w sites/<domain>.
+   Danach npm run check -w sites/<ordner>.
 5. Bericht: Tabelle Anbieter, Preis alt → neu, geänderte Merkmale, Quelle, Hinweis.
    Preisänderungen über 20 % oder entfallene Tarife ausdrücklich nennen: betroffene
    Artikel (Tab Keywords, Spalte „Anbieter“) für /artikel-aktualisieren vormerken (Notiz).

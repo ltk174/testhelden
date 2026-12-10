@@ -15,8 +15,8 @@ nach Artikeltyp, Teil C; --vergleichsgrafik gilt als --grafik).
 Grundregeln
 - Nur eigene Bilder aus Canva (Canva-Bibliothek, eigene Uploads des Nutzers). NIE
   Anbieter- oder Herstellerfotos, Screenshots fremder Software, fremde Logos, Preise, Siegel, "Testsieger"-Plaketten.
-- Format immer 1200 x 630 px, Export JPG. Ablage: sites/<domain>/src/content/blog/bilder/<slug>.jpg
-- Stil: Abschnitt "Bildstil" in sites/<domain>/STIL.md und Farben aus site.config.json.
+- Format immer 1200 x 630 px, Export JPG. Ablage: sites/<ordner>/src/content/blog/bilder/<slug>.jpg
+- Stil: Abschnitt "Bildstil" in sites/<ordner>/STIL.md und Farben aus site.config.json.
 - Canva-Designs gehören in den Canva-Ordner des Blogs (site.config.json canva.ordnerId).
 - Vorhandene Canva-Designs nicht überschreiben; für jedes Bild ein neues Design.
 
@@ -48,7 +48,7 @@ B. Titelbild je Artikel
    Job abwarten, Design in den Blog-Ordner verschieben, Titel "<slug> – Titelbild".
 3. get-export-formats prüfen, dann export-design: type jpg, width 1200,
    height 630, quality 85. Datei herunterladen:
-   curl -sSfL "<download-url>" -o sites/<domain>/src/content/blog/bilder/<slug>.jpg
+   curl -sSfL "<download-url>" -o sites/<ordner>/src/content/blog/bilder/<slug>.jpg
 4. Bild mit dem Read-Werkzeug ansehen: Titel richtig geschrieben und lesbar,
    keine fremden Logos/Marken, keine Preise, passt zum Stil. Sonst Schritt 2 mit
    präziserem Brief wiederholen (höchstens 3 Versuche, dann Status "Fehler"
@@ -57,7 +57,7 @@ B. Titelbild je Artikel
    heroImage: './bilder/<slug>.jpg'
    heroAlt: '<was auf dem Bild zu sehen ist, mit Bezug zum Thema, max. 125 Zeichen>'
    (Alt-Text beschreibt das Bild, keine Keyword-Liste, nicht nur der Titel.)
-6. npm run check -w sites/<domain> (prüft Datei, Format 1200 x 630 und Alt-Text).
+6. npm run check -w sites/<ordner> (prüft Datei, Format 1200 x 630 und Alt-Text).
 
 C. Grafik im Text (--grafik; Pflicht für jeden Artikel, das Prüfskript bricht sonst ab)
 Artikeltyp aus dem Content-Plan (Tab Keywords, Spalte Artikeltyp):
@@ -89,6 +89,6 @@ Artikeltyp aus dem Content-Plan (Tab Keywords, Spalte Artikeltyp):
    Der Alt-Text beschreibt den Inhalt (z. B. "Schaubild: Begrenzungskabel mit
    30 cm Abstand zur Rasenkante"), keine Keyword-Liste. Alles Wichtige aus der
    Grafik steht zusätzlich im Text.
-4. npm run check -w sites/<domain>.
+4. npm run check -w sites/<ordner>.
 
 D. Bericht: je Artikel Bildtitel, Canva-Links (Titelbild und Grafik), Dateien, offene Punkte.

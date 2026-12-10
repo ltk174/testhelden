@@ -12,8 +12,11 @@ wenn der Nutzer es ausdrücklich verlangt; "schreibe die Artikel" heißt veröff
 
 1. Auswahl im Tab Keywords: Status "Freigegeben", Blog aktiv, sortiert nach
    Priorität, dann Wert (Score × CPC). Überspringen: Vergleich und Alternativen mit
-   weniger als 3 freigegebenen Anbietern, X vs. Y mit weniger als 2 (Status
-   "Wartet auf Anbieter"; freigegeben heißt Tab Anbieter „Freigegeben“ = ja);
+   weniger als 3 freigegebenen Produkten bzw. Anbietern, X vs. Y mit weniger als 2
+   (Status "Wartet auf Anbieter"; freigegeben heißt Tab Produkte „Geprüft“ = ja bzw.
+   Tab Anbieter „Freigegeben“ = ja); Zeilen ohne Autor (Spalte P leer und kein
+   passender Autor im Tab Autoren: Notiz „Autor fehlt: <Bereich>“, nie einen erfinden);
+   Blog nicht „Aktiv“ oder Domain im Tab Blogs leer (dann nur mit --review bzw. als Entwurf);
    Blogs, deren Taktgrenze (veröffentlichte Artikel der letzten 7 Tage,
    "Max. Artikel/Woche") erreicht ist.
 2. Ausgewählte Zeilen sofort auf "In Arbeit" setzen.
@@ -21,15 +24,21 @@ wenn der Nutzer es ausdrücklich verlangt; "schreibe die Artikel" heißt veröff
    a. site.config.json und STIL.md des Blogs lesen.
    b. Duplikat-Check gegen die vorhandenen Artikel des Blogs.
    c. Recherche: WebSearch/WebFetch, mind. 5 verlässliche Quellen.
-   d. Anbieter aus Spalte „Anbieter (Schlüssel)“ mit .claude/skills/anbieter-pruefen/SKILL.md
+   d. Amazon-Produkte: freigegebene Zeilen im Tab Produkte zu dieser Keyword-ID mit
+      .claude/skills/produkte-pruefen/SKILL.md prüfen (API-Check) und nach
+      affiliate/produkte.json übernehmen; verlinken nur mit [Name](produkt:schluessel).
+      Anbieter aus Spalte „Produkte / Anbieter“ mit .claude/skills/anbieter-pruefen/SKILL.md
       prüfen, wenn „Geprüft am“ älter als 30 Tage ist, und in affiliate/anbieter.json
       übernehmen. Verlinken (anbieter:) nur Anbieter mit Tracking-Link; Anbieter ohne
       Partnerprogramm erscheinen in der Vergleichstabelle ohne Link und im Text ohne Link.
    e. Artikel schreiben nach CLAUDE.md und STIL.md, Datei
-      sites/<domain>/src/content/blog/<slug>.md. Slug aus dem Haupt-Keyword
+      sites/<ordner>/src/content/blog/<slug>.md. Slug aus dem Haupt-Keyword
       (Kleinbuchstaben, Bindestriche, Umlaute ausgeschrieben).
-      Vergleichstabelle immer über [Vergleich](vergleich:<kategorie>?anbieter=a,b,c) in
-      einem eigenen Absatz, nie als handgeschriebene Tabelle mit Preisen.
+      Frontmatter autor = Schlüssel aus Spalte P. „Test“-Keywords: fremde Tests auswerten
+      (Quelle, Testdatum), nie eigene Tests behaupten.
+      Vergleichstabelle für Anbieter immer über [Vergleich](vergleich:<kategorie>?anbieter=a,b,c)
+      in einem eigenen Absatz; für Amazon-Produkte als Markdown-Tabelle mit Merkmalen laut
+      Quelle. Nie Preise in Tabellen oder Text.
       Praxis-Notiz: Absatz mit "Praxis:" aus der Spalte Notiz wörtlich als
       "> **Aus der Praxis:** …" einbauen (Regeln in CLAUDE.md). Fehlt er: Artikel
       trotzdem schreiben, in der Notiz "Praxis-Notiz fehlt" ergänzen.
@@ -40,7 +49,7 @@ wenn der Nutzer es ausdrücklich verlangt; "schreibe die Artikel" heißt veröff
    f. Titelbild nach .claude/skills/titelbild/SKILL.md (Teil B) erstellen und
       einbinden, dazu die Grafik im Text nach Artikeltyp (Teil C: Vergleichsgrafik,
       Schaubild oder Steckbrief). Fehlt die Canva-Vorlage des Blogs, zuerst Teil A.
-   g. npm run check -w sites/<domain> und npm run build -w sites/<domain>;
+   g. npm run check -w sites/<ordner> und npm run build -w sites/<ordner>;
       Fehler beheben, max. 3 Versuche, sonst Status "Fehler" mit Grund.
 4. Alle Artikel samt Bildern auf einem Branch committen, Pull Request erstellen.
    Im PR je Artikel eine FAKTENCHECK-LISTE (Behauptung + Quelle-Link) und die

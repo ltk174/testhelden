@@ -50,5 +50,10 @@ test('Referenz-Links mit produkt: brechen ab', async () => {
 });
 
 test('ohne Optionen gibt es einen klaren Fehler', () => {
-	assert.throws(() => remarkProduktLinks(/** @type {any} */ (undefined)), /produkte, tag/);
+	assert.throws(() => remarkProduktLinks(/** @type {any} */ (undefined)), /Option \{ produkte \}/);
+});
+
+test('ohne Tracking-ID scheitert ein produkt:-Link, Text ohne Link geht durch', async () => {
+	await assert.rejects(rendere('[Gaskocher](produkt:gaskocher-2-flammig)', ''), /Amazon-Tracking-ID fehlt/);
+	assert.match(await rendere('Nur Text.', ''), /Nur Text/);
 });

@@ -40,7 +40,7 @@ mergen, Status "Review" wie bei naechste-artikel).
       Fehlt die Grafik im Text oder stimmen ihre Angaben nicht mehr: neu nach
       Teil C derselben Datei (Vergleichsgrafik, Schaubild oder Steckbrief).
       Slug und URL nie ändern. updatedDate = heute.
-   f. npm run check -w sites/<domain> und npm run build -w sites/<domain>;
+   f. npm run check -w sites/<ordner> und npm run build -w sites/<ordner>;
       Fehler beheben, max. 3 Versuche, sonst Notiz mit Grund und Artikel auslassen.
 5. Alle Änderungen auf einem Branch committen, Pull Request erstellen, je Artikel
    eine FAKTENCHECK-LISTE (geänderte Behauptung + Quelle-Link) und kurz, was

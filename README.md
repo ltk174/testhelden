@@ -1,18 +1,21 @@
-# partner-blogs
+# testhelden
 
-Monorepo für Blogs mit Partnerprogrammen (Awin, financeAds), z. B. KMU-Wissen. Astro, npm workspaces.
-Arbeitsregeln und Befehle: [CLAUDE.md](CLAUDE.md). Getrennt vom Amazon-Repository `affiliate-blogs`.
+Monorepo für den Verbraucher-Blog Testhelden: Produkte über Amazon, Verträge und Dienstleistungen über Awin und
+financeAds. Astro, npm workspaces. Arbeitsregeln und Befehle: [CLAUDE.md](CLAUDE.md).
+Content-Plan: Google Sheet „Content-Plan Testhelden“ (Link in CLAUDE.md).
 
 - `packages/affiliate/`: gemeinsames Affiliate-System
+  - `[Name](produkt:schluessel)`: Amazon-Link mit Tracking-ID aus `affiliate/produkte.json`
   - `[Name](anbieter:schluessel)`: Tracking-Link aus `affiliate/anbieter.json`
   - `[Vergleich](vergleich:kategorie)`: Vergleichstabelle mit Preis, Merkmalen und Stand-Datum
-  - `HinweisBox` (Werbehinweis), Prüfskript `affiliate-check`
+  - `HinweisBox` (Werbehinweis mit Amazon-Pflichtsatz), Prüfskript `affiliate-check`, strukturierte Daten
 - `sites/vorlage/`: Ausgangspunkt für neue Blogs
-- `sites/kmu-wissen.de/`: KMU-Wissen
-- `.claude/skills/`: keywords, naechste-artikel, anbieter-pruefen, artikel-aktualisieren, freigeben, titelbild, logo
+- `sites/testhelden/`: Testhelden (mehrere Autoren, Profilseiten unter `/autoren/<schluessel>/`)
+- `.claude/skills/`: keywords, naechste-artikel, produkte-pruefen, anbieter-pruefen, partner-abgleich,
+  artikel-aktualisieren, freigeben, titelbild, logo
 
 ```bash
 npm install
 npm test
-npm run build -w sites/kmu-wissen.de
+npm run build -w sites/testhelden
 ```

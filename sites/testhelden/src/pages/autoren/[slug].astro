@@ -1,0 +1,27 @@
+---
+// Profilseite je Person (ProfilePage mit Person) und ihre Artikel.
+import { profilSchema } from '@blogs/affiliate/schema';
+import ArtikelListe from '../../components/ArtikelListe.astro';
+import AutorBox from '../../components/AutorBox.astro';
+import Seite from '../../layouts/Seite.astro';
+import { alleArtikel } from '../../lib/artikel';
+import { type AutorMitBild, autorBildUrl, autoren } from '../../lib/autor';
+import { site } from '../../site';
+
+export function getStaticPaths() {
+	return autoren.map((autor) => ({ params: { slug: autor.schluessel }, props: { autor } }));
+}
+
+const { autor } = Astro.props as { autor: AutorMitBild };
+const artikel = (await alleArtikel()).filter((a) => a.data.autor === autor.schluessel);
+const jsonLd = profilSchema(site, autor.schluessel, await autorBildUrl(autor));
+---
+
+<Seite title={autor.name} description={`${autor.name} schreibt für ${site.name}.`} jsonLd={jsonLd}>
+	<div class="prose eng">
+		<h1>{autor.name}</h1>
+		<AutorBox autor={autor} profil />
+		{artikel.length > 0 && <h2>Artikel von {autor.name}</h2>}
+	</div>
+	{artikel.length > 0 && <ArtikelListe artikel={artikel} />}
+</Seite>
