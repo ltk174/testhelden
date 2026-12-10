@@ -126,7 +126,8 @@ Regeln aus dem Sheet:
   dahin bleibt das Keyword „Freigegeben“ mit Notiz „Autor fehlt: <Bereich>“ liegen.
 - Vorhandene Autoren stammen aus `affiliate-blogs` (Andreas Beyer, Timon Berger, Alexander Meissner,
   Christian Tietze; Lena Bergmann und Jonas Winter derzeit ohne Thema) und KMU-Wissen (Lars-Timon Kohrt). Ihre
-  Profiltexte sind unverändert übernommen; Änderungen nur nach Freigabe durch den Nutzer.
+  Profiltexte sind auf die Themen von Testhelden zugeschnitten (Wunsch des Nutzers) und nennen die anderen Blogs
+  nicht. Keine erfundenen Erfahrungen oder eigenen Tests in Profilen; Änderungen nur nach Freigabe durch den Nutzer.
 - Ich- oder Wir-Erfahrungen eines Autors nur in der Praxis-Notiz (siehe unten).
 
 ## Keyword-Kriterien

@@ -18,8 +18,8 @@
     "sitz": "USA"
   },
   "canva": {
-    "ordnerId": "",
-    "vorlageId": ""
+    "ordnerId": "FAHdThHNBhQ",
+    "vorlageId": "DAHdTkqyV5A"
   },
   "partnernetzwerke": {
     "awin": {
@@ -33,7 +33,7 @@
     "andreas-beyer": {
       "name": "Andreas Beyer",
       "foto": "andreas-beyer.jpg",
-      "beschreibung": "Andreas beschäftigt sich mit Elektrowerkzeugen, Werkstattausstattung und praktischen Lösungen für Heimwerker. Im Werkzeug-Ratgeber bereitet er technische Details, Produktvergleiche und Anwendungstipps verständlich auf. Sein Fokus liegt darauf, welches Werkzeug zum jeweiligen Projekt passt, welche Funktionen wirklich helfen und wann sich eine höhere Investition lohnt.",
+      "beschreibung": "Andreas Beyer beschäftigt sich mit Technik für Haus und Auto: smarte Türschlösser, Videotürklingeln, Starthilfe-Powerbanks und praktisches Zubehör. Bei Testhelden bereitet er technische Details, Testergebnisse und Herstellerangaben verständlich auf. Sein Fokus liegt darauf, welches Gerät zur eigenen Situation passt, welche Funktionen im Alltag wirklich helfen und wann sich eine höhere Investition lohnt.",
       "themen": [
         "Smart Home",
         "Sicherheit",
@@ -43,17 +43,18 @@
     "timon-berger": {
       "name": "Timon Berger",
       "foto": "timon-berger.jpg",
-      "beschreibung": "Timon begeistert sich für smarte Gartentechnik und hat bereits mehrere Mähroboter selbst getestet. Im Mähroboter-Magazin verbindet er seine praktischen Erfahrungen mit gründlicher Recherche und verständlichen Vergleichen. Sein Augenmerk liegt darauf, welche Geräte zum jeweiligen Garten passen, zuverlässig arbeiten und im Alltag wenig Aufwand machen.",
+      "beschreibung": "Timon Berger begeistert sich für Gartentechnik und Kochen im Freien. Bei Testhelden schreibt er über Poolroboter, Pizzaöfen, Pelletgrills, Dutch Oven und Hochbeete und verbindet gründliche Recherche mit verständlichen Vergleichen. Sein Augenmerk liegt darauf, welche Geräte zum jeweiligen Garten passen, zuverlässig arbeiten und im Alltag wenig Aufwand machen.",
       "themen": [
         "Garten",
         "Grill",
-        "Pool"
+        "Pool",
+        "Outdoor-Kochen"
       ]
     },
     "alexander-meissner": {
       "name": "Alexander Meissner",
       "foto": "alexander-meissner.jpg",
-      "beschreibung": "Alexander Meissner beschäftigt sich mit Kraft- und Ausdauertraining für zu Hause. Im Homegym-Magazin recherchiert und vergleicht er Fitnessgeräte und erklärt verständlich, worauf es bei Ausstattung, Platzbedarf und Bedienung ankommt. Sein Fokus liegt auf Lösungen, die zum persönlichen Trainingsziel, zum verfügbaren Raum und zum Budget passen.",
+      "beschreibung": "Alexander Meissner beschäftigt sich mit Training und Regeneration zu Hause. Bei Testhelden vergleicht er Massagegeräte für Nacken, Rücken und Füße und erklärt verständlich, worauf es bei Anwendung, Intensität und Bedienung ankommt. Sein Fokus liegt auf Geräten, die zum persönlichen Bedarf, zum Alltag und zum Budget passen.",
       "themen": [
         "Massage",
         "Regeneration"
@@ -62,7 +63,7 @@
     "christian-tietze": {
       "name": "Christian Tietze",
       "foto": "christian-tietze.jpg",
-      "beschreibung": "Christian Tietze erklärt, wie sich Strom zu Hause sinnvoll erzeugen, speichern und nutzen lässt. Im Heimenergie-Ratgeber schreibt er über Balkonkraftwerke, Photovoltaik, Stromspeicher und E-Mobilität. Sein Fokus liegt auf verständlichen Erklärungen, nachvollziehbaren Kostenvergleichen und praktischen Entscheidungshilfen.",
+      "beschreibung": "Christian Tietze erklärt, wie sich Energie zu Hause sinnvoll nutzen lässt. Bei Testhelden schreibt er über Heizdecken, Wärmeunterbetten und andere Geräte, die gezielt Wärme liefern, statt den ganzen Raum zu heizen. Sein Fokus liegt auf verständlichen Erklärungen, nachvollziehbaren Stromkostenrechnungen und praktischen Entscheidungshilfen.",
       "themen": [
         "Wärme",
         "Heizdecken"
@@ -71,7 +72,7 @@
     "lars-timon-kohrt": {
       "name": "Lars-Timon Kohrt",
       "foto": "lars-timon-kohrt.png",
-      "beschreibung": "Lars-Timon Kohrt ist seit 2023 CFO einer steirischen Unternehmensgruppe und verantwortet dort Finanzen, Steuern und Finanzierung. Davor lagen über elf Jahre im Beteiligungs- und Immobilienmanagement einer großen österreichischen Finanzholding, den Einstieg bildete die Wirtschaftsprüfung. Für KMU-Wissen prüft der Finanzexperte jeden Artikel fachlich, mit dem Blick aus der täglichen Praxis.",
+      "beschreibung": "Lars-Timon Kohrt ist seit 2023 CFO einer steirischen Unternehmensgruppe und verantwortet dort Finanzen, Steuern und Finanzierung. Davor lagen über elf Jahre im Beteiligungs- und Immobilienmanagement einer großen österreichischen Finanzholding, den Einstieg bildete die Wirtschaftsprüfung. Bei Testhelden schreibt er über Versicherungen für Privatpersonen, von der Hundehaftpflicht bis zur Zahnzusatzversicherung, und rechnet nach, welcher Schutz sich lohnt.",
       "themen": [
         "Versicherungen",
         "Finanzen"
