@@ -1,0 +1,29 @@
+{
+  "kategorien": {
+    "beispiel": { "name": "Beispielkategorie", "merkmale": ["Merkmal A", "Testphase"] }
+  },
+  "anbieter": {
+    "beispiel-a": {
+      "name": "Beispiel A",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=1&awinaffid=1",
+      "geprueft": "2026-12-07",
+      "quelle": "https://example.org/preise/",
+      "kategorien": ["beispiel"],
+      "preis": { "ab": 9.9, "einheit": "Monat", "hinweis": "zzgl. USt." },
+      "geeignetFuer": "Selbstständige",
+      "merkmale": { "Merkmal A": true, "Testphase": "30 Tage" }
+    },
+    "beispiel-b": {
+      "name": "Beispiel B",
+      "netzwerk": "financeads",
+      "link": "https://www.financeads.net/tc.php?t=1",
+      "geprueft": "2026-12-07",
+      "quelle": "https://example.org/b/preise/",
+      "kategorien": ["beispiel"],
+      "preis": { "ab": 0, "einheit": "Monat" },
+      "geeignetFuer": "Gründer",
+      "merkmale": { "Merkmal A": false, "Testphase": "14 Tage" }
+    }
+  }
+}

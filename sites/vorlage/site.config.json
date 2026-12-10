@@ -1,0 +1,36 @@
+{
+  "blogId": "vorlage",
+  "name": "Vorlage-Blog",
+  "domain": "example.com",
+  "sprache": "de-DE",
+  "beschreibung": "Ausgangspunkt für Testhelden: Produkte (Amazon) und Verträge (Awin, financeAds). Diese Beschreibung erscheint auf der Startseite, in der Meta-Description und im RSS-Feed.",
+  "anrede": "Sie",
+  "amazonTag": "vorlage-21",
+  "farben": {
+    "primaer": "#1d4ed8",
+    "akzent": "#d97706",
+    "hintergrund": "#ffffff",
+    "text": "#1f2937",
+    "flaeche": "#f3f4f6"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "",
+    "vorlageId": ""
+  },
+  "logo": {
+    "datei": "logo.svg",
+    "zeichen": "logo-zeichen.svg"
+  },
+  "partnernetzwerke": {
+    "awin": {
+      "publisherId": ""
+    },
+    "financeads": {
+      "adspaceId": ""
+    }
+  }
+}
