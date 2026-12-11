@@ -1,6 +1,6 @@
-# Testhelden: Arbeitsregeln
+# Tester-Helden: Arbeitsregeln
 
-Ein Repository für den Verbraucher-Blog **Testhelden**: Produkte und Dienstleistungen für Privatpersonen in Deutschland.
+Ein Repository für den Verbraucher-Blog **Tester-Helden** (tester-helden.de): Produkte und Dienstleistungen für Privatpersonen in Deutschland.
 Geld verdient der Blog auf zwei Wegen, oft im selben Artikel:
 
 - **Amazon** (Produkte, `produkt:`-Links, Tracking-ID `amazonTag`)
@@ -20,7 +20,7 @@ betreiber.json                    Betreiberangaben für Impressum/Datenschutz (z
 packages/affiliate/               Remark-Plugins für produkt:-, anbieter:-Links und vergleich:-Tabellen, HinweisBox,
                                   Prüfskript (affiliate-check), strukturierte Daten
 sites/vorlage/                    Ausgangspunkt für neue Blogs (nicht veröffentlichen)
-sites/testhelden/                 der Blog Testhelden (Ordner unabhängig von der Domain)
+sites/testhelden/                 der Blog Tester-Helden (Ordner und Blog-ID bleiben „testhelden“)
   site.config.json                blogId, Name, Domain, Sprache, Anrede, amazonTag, Farben, Hosting,
                                   canva (ordnerId, vorlageId), autoren, logo (datei, zeichen),
                                   partnernetzwerke (awin.publisherId, financeads.adspaceId)
@@ -126,7 +126,7 @@ Regeln aus dem Sheet:
   dahin bleibt das Keyword „Freigegeben“ mit Notiz „Autor fehlt: <Bereich>“ liegen.
 - Vorhandene Autoren stammen aus `affiliate-blogs` (Andreas Beyer, Timon Berger, Alexander Meissner,
   Christian Tietze; Lena Bergmann und Jonas Winter derzeit ohne Thema) und KMU-Wissen (Lars-Timon Kohrt). Ihre
-  Profiltexte sind auf die Themen von Testhelden zugeschnitten (Wunsch des Nutzers) und nennen die anderen Blogs
+  Profiltexte sind auf die Themen von Tester-Helden zugeschnitten (Wunsch des Nutzers) und nennen die anderen Blogs
   nicht. Keine erfundenen Erfahrungen oder eigenen Tests in Profilen; Änderungen nur nach Freigabe durch den Nutzer.
 - Ich- oder Wir-Erfahrungen eines Autors nur in der Praxis-Notiz (siehe unten).
 
@@ -149,7 +149,7 @@ Regeln aus dem Sheet:
 
 ## Schreiben
 
-- Sprache laut `site.config.json`, Anrede laut `anrede` (Testhelden: du), Ton laut `STIL.md`. Keine Floskeln.
+- Sprache laut `site.config.json`, Anrede laut `anrede` (Tester-Helden: du), Ton laut `STIL.md`. Keine Floskeln.
 - 1.200 bis 2.000 Wörter. Die Einleitung beantwortet die Suchfrage in 3 Sätzen.
 - **„Test“-Keywords:** Wir testen nicht selbst. Artikel werten Tests von Stiftung Warentest, ÖKO-TEST und
   Fachmagazinen aus (mit Link und Testdatum) und vergleichen Herstellerangaben. Titel wie „Slow Juicer Test:
@@ -231,9 +231,9 @@ Regeln aus dem Sheet:
   (Behauptung + Quelle-Link), bei Vergleichen auch die geprüften Preis- bzw. Produktseiten.
 - **Automatisch veröffentlichen:** nach bestandener Prüfung Pull Request erstellen, sofort mergen (squash) und im
   Content-Plan als „Veröffentlicht“ eintragen; „Review“ nur, wenn der Nutzer `--review` bzw. „nur zur Prüfung“ verlangt.
-- **Solange die Domain nicht feststeht** (Tab Blogs „Domain“ leer, `site.config.json` hat den Platzhalter
-  `testhelden.de`) und der Blog nicht „Aktiv“ ist: Artikel nicht veröffentlichen, sondern als Entwurf
-  (`draft: true`) bzw. mit Status „Review“ ablegen und nachfragen.
+- Domain: **tester-helden.de** (Entscheidung des Nutzers vom 11.12.2026, Name „Tester-Helden“). Ist der Blog im Tab
+  Blogs nicht „Aktiv“ oder die Domain dort leer: Artikel nicht veröffentlichen, sondern als Entwurf (`draft: true`)
+  bzw. mit Status „Review“ ablegen und nachfragen.
 - Änderungen in `packages/` lösen Builds aller Blogs aus.
 
 ## Prüfskript (`npm run check`)
@@ -286,11 +286,11 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
   `marketplace`, `partnerTag` (Tracking-ID), `itemIdType: ASIN`. Ergebnis nur für API-Check, Titel laut Amazon,
   API-Check am und die Amazon-Kategorie (Provision); Preise, Bewertungen und Bilder aus der API nie verwenden.
 - **Awin:** Awin-MCP-Connector. Publisher-ID in `site.config.json` `partnernetzwerke.awin.publisherId` (derzeit
-  3181080, die Werbefläche von KMU-Wissen; Testhelden muss der Nutzer in Awin als Website hinzufügen). Lesen:
+  3181080, die Werbefläche von KMU-Wissen; tester-helden.de muss der Nutzer in Awin als Website hinzufügen). Lesen:
   Partnerschaften, Programmbedingungen, EPC; Schreiben nur `awin_create_links` (ohne `shorten`). Programme beantragt
   der Nutzer im Awin-Login.
 - **financeAds:** Affiliate-API `https://api.financeads.net` (Anmeldung über die Umgebung, nie Schlüssel im Chat, Sheet
-  oder Repository). Jeder Aufruf braucht `adspace` (`partnernetzwerke.financeads.adspaceId`; für Testhelden noch leer,
+  oder Repository). Jeder Aufruf braucht `adspace` (`partnernetzwerke.financeads.adspaceId`; für Tester-Helden noch leer,
   der Nutzer legt eine Werbefläche an). In `curl` `-g` setzen (eckige Klammern in Parametern). Genutzt werden
   `GET /api/v1/affiliate/programs/partnerships?adspace=…&partnership[status]=ALL&iso_country2=de` und
   `GET /api/v1/affiliate/program/{program_id}/advertisingmaterials?adspace=…&subid=<blogId>`. Vergleichsrechner-Endpunkte

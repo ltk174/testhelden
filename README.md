@@ -1,6 +1,6 @@
 # testhelden
 
-Monorepo für den Verbraucher-Blog Testhelden: Produkte über Amazon, Verträge und Dienstleistungen über Awin und
+Monorepo für den Verbraucher-Blog Tester-Helden (tester-helden.de): Produkte über Amazon, Verträge und Dienstleistungen über Awin und
 financeAds. Astro, npm workspaces. Arbeitsregeln und Befehle: [CLAUDE.md](CLAUDE.md).
 Content-Plan: Google Sheet „Content-Plan Testhelden“ (Link in CLAUDE.md).
 
@@ -10,7 +10,7 @@ Content-Plan: Google Sheet „Content-Plan Testhelden“ (Link in CLAUDE.md).
   - `[Vergleich](vergleich:kategorie)`: Vergleichstabelle mit Preis, Merkmalen und Stand-Datum
   - `HinweisBox` (Werbehinweis mit Amazon-Pflichtsatz), Prüfskript `affiliate-check`, strukturierte Daten
 - `sites/vorlage/`: Ausgangspunkt für neue Blogs
-- `sites/testhelden/`: Testhelden (mehrere Autoren, Profilseiten unter `/autoren/<schluessel>/`)
+- `sites/testhelden/`: Tester-Helden (mehrere Autoren, Profilseiten unter `/autoren/<schluessel>/`)
 - `.claude/skills/`: keywords, naechste-artikel, produkte-pruefen, anbieter-pruefen, partner-abgleich,
   artikel-aktualisieren, freigeben, titelbild, logo
 

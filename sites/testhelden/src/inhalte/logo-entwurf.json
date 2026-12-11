@@ -1,0 +1,23 @@
+{
+  "name": "Lupe mit Haken",
+  "zeichen": "<rect width=\"64\" height=\"64\" rx=\"14\" fill=\"{primaer}\"/><circle cx=\"27\" cy=\"27\" r=\"14\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"6\"/><path d=\"M37.5 37.5 L50 50\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M20.5 27.5 L25.5 32.5 L33.5 22.5\" fill=\"none\" stroke=\"{akzent}\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>",
+  "zeilen": [
+    {
+      "groesse": 30,
+      "teile": [
+        {
+          "text": "Tester-",
+          "schrift": "archivo",
+          "schnitt": 800,
+          "farbe": "text"
+        },
+        {
+          "text": "Helden",
+          "schrift": "archivo",
+          "schnitt": 800,
+          "farbe": "primaer"
+        }
+      ]
+    }
+  ]
+}

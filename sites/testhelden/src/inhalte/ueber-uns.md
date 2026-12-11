@@ -1,6 +1,6 @@
 ## Wer hinter diesem Blog steht
 
-Testhelden ist ein Ratgeber-Blog für Produkte und Verträge aus dem Alltag: Küche und Haushalt, Garten,
+Tester-Helden ist ein Ratgeber-Blog für Produkte und Verträge aus dem Alltag: Küche und Haushalt, Garten,
 Schlaf, Haustiere, Smart Home und private Versicherungen. Wer für den Inhalt verantwortlich ist, steht im
 [Impressum](/impressum/).
 
