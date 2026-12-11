@@ -1,0 +1,51 @@
+---
+import EmailAdresse from '../components/EmailAdresse.astro';
+import Seite from '../layouts/Seite.astro';
+import { site } from '../site';
+
+const du = site.anrede === 'du';
+---
+
+<Seite title="Transparenz" description={`Wie sich ${site.name} finanziert und wie Produkte und Anbieter ausgewählt und verglichen werden.`}>
+	<div class="prose eng">
+		<h1>Transparenz</h1>
+
+		<h2>Wie sich {site.name} finanziert</h2>
+		<p>
+			Links mit einem Sternchen (*) sind Affiliate-Links. {du ? 'Kaufst du' : 'Kaufen Sie'} über einen solchen Link
+			ein oder {du ? 'schließt' : 'schließen Sie'} einen Vertrag ab, erhalten wir eine Provision. Produktlinks führen
+			zu Amazon, Links zu Anbietern laufen über die Partnernetzwerke Awin und financeAds. Für {du ? 'dich' : 'Sie'}
+			ändert sich der Preis dadurch nicht. Mit den Provisionen finanzieren wir diese Website.
+		</p>
+		<p>Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
+		<p>
+			Über jedem Artikel mit Affiliate-Links steht ein Werbehinweis. Die Links sind technisch als Werbung
+			gekennzeichnet (rel="sponsored").
+		</p>
+
+		<h2>Wie Produkte und Anbieter ausgewählt und verglichen werden</h2>
+		<ul>
+			<li>Grundlage sind die Angaben der Hersteller und Anbieter, unabhängige Tests Dritter (etwa Stiftung Warentest oder ÖKO-TEST), die im Artikel verlinkt sind, und unsere eigenen Erfahrungen. Wir führen keine eigenen Labortests durch, sondern werten Tests aus und ordnen sie ein.</li>
+			<li>Eigene Erfahrungen stehen in Kästen mit der Überschrift „Aus der Praxis“.</li>
+			<li>Wir vergleichen auch Produkte und Anbieter, mit denen wir keine Partnerschaft haben. Sie erscheinen ohne Link.</li>
+			<li>Hersteller und Anbieter können keine Platzierung und keine Bewertung kaufen. Die Höhe einer Provision hat keinen Einfluss darauf, welchen Anbieter wir empfehlen.</li>
+		</ul>
+
+		<h2>Preise und Stand der Angaben</h2>
+		<p>
+			Preise von Verträgen und Abos stehen nur in den Vergleichstabellen. Sie stammen von den Preisseiten der Anbieter
+			und werden regelmäßig geprüft; unter jeder Tabelle steht, wann. Produktpreise nennen wir nicht, weil sie sich
+			bei Händlern täglich ändern. Maßgeblich {du ? 'für dich' : 'für Sie'} ist immer das aktuelle Angebot auf der
+			Seite des Händlers oder Anbieters.
+		</p>
+
+		<h2>Quellen und Aktualität</h2>
+		<p>
+			Die Quellen stehen am Ende jedes Artikels. Wird ein Artikel überarbeitet, ändert sich das Datum
+			„Zuletzt aktualisiert“.
+		</p>
+
+		<h2>Fehler gefunden?</h2>
+		<p>Hinweise auf Fehler oder veraltete Angaben bitte an <EmailAdresse />.</p>
+	</div>
+</Seite>

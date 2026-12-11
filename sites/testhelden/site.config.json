@@ -1,0 +1,86 @@
+{
+  "blogId": "testhelden",
+  "name": "Tester-Helden",
+  "domain": "tester-helden.de",
+  "sprache": "de-DE",
+  "beschreibung": "Tester-Helden wertet Tests und Herstellerangaben aus und vergleicht Produkte und Verträge für den Alltag: Küche, Haushalt, Garten, Haustier, Schlaf und Versicherungen.",
+  "anrede": "du",
+  "amazonTag": "ltkholdings-21",
+  "farben": {
+    "primaer": "#146c43",
+    "akzent": "#c2410c",
+    "hintergrund": "#fbfbf8",
+    "text": "#1d2420",
+    "flaeche": "#eef3ee"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "FAHdThHNBhQ",
+    "vorlageId": "DAHdTkqyV5A"
+  },
+  "logo": {
+    "datei": "logo.svg",
+    "zeichen": "logo-zeichen.svg"
+  },
+  "partnernetzwerke": {
+    "awin": {
+      "publisherId": "3181080"
+    },
+    "financeads": {
+      "adspaceId": ""
+    }
+  },
+  "autoren": {
+    "andreas-beyer": {
+      "name": "Andreas Beyer",
+      "foto": "andreas-beyer.jpg",
+      "beschreibung": "Andreas Beyer beschäftigt sich mit Technik für Haus und Auto: smarte Türschlösser, Videotürklingeln, Starthilfe-Powerbanks und praktisches Zubehör. Bei Tester-Helden bereitet er technische Details, Testergebnisse und Herstellerangaben verständlich auf. Sein Fokus liegt darauf, welches Gerät zur eigenen Situation passt, welche Funktionen im Alltag wirklich helfen und wann sich eine höhere Investition lohnt.",
+      "themen": [
+        "Smart Home",
+        "Sicherheit",
+        "Auto-Zubehör"
+      ]
+    },
+    "timon-berger": {
+      "name": "Timon Berger",
+      "foto": "timon-berger.jpg",
+      "beschreibung": "Timon Berger begeistert sich für Gartentechnik und Kochen im Freien. Bei Tester-Helden schreibt er über Poolroboter, Pizzaöfen, Pelletgrills, Dutch Oven und Hochbeete und verbindet gründliche Recherche mit verständlichen Vergleichen. Sein Augenmerk liegt darauf, welche Geräte zum jeweiligen Garten passen, zuverlässig arbeiten und im Alltag wenig Aufwand machen.",
+      "themen": [
+        "Garten",
+        "Grill",
+        "Pool",
+        "Outdoor-Kochen"
+      ]
+    },
+    "alexander-meissner": {
+      "name": "Alexander Meissner",
+      "foto": "alexander-meissner.jpg",
+      "beschreibung": "Alexander Meissner beschäftigt sich mit Training und Regeneration zu Hause. Bei Tester-Helden vergleicht er Massagegeräte für Nacken, Rücken und Füße und erklärt verständlich, worauf es bei Anwendung, Intensität und Bedienung ankommt. Sein Fokus liegt auf Geräten, die zum persönlichen Bedarf, zum Alltag und zum Budget passen.",
+      "themen": [
+        "Massage",
+        "Regeneration"
+      ]
+    },
+    "christian-tietze": {
+      "name": "Christian Tietze",
+      "foto": "christian-tietze.jpg",
+      "beschreibung": "Christian Tietze erklärt, wie sich Energie zu Hause sinnvoll nutzen lässt. Bei Tester-Helden schreibt er über Heizdecken, Wärmeunterbetten und andere Geräte, die gezielt Wärme liefern, statt den ganzen Raum zu heizen. Sein Fokus liegt auf verständlichen Erklärungen, nachvollziehbaren Stromkostenrechnungen und praktischen Entscheidungshilfen.",
+      "themen": [
+        "Wärme",
+        "Heizdecken"
+      ]
+    },
+    "lars-timon-kohrt": {
+      "name": "Lars-Timon Kohrt",
+      "foto": "lars-timon-kohrt.png",
+      "beschreibung": "Lars-Timon Kohrt ist seit 2023 CFO einer steirischen Unternehmensgruppe und verantwortet dort Finanzen, Steuern und Finanzierung. Davor lagen über elf Jahre im Beteiligungs- und Immobilienmanagement einer großen österreichischen Finanzholding, den Einstieg bildete die Wirtschaftsprüfung. Bei Tester-Helden schreibt er über Versicherungen für Privatpersonen, von der Hundehaftpflicht bis zur Zahnzusatzversicherung, und rechnet nach, welcher Schutz sich lohnt.",
+      "themen": [
+        "Versicherungen",
+        "Finanzen"
+      ]
+    }
+  }
+}

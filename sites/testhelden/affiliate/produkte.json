@@ -1,0 +1,110 @@
+{
+  "cosi-home-heizdecke": {
+    "name": "Cosi Home Heizdecke (Mikrofleece)",
+    "asin": "B07T14NRX6",
+    "keywordId": "K-0011",
+    "geprueft": "2026-12-11"
+  },
+  "promed-khp-2-3": {
+    "name": "Promed Heizdecke KHP-2.3",
+    "asin": "B01063OXEY",
+    "keywordId": "K-0011",
+    "geprueft": "2026-12-11"
+  },
+  "medisana-hb-680": {
+    "name": "medisana HB 680",
+    "asin": "B08QWYVP74",
+    "keywordId": "K-0011",
+    "geprueft": "2026-12-11"
+  },
+  "beurer-hd-75-nordic": {
+    "name": "Beurer HD 75 Nordic",
+    "asin": "B08KB3FHGH",
+    "keywordId": "K-0011",
+    "geprueft": "2026-12-11"
+  },
+  "promed-ubs-2-4": {
+    "name": "Promed Wärmeunterbett UBS-2.4",
+    "asin": "B01J5OSTWC",
+    "keywordId": "K-0039",
+    "geprueft": "2026-12-11"
+  },
+  "medisana-hu-665": {
+    "name": "medisana HU 665",
+    "asin": "B00N5TOVAS",
+    "keywordId": "K-0039",
+    "geprueft": "2026-12-11"
+  },
+  "beurer-ub-60": {
+    "name": "Beurer UB 60",
+    "asin": "B0CMD7HVS2",
+    "keywordId": "K-0039",
+    "geprueft": "2026-12-11"
+  },
+  "dino-kraftpaket-600a": {
+    "name": "Dino Kraftpaket 12V-600A",
+    "asin": "B012DC26K4",
+    "keywordId": "K-0030",
+    "geprueft": "2026-12-11"
+  },
+  "noco-gb40": {
+    "name": "NOCO Boost GB40",
+    "asin": "B015TKUPIC",
+    "keywordId": "K-0030",
+    "geprueft": "2026-12-11"
+  },
+  "featou-starthilfe-kompressor": {
+    "name": "Featou Starthilfe-Powerbank mit Kompressor",
+    "asin": "B0DZBK6Q9Q",
+    "keywordId": "K-0030",
+    "geprueft": "2026-12-11"
+  },
+  "sucfocus-starthilfe-4000a": {
+    "name": "SUCFOCUS Starthilfe-Powerbank 4000A",
+    "asin": "B0F2TF9Z6D",
+    "keywordId": "K-0030",
+    "geprueft": "2026-12-11"
+  },
+  "eufy-e340": {
+    "name": "eufy Video Doorbell E340",
+    "asin": "B0HHRFZDN9",
+    "keywordId": "K-0035",
+    "geprueft": "2026-12-11"
+  },
+  "reolink-doorbell-wifi": {
+    "name": "Reolink Video Doorbell WiFi (D340W)",
+    "asin": "B0B4KBMDD3",
+    "keywordId": "K-0035",
+    "geprueft": "2026-12-11"
+  },
+  "aqara-g410": {
+    "name": "Aqara Doorbell Camera Hub G410",
+    "asin": "B0F6CJF9M9",
+    "keywordId": "K-0035",
+    "geprueft": "2026-12-11"
+  },
+  "aqara-u200": {
+    "name": "Aqara Smart Lock U200",
+    "asin": "B0D1C75J4F",
+    "keywordId": "K-0033",
+    "geprueft": "2026-12-11"
+  },
+  "switchbot-lock-ultra": {
+    "name": "SwitchBot Lock Ultra",
+    "asin": "B0DZCJCKHV",
+    "keywordId": "K-0033",
+    "geprueft": "2026-12-11"
+  },
+  "tedee-go-2": {
+    "name": "tedee Lock GO 2",
+    "asin": "B0FCSJ6ND3",
+    "keywordId": "K-0033",
+    "geprueft": "2026-12-11"
+  },
+  "yale-linus-l2": {
+    "name": "Yale Linus Smart Lock L2",
+    "asin": "B0CRHS6W72",
+    "keywordId": "K-0033",
+    "geprueft": "2026-12-11"
+  }
+}
