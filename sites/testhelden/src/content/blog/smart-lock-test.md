@@ -9,7 +9,7 @@ autor: 'andreas-beyer'
 affiliate: true
 keyword: 'smart lock test'
 heroImage: './bilder/smart-lock-test.jpg'
-heroAlt: 'Geöffnete Haustür mit Schlüssel im Schloss, links grüne Fläche mit dem Titel Smart Locks im Vergleich'
+heroAlt: 'Helle Haustür mit Schlüssel im Schloss, links nachtblaue Fläche mit dem Titel Smart Locks im Vergleich'
 ---
 
 In den Vergleichstests von connect (Ausgabe 02/2026) und PCgo/PC Magazin (Ausgabe 01/2026) liegt das Nuki Smart Lock Pro der 5. Generation mit 96 von 100 Punkten vorn, vor dem Nuki Smart Lock Ultra. Dahinter folgen tedee Lock Pro, Aqara U200, SwitchBot Lock Ultra, tedee Lock GO 2 und Yale Linus L2 dicht beieinander mit 77 bis 81 Punkten. Die wichtigsten Unterschiede liegen nicht in der Note, sondern bei Montage, Fernzugriff und Stromversorgung.
@@ -69,11 +69,15 @@ Punkte laut connect 02/2026, Ausstattung laut Tests und Herstellern.
 
 ### Nuki Smart Lock Pro (5. Generation)
 
+[Beste Wahl](siegel:beste-wahl) [connect 02/2026](bewertung:punkte=96/100)
+
 Testsieger bei connect und PCgo mit 96 von 100 Punkten. Laut connect ist die Installation ohne Zylindertausch schnell erledigt, der Motor leise und kräftig. PCgo misst im schnellsten Modus bis zu 0,5 Sekunden. WLAN, Matter over Thread und Bluetooth sind eingebaut. Schwächen laut connect: mit Matter etwas langsamer, kurze Akkulaufzeit bei intensiver Nutzung, Akku nicht über USB-C ladbar. inside-digital nennt als Nachteil, dass es keine Notentriegelung und keine Reservebatterie gibt.
 
 **Für wen:** wer das beste Gesamtpaket sucht und direkt beim Hersteller kauft.
 
 ### Aqara Smart Lock U200
+
+[connect 02/2026](bewertung:punkte=80/100)
 
 80 Punkte bei connect. Im Lieferumfang ist laut Test ein Keypad mit Fingerabdrucksensor. Kritik gab es am fehlenden Auto-Unlock und am Kunststoff, der laut connect nicht hochwertig wirkt. Fernzugriff braucht laut PCgo einen zusätzlichen Hub.
 
@@ -81,17 +85,23 @@ Testsieger bei connect und PCgo mit 96 von 100 Punkten. Laut connect ist die Ins
 
 ### SwitchBot Lock Ultra
 
+[connect 02/2026](bewertung:punkte=79/100)
+
 79 Punkte bei connect, getestet im Paket mit Keypad Touch und Hub Mini. Montage ohne Zylinderwechsel, lange Akkulaufzeit. Für Fernzugriff ist der Hub nötig. Laut SwitchBot hält der Akku mit 4.200 mAh bis zu 9 Monate bei 10 Betätigungen pro Tag. Laut inside-digital ist für die Nutzung ein Konto beim Hersteller Pflicht.
 
 **Für wen:** wer selten laden möchte und mit einem Hub leben kann. Zum Angebot: [SwitchBot Lock Ultra](produkt:switchbot-lock-ultra).
 
 ### tedee Lock GO 2
 
+[connect 02/2026](bewertung:punkte=78/100)
+
 78 Punkte bei connect. Laut tedee wird es mit drei Schrauben am vorhandenen Euro-Profilzylinder befestigt, ein Zylindertausch ist nicht nötig, wenn der Zylinder eine Not- und Gefahrenfunktion hat. Es spricht laut Hersteller Matter over Thread. Kritik der Tests: Der Motor ist laut, für Fernzugriff braucht es die Bridge.
 
 **Für wen:** wer lieber Batterien wechselt als einen Akku zu laden. Zum Angebot: [tedee Lock GO 2](produkt:tedee-go-2).
 
 ### Yale Linus Smart Lock L2
+
+[connect 02/2026](bewertung:punkte=77/100)
 
 77 Punkte bei connect. WLAN ist eingebaut, eine Bridge ist für Fernzugriff nicht nötig. Der Akku hält laut connect mehrere Monate und ist entnehmbar, laut Yale wird er per USB-C geladen. Kritik: kein physischer Knopf zum Entriegeln von innen, und ob die Montage klappt, hängt von der Tür ab. Laut Yale braucht das Schloss einen Euro-Profilzylinder mit 3 Millimetern Überstand, sonst den Linus Adjustable Cylinder.
 

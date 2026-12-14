@@ -39,6 +39,13 @@ wenn der Nutzer es ausdrücklich verlangt; "schreibe die Artikel" heißt veröff
       Vergleichstabelle für Anbieter immer über [Vergleich](vergleich:<kategorie>?anbieter=a,b,c)
       in einem eigenen Absatz; für Amazon-Produkte als Markdown-Tabelle mit Merkmalen laut
       Quelle. Nie Preise in Tabellen oder Text.
+      Siegel und Sterne (Vergleiche mit Testnoten): unter der "###"-Überschrift jedes
+      Produkts ein eigener Absatz, z. B.
+      "[Beste Wahl](siegel:beste-wahl) [AUTO BILD 03/2026](bewertung:note=1,4)".
+      Sterne nur aus der zitierten Note (note=, punkte=87/100, urteil=gut) mit Quelle und
+      Testdatum im Linktext; ohne veröffentlichte Note keine Sterne. Siegel (beste-wahl,
+      preis-tipp, einsteiger, empfehlung) je Artikel höchstens einmal, nach Testergebnis
+      und Einsatzzweck, unabhängig vom Partnerprogramm. Nie "Testsieger"-Siegel.
       Praxis-Notiz: Absatz mit "Praxis:" aus der Spalte Notiz wörtlich als
       "> **Aus der Praxis:** …" einbauen (Regeln in CLAUDE.md). Fehlt er: Artikel
       trotzdem schreiben, in der Notiz "Praxis-Notiz fehlt" ergänzen.

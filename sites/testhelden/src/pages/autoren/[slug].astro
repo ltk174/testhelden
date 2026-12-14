@@ -23,5 +23,5 @@ const jsonLd = profilSchema(site, autor.schluessel, await autorBildUrl(autor));
 		<AutorBox autor={autor} profil />
 		{artikel.length > 0 && <h2>Artikel von {autor.name}</h2>}
 	</div>
-	{artikel.length > 0 && <ArtikelListe artikel={artikel} />}
+	{artikel.length > 0 && <ArtikelListe artikel={artikel} spalten={3} />}
 </Seite>

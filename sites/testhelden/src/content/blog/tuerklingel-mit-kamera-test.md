@@ -9,7 +9,7 @@ autor: 'andreas-beyer'
 affiliate: true
 keyword: 'türklingel mit kamera test'
 heroImage: './bilder/tuerklingel-mit-kamera-test.jpg'
-heroAlt: 'Moderne graue Haustür mit Video-Türklingel an der Hauswand, links Titel Türklingeln mit Kamera'
+heroAlt: 'Graue Haustür mit Video-Türklingel an der Hauswand und Pflanzen am Eingang, links Titel Türklingeln mit Kamera'
 ---
 
 Die Stiftung Warentest hat im Oktober 2026 zwölf smarte Türklingeln mit Kamera geprüft (test 11/2026): Acht Modelle sind „gut“, darunter auch ein günstiges, die übrigen reichen bis „ausreichend“. Der größte Unterschied liegt bei den laufenden Kosten: Sieben Klingeln speichern Videos nur in der Cloud und brauchen dafür ein Abo, fünf speichern lokal. Wer kein Abo möchte, sollte deshalb zuerst auf die Speicherung achten.

@@ -9,7 +9,7 @@ autor: 'andreas-beyer'
 affiliate: true
 keyword: 'starthilfe powerbank test'
 heroImage: './bilder/starthilfe-powerbank-test.jpg'
-heroAlt: 'Mann blickt im Schnee unter die geöffnete Motorhaube eines Autos, links Titel Starthilfe-Powerbanks im Vergleich'
+heroAlt: 'Starthilfegerät mit roten Klemmen im Motorraum eines verschneiten Autos, links Titel Starthilfe-Powerbanks im Vergleich'
 ---
 
 Im aktuellen Test von AUTO BILD (März 2026) schnitt das Dino Kraftpaket 12V-600A mit der Note 1,4 am besten ab, vor der NOCO Boost GB40 mit 1,7. Bei der AUTO ZEITUNG (November 2025) lag eine Starthilfe-Powerbank von Featoo vorn. Beide Tests zeigen dasselbe Problem: Bei Frost bricht die Leistung vieler Geräte ein, deshalb zählt das Kälteergebnis mehr als jede Angabe zum Spitzenstrom.
@@ -66,11 +66,15 @@ Ergebnisse laut AUTO BILD und AUTO ZEITUNG, die Tests nutzen unterschiedliche Ve
 
 ### Dino Kraftpaket 12V-600A
 
+[Beste Wahl](siegel:beste-wahl) [AUTO BILD 03/2026](bewertung:note=1,4)
+
 Das Dino Kraftpaket ist mit 1,4 Testsieger bei AUTO BILD. Bei 20 Grad hielt es den Startstrom 5 Sekunden, bei minus 12 Grad lieferte es laut Test gute Ergebnisse. Kritik gab es am manuellen Modus, der nur rund 30 Sekunden Spannung an den Klemmen hält. Laut Hersteller liefert es 600 Ampere Spitzenstrom und 300 Ampere Startstrom, eignet sich für Diesel bis 7,5 Liter und Benziner bis 8 Liter Hubraum, speichert 66,6 Wattstunden und wiegt 615 Gramm. Dazu kommen USB-Ausgänge und eine Boost-Funktion. Ein Vorgängermodell von Dino lag schon 2016 beim ADAC vorn.
 
 **Für wen:** alle, die einen Booster auch bei Frost einsetzen wollen. Zum Angebot: [Dino Kraftpaket 12V-600A](produkt:dino-kraftpaket-600a).
 
 ### NOCO Boost GB40
+
+[AUTO BILD 03/2026](bewertung:note=1,7)
 
 Die NOCO Boost GB40 kam bei AUTO BILD auf 1,7. Bei 20 Grad hielt sie den Startstrom als einziges Gerät 10 Sekunden ohne Abbruch. Bei minus 12 Grad nennt AUTO BILD sie nicht unter den Geräten mit guten Ergebnissen. Das Gerät hat laut Test Verpolungs- und Funkenschutz, eine Lampe und einen USB-Ausgang.
 
@@ -78,11 +82,15 @@ Die NOCO Boost GB40 kam bei AUTO BILD auf 1,7. Bei 20 Grad hielt sie den Startst
 
 ### Featou Starthilfe-Powerbank mit Kompressor
 
+[AUTO ZEITUNG 11/2025](bewertung:punkte=87/100)
+
 Die AUTO ZEITUNG führt die Starthilfe-Powerbank mit Kompressor als Testsieger mit 87 von 100 Punkten. Sie schaffte bei normaler Temperatur alle 15 Startversuche und nach der Kältelagerung noch 5. Die Ladezeit lag bei 2 Stunden und 15 Minuten. Der eingebaute Kompressor pumpt Reifen auf, das Gerät ist dadurch größer als reine Booster. Die AUTO ZEITUNG nennt den Hersteller Featoo, auf Amazon heißt die Marke Featou.
 
 **Für wen:** wer Starthilfe und Reifenkompressor in einem Gerät haben möchte. Zum Angebot: [Featou Starthilfe-Powerbank mit Kompressor](produkt:featou-starthilfe-kompressor).
 
 ### SUCFOCUS Starthilfe-Powerbank 4000A
+
+[Preis-Tipp](siegel:preis-tipp) [AUTO ZEITUNG 11/2025](bewertung:punkte=76/100)
 
 Die SUCFOCUS-Powerbank wurde Preis-Leistungs-Sieger der AUTO ZEITUNG mit 76 von 100 Punkten. Nach 48 Stunden bei minus 12 Grad schaffte sie 8 Startversuche, mehr als der Testsieger. Die Ladezeit lag bei 3 Stunden und 10 Minuten.
 

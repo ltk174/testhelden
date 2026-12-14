@@ -8,6 +8,9 @@
 	--breite-weit: 68rem;
 	--rand: 1rem;
 	--schrift: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	/* Magazin-Serife aus Systemschriften (keine Schriftdateien) */
+	--schrift-serif: 'Iowan Old Style', 'Charter', 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif;
+	--grau: color-mix(in srgb, var(--farbe-text) 68%, transparent);
 	--schrift-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	--linie: color-mix(in srgb, var(--farbe-text) 15%, transparent);
 }
@@ -55,25 +58,70 @@ h1,
 h2,
 h3,
 h4 {
-	line-height: 1.25;
+	font-family: var(--schrift-serif);
+	font-weight: 700;
+	line-height: 1.2;
+	letter-spacing: -0.005em;
 	hyphens: manual;
+	text-wrap: balance;
 }
 h1 {
-	font-size: 1.75rem;
+	font-size: 2rem;
 	margin: 0 0 1rem;
 }
 h2 {
-	font-size: 1.4rem;
-	margin: 2.25rem 0 0.75rem;
+	font-size: 1.5rem;
+	margin: 2.5rem 0 0.75rem;
 }
 h3 {
-	font-size: 1.15rem;
+	font-size: 1.2rem;
 	margin: 1.75rem 0 0.5rem;
 }
 
 a {
 	color: var(--farbe-primaer);
-	text-underline-offset: 0.15em;
+	text-decoration-color: color-mix(in srgb, var(--farbe-akzent) 70%, transparent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.18em;
+}
+a:hover {
+	text-decoration-color: currentColor;
+}
+
+/* Rubrikzeile über Titeln (Kategorie) */
+.kicker {
+	margin: 0 0 0.5rem;
+	color: var(--farbe-akzent);
+	font-family: var(--schrift);
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+.kicker a {
+	color: inherit;
+	text-decoration: none;
+}
+
+/* Fließtext der Artikel in der Serife */
+.prose {
+	font-family: var(--schrift-serif);
+	font-size: 1.125rem;
+	line-height: 1.7;
+}
+.prose h2 {
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--linie);
+}
+.prose table,
+.prose .vergleich-stand,
+.prose .praxis-notiz,
+.prose .bewertung,
+.prose blockquote {
+	font-family: var(--schrift);
+}
+.prose li::marker {
+	color: var(--farbe-akzent);
 }
 a:focus-visible,
 summary:focus-visible {
@@ -99,10 +147,10 @@ hr {
 }
 
 blockquote {
-	margin: 1.5rem 0;
-	padding: 0.75rem 1rem;
-	border-left: 4px solid var(--farbe-akzent);
-	background: var(--farbe-flaeche);
+	margin: 1.75rem 0;
+	padding: 0.25rem 0 0.25rem 1.25rem;
+	border-left: 3px solid var(--farbe-akzent);
+	font-style: italic;
 }
 blockquote > :last-child {
 	margin-bottom: 0;
@@ -133,16 +181,25 @@ table {
 	margin: 1.5rem 0;
 	border-collapse: collapse;
 	font-size: 0.95rem;
+	line-height: 1.5;
 }
 th,
 td {
-	padding: 0.5rem 0.75rem;
-	border: 1px solid var(--linie);
+	padding: 0.65rem 0.85rem;
+	border-bottom: 1px solid var(--linie);
 	text-align: left;
 	vertical-align: top;
 }
 th {
-	background: var(--farbe-flaeche);
+	border-bottom: 2px solid var(--farbe-primaer);
+	color: var(--farbe-primaer);
+	font-size: 0.78rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+tbody tr:nth-child(even) td {
+	background: color-mix(in srgb, var(--farbe-flaeche) 55%, transparent);
 }
 
 /* Vergleichstabelle aus affiliate/anbieter.json (vergleich:-Link) und Stand-Hinweis darunter. */
@@ -164,21 +221,112 @@ table[data-vergleich] td em {
 	color: color-mix(in srgb, var(--farbe-text) 75%, transparent);
 }
 
+/* Siegel und Sterne (Remark-Plugin remarkBewertung): Redaktionsempfehlung, Sterne nur aus zitierter Testnote */
+.bewertung {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem 1.5rem;
+	align-items: center;
+	margin: 1.25rem 0 1.5rem;
+	padding: 1rem 1.25rem;
+	border: 1px solid color-mix(in srgb, var(--farbe-akzent) 35%, transparent);
+	border-radius: 4px;
+	background: var(--farbe-flaeche);
+	line-height: 1.35;
+}
+.siegel {
+	display: flex;
+	flex: none;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 7rem;
+	height: 7rem;
+	border-radius: 50%;
+	background: var(--farbe-primaer);
+	box-shadow:
+		inset 0 0 0 4px var(--farbe-primaer),
+		inset 0 0 0 5.5px color-mix(in srgb, var(--farbe-akzent) 55%, #fff);
+	color: #fff;
+	text-align: center;
+}
+.siegel-marke {
+	font-size: 0.5rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.9;
+}
+.siegel-titel {
+	max-width: 5.5rem;
+	margin: 0.2rem 0;
+	font-family: var(--schrift-serif);
+	font-size: 1.05rem;
+	font-weight: 700;
+	line-height: 1.05;
+}
+.siegel-datum {
+	color: color-mix(in srgb, var(--farbe-akzent) 35%, #fff);
+	font-size: 0.6rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+.sterne-block {
+	flex: 1 1 14rem;
+}
+.sterne-zeile {
+	display: flex;
+	gap: 0.6rem;
+	align-items: center;
+}
+.sterne {
+	position: relative;
+	display: inline-block;
+	flex: none;
+	width: 120px;
+	height: 24px;
+}
+.sterne svg {
+	display: block;
+	width: 120px;
+	height: 24px;
+	max-width: none;
+}
+.sterne-leer {
+	fill: color-mix(in srgb, var(--farbe-text) 18%, transparent);
+}
+.sterne-voll {
+	position: absolute;
+	top: 0;
+	left: 0;
+	overflow: hidden;
+	height: 24px;
+	fill: var(--farbe-akzent);
+}
+.sterne-wert {
+	font-weight: 700;
+}
+.prose .sterne-quelle {
+	margin: 0.35rem 0 0;
+	color: var(--grau);
+	font-size: 0.8rem;
+}
+
 /* Praxis-Notiz: eigene Erfahrung des Betreibers, gekennzeichneter Kasten (Remark-Plugin remarkPraxisNotiz). */
 .praxis-notiz {
 	margin: 1.75rem 0;
 	padding: 0.9rem 1rem 0.9rem 1.1rem;
-	border: 1px solid color-mix(in srgb, var(--farbe-primaer) 35%, transparent);
-	border-left: 6px solid var(--farbe-primaer);
-	border-radius: 6px;
+	border: 1px solid color-mix(in srgb, var(--farbe-primaer) 25%, transparent);
+	border-left: 4px solid var(--farbe-akzent);
+	border-radius: 2px;
 	background: var(--farbe-flaeche);
 }
 .praxis-notiz > p:first-child > strong:first-child {
 	display: block;
 	margin-bottom: 0.25rem;
-	color: var(--farbe-primaer);
-	font-size: 0.85rem;
-	letter-spacing: 0.04em;
+	color: var(--farbe-akzent);
+	font-size: 0.75rem;
+	letter-spacing: 0.12em;
 	text-transform: uppercase;
 }
 .praxis-notiz > :last-child {
@@ -226,10 +374,10 @@ a[data-affiliate] {
 		font-size: 1.125rem;
 	}
 	h1 {
-		font-size: 2.25rem;
+		font-size: 2.75rem;
 	}
 	h2 {
-		font-size: 1.6rem;
+		font-size: 1.75rem;
 	}
 	main {
 		padding-top: 2.5rem;

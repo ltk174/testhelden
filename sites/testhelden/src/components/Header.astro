@@ -1,17 +1,22 @@
 ---
+// Magazin-Kopf: Kopfzeile, Logo mittig, doppelte Linie, Rubriken in Versalien.
 import { logoInline } from '../lib/logo';
+import { alleArtikel, kategorien, kategorieUrl } from '../lib/artikel';
 import { site } from '../site';
 
-const links = [
-	{ href: '/blog/', text: 'Artikel' },
-	{ href: '/kategorie/', text: 'Kategorien' },
-	{ href: '/ueber-uns/', text: 'Über uns' },
-];
+const rubriken = kategorien(await alleArtikel()).map((g) => ({ href: kategorieUrl(g.name), text: g.name }));
+const links = [...rubriken, { href: '/blog/', text: 'Alle Artikel' }, { href: '/ueber-uns/', text: 'Über uns' }];
 const pfad = Astro.url.pathname;
 const logo = logoInline();
 ---
 
 <header class="kopf">
+	<div class="kopfzeile">
+		<div class="kopfzeile-innen">
+			<span>Kaufberatung · Testberichte ausgewertet</span>
+			<a href="/transparenz/">So arbeiten wir</a>
+		</div>
+	</div>
 	<div class="kopf-innen">
 		{
 			logo ? (
@@ -29,7 +34,7 @@ const logo = logoInline();
 				{
 					links.map((l) => (
 						<li>
-							<a href={l.href} aria-current={pfad.startsWith(l.href) ? 'page' : undefined}>
+							<a href={l.href} aria-current={pfad === l.href ? 'page' : undefined}>
 								{l.text}
 							</a>
 						</li>
@@ -42,57 +47,99 @@ const logo = logoInline();
 
 <style>
 	.kopf {
-		border-bottom: 3px solid var(--farbe-primaer);
 		background: var(--farbe-hintergrund);
+	}
+	.kopfzeile {
+		background: var(--farbe-primaer);
+		color: #fff;
+		font-size: 0.7rem;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+	}
+	.kopfzeile-innen {
+		display: flex;
+		justify-content: space-between;
+		gap: 1rem;
+		max-width: var(--breite-weit);
+		margin: 0 auto;
+		padding: 0.4rem var(--rand);
+	}
+	.kopfzeile a {
+		color: color-mix(in srgb, var(--farbe-akzent) 35%, #fff);
+		text-decoration: none;
+		white-space: nowrap;
+	}
+	.kopfzeile a:hover {
+		text-decoration: underline;
 	}
 	.kopf-innen {
 		max-width: var(--breite-weit);
 		margin: 0 auto;
-		padding: 0.75rem var(--rand);
+		padding: 1.1rem var(--rand) 0;
+		text-align: center;
 	}
 	.marke {
 		display: inline-block;
 		color: var(--farbe-text);
+		font-family: var(--schrift-serif);
 		font-weight: 700;
-		font-size: 1.25rem;
+		font-size: 1.75rem;
 		text-decoration: none;
 	}
 	.marke :global(svg.logo) {
 		display: block;
 		width: auto;
-		height: 2.25rem;
+		height: 2.5rem;
+	}
+	nav {
+		margin-top: 0.9rem;
+		border-top: 3px double color-mix(in srgb, var(--farbe-text) 40%, transparent);
+		border-bottom: 1px solid var(--linie);
 	}
 	ul {
 		display: flex;
-		flex-wrap: wrap;
-		gap: 0.25rem 1.25rem;
-		margin: 0.5rem 0 0;
+		justify-content: center;
+		gap: 0 1.5rem;
+		margin: 0;
 		padding: 0;
+		overflow-x: auto;
 		list-style: none;
+		scrollbar-width: none;
+	}
+	li {
+		flex: none;
 	}
 	nav a {
 		display: inline-block;
-		padding: 0.25rem 0;
+		padding: 0.6rem 0;
 		color: var(--farbe-text);
+		font-size: 0.78rem;
+		font-weight: 600;
+		letter-spacing: 0.12em;
 		text-decoration: none;
+		text-transform: uppercase;
 	}
+	nav a:hover,
 	nav a[aria-current='page'] {
 		color: var(--farbe-primaer);
-		font-weight: 600;
-		text-decoration: underline;
-		text-underline-offset: 0.3em;
+		box-shadow: inset 0 -2px 0 var(--farbe-akzent);
+	}
+	@media (max-width: 39.99rem) {
+		.kopfzeile-innen span {
+			overflow: hidden;
+			text-overflow: ellipsis;
+			white-space: nowrap;
+		}
+		ul {
+			justify-content: flex-start;
+		}
 	}
 	@media (min-width: 40rem) {
 		.kopf-innen {
-			display: flex;
-			align-items: center;
-			justify-content: space-between;
-		}
-		ul {
-			margin: 0;
+			padding-top: 1.5rem;
 		}
 		.marke :global(svg.logo) {
-			height: 2.75rem;
+			height: 3.25rem;
 		}
 	}
 </style>

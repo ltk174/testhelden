@@ -31,3 +31,14 @@ export { TITELBILD_BREITE, TITELBILD_HOEHE, bildGroesse, pruefeTitelbildMasse } 
 export { FAQ_MAX, FAQ_MIN, findeFaq, default as remarkFaq } from './faq.js';
 export { alsJsonLd, artikelSchema, webseiteSchema } from './schema.js';
 export { PRAXIS_LABEL, istPraxisNotiz, praxisText, default as remarkPraxisNotiz } from './praxis.js';
+export {
+	BEWERTUNG_PRAEFIX,
+	SIEGEL,
+	SIEGEL_PRAEFIX,
+	URTEILE,
+	bewertungsKasten,
+	istBewertungsAbsatz,
+	leseBewertung,
+	leseSiegel,
+	default as remarkBewertung,
+} from './bewertung.js';

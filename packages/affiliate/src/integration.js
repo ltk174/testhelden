@@ -10,6 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isUnifiedProcessor, unified } from '@astrojs/markdown-remark';
 import { findeBetreiberDatei, ladeAnbieter, ladeProdukte, ladeSiteConfig } from './config.js';
+import remarkBewertung from './bewertung.js';
 import remarkFaq from './faq.js';
 import remarkPraxisNotiz from './praxis.js';
 import remarkAnbieter from './remark-anbieter.js';
@@ -58,6 +59,7 @@ export default function affiliate() {
 				const plugins = [
 					remarkFaq,
 					remarkPraxisNotiz,
+					[remarkBewertung, { name: site.name }],
 					[remarkAnbieter, { anbieter }],
 					[remarkProduktLinks, { produkte, tag: site.amazonTag }],
 				];

@@ -7,11 +7,11 @@
   "anrede": "du",
   "amazonTag": "ltkholdings-21",
   "farben": {
-    "primaer": "#146c43",
-    "akzent": "#c2410c",
-    "hintergrund": "#fbfbf8",
-    "text": "#1d2420",
-    "flaeche": "#eef3ee"
+    "primaer": "#14213d",
+    "akzent": "#8a5a14",
+    "hintergrund": "#faf8f3",
+    "text": "#1a1a1a",
+    "flaeche": "#f1ece2"
   },
   "hosting": {
     "anbieter": "Vercel Inc.",
@@ -19,7 +19,7 @@
   },
   "canva": {
     "ordnerId": "FAHdThHNBhQ",
-    "vorlageId": "DAHdTkqyV5A"
+    "vorlageId": "DAHdtrI_Coc"
   },
   "logo": {
     "datei": "logo.svg",

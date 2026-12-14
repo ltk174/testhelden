@@ -32,6 +32,7 @@ import {
 import { BILD_ENDUNGEN, BILDER_ORDNER, MAX_ALT, bildGroesse, pruefeTitelbildMasse } from './bild.js';
 import { FAQ_MAX, FAQ_MIN, findeFaq } from './faq.js';
 import { istPraxisNotiz, praxisText } from './praxis.js';
+import { BEWERTUNG_PRAEFIX, QUELLE_MUSTER, SIEGEL_PRAEFIX, istBewertungsAbsatz, leseBewertung, leseSiegel } from './bewertung.js';
 import { ANBIETER_PRAEFIX, VERGLEICH_PRAEFIX, vergleichsAnbieter } from './remark-anbieter.js';
 import { PRODUKT_PRAEFIX } from './remark-produkt-links.js';
 
@@ -73,6 +74,9 @@ export function findePreis(text) {
 	}
 	return null;
 }
+
+/** Handgeschriebene Sterne (Bewertungen nur über bewertung:-Links mit Quelle) */
+export const STERN_MUSTER = /[★☆⭐✩✪✫✬✭✮✯]/u;
 
 /** Vorgetäuschte eigene Tests. */
 export const TEST_MUSTER = [
@@ -400,6 +404,8 @@ function pruefeArtikel(a, k) {
 	const anbieterJeAbschnitt = new Set();
 	/** @type {Set<string>} */
 	const interneZiele = new Set();
+	/** @type {Set<string>} */
+	const siegelImArtikel = new Set();
 	const basis = `https://${k.site?.domain ?? 'example.com'}${ARTIKEL_PFAD}${a.id}/`;
 
 	visit(baum, (knoten) => {
@@ -407,17 +413,37 @@ function pruefeArtikel(a, k) {
 			abschnitt++;
 			visit(knoten, 'link', (l) => {
 				if (l.url.startsWith(ANBIETER_PRAEFIX) || l.url.startsWith(VERGLEICH_PRAEFIX) || l.url.startsWith(PRODUKT_PRAEFIX)) k.fehler('Affiliate-Link oder Vergleich in einer Überschrift (nicht erlaubt).', zeile(l));
+				if (l.url.startsWith(SIEGEL_PRAEFIX) || l.url.startsWith(BEWERTUNG_PRAEFIX)) k.fehler('Siegel oder Bewertung in einer Überschrift (nicht erlaubt, eigener Absatz unter der Überschrift).', zeile(l));
 			});
 			return;
 		}
 		if (knoten.type === 'definition') {
-			if (knoten.url.startsWith(ANBIETER_PRAEFIX) || knoten.url.startsWith(VERGLEICH_PRAEFIX) || knoten.url.startsWith(PRODUKT_PRAEFIX)) k.fehler('anbieter:-, produkt:- und vergleich:-Links nur direkt als [Text](…), nicht als Referenz-Link.', zeile(knoten));
+			if ([ANBIETER_PRAEFIX, VERGLEICH_PRAEFIX, PRODUKT_PRAEFIX, SIEGEL_PRAEFIX, BEWERTUNG_PRAEFIX].some((p) => knoten.url.startsWith(p))) k.fehler('anbieter:-, produkt:-, vergleich:-, siegel:- und bewertung:-Links nur direkt als [Text](…), nicht als Referenz-Link.', zeile(knoten));
 			if (NETZWERK_URL_MUSTER.test(knoten.url)) k.fehler(`Handgeschriebener Tracking-Link: ${knoten.url} (stattdessen anbieter:schluessel).`, zeile(knoten));
 			if (AMAZON_URL_MUSTER.test(knoten.url)) k.fehler(`Handgeschriebener Amazon-Link: ${knoten.url} (stattdessen produkt:schluessel).`, zeile(knoten));
 			return;
 		}
 		if (knoten.type !== 'link') return;
 
+		if (knoten.url.startsWith(SIEGEL_PRAEFIX)) {
+			const siegel = leseSiegel(knoten.url);
+			if ('fehler' in siegel) {
+				k.fehler(siegel.fehler, zeile(knoten));
+			} else {
+				if (siegelImArtikel.has(siegel.schluessel)) k.fehler(`Siegel „${siegel.titel}“ mehrfach im Artikel (jedes Siegel höchstens einmal je Artikel).`, zeile(knoten));
+				siegelImArtikel.add(siegel.schluessel);
+			}
+			return;
+		}
+		if (knoten.url.startsWith(BEWERTUNG_PRAEFIX)) {
+			const bewertung = leseBewertung(knoten.url);
+			if ('fehler' in bewertung) k.fehler(bewertung.fehler, zeile(knoten));
+			const quelle = toString(knoten).trim();
+			if (!QUELLE_MUSTER.test(quelle)) {
+				k.fehler(`Bewertung „${quelle}“: Der Linktext nennt die Quelle mit Testdatum (z. B. „AUTO BILD 03/2026“); Sterne nur aus zitierten Testnoten.`, zeile(knoten));
+			}
+			return;
+		}
 		if (knoten.url.startsWith(VERGLEICH_PRAEFIX)) {
 			const ergebnis = vergleichsAnbieter(k.anbieter, knoten.url);
 			if ('fehler' in ergebnis) {
@@ -481,6 +507,12 @@ function pruefeArtikel(a, k) {
 		const inhalt = absatz.children.filter((x) => !(x.type === 'text' && !x.value.trim()));
 		const vergleiche = inhalt.filter((x) => x.type === 'link' && x.url.startsWith(VERGLEICH_PRAEFIX));
 		if (vergleiche.length && inhalt.length !== 1) k.fehler('Ein vergleich:-Link muss allein in einem eigenen Absatz stehen.', zeile(absatz));
+		const siegel = inhalt.filter((x) => x.type === 'link' && x.url.startsWith(SIEGEL_PRAEFIX));
+		const bewertungen = inhalt.filter((x) => x.type === 'link' && x.url.startsWith(BEWERTUNG_PRAEFIX));
+		if (siegel.length || bewertungen.length) {
+			if (!istBewertungsAbsatz(absatz)) k.fehler('siegel:- und bewertung:-Links stehen allein in einem eigenen Absatz (ohne weiteren Text).', zeile(absatz));
+			if (siegel.length > 1 || bewertungen.length > 1) k.fehler('Höchstens ein Siegel und eine Bewertung je Absatz.', zeile(absatz));
+		}
 	});
 
 	// Tracking-Links in HTML oder MDX-Komponenten
@@ -533,6 +565,8 @@ function pruefeArtikel(a, k) {
 	for (const { text, zeile: z, praxis } of bloecke) {
 		const preis = findePreis(text);
 		if (preis) k.fehler(`Preisangabe „${preis[0].trim()}“: Preise nur über die Anbieter-Daten (Vergleichstabelle mit Stand-Datum), nie im Text.`, z);
+		const stern = text.match(STERN_MUSTER);
+		if (stern) k.fehler(`Sternzeichen „${stern[0]}“ im Text: Sterne nur über [Quelle mit Datum](bewertung:…) aus einer zitierten Testnote.`, z);
 		if (praxis) continue;
 		for (const muster of TEST_MUSTER) {
 			const treffer = text.match(muster);

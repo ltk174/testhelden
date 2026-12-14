@@ -164,6 +164,13 @@ Regeln aus dem Sheet:
     `[Vergleich](vergleich:hundehaftpflicht?anbieter=a,b,c)`. Daraus entsteht beim Build die Tabelle mit Preis,
     höchstens 4 Merkmalen und Stand-Datum.
   - Amazon-Produkte: Markdown-Tabelle mit Merkmalen laut Hersteller bzw. Test (Quelle im Artikel), ohne Preise.
+- **Siegel und Sterne** (`packages/affiliate/src/bewertung.js`): Unter der `###`-Überschrift eines Produkts ein eigener
+  Absatz `[Beste Wahl](siegel:beste-wahl) [AUTO BILD 03/2026](bewertung:note=1,4)` (Siegel und Bewertung auch einzeln).
+  - Siegel `beste-wahl`, `preis-tipp`, `einsteiger`, `empfehlung` sind Redaktionsempfehlungen (kein Prüfsiegel), je
+    Artikel jedes höchstens einmal, unabhängig vom Partnerprogramm; Monat aus `updatedDate`.
+  - Sterne nur aus einer zitierten Testnote, Linktext = Quelle mit Testdatum: `note=1,4` (6 − Note), `punkte=87/100`
+    (Anteil × 5) oder `urteil=gut` (sehr gut 5 … ungenügend 0,5), auf halbe Sterne gerundet. Ohne veröffentlichte
+    Note keine Sterne. Nie eigene Sterne, nie ★ im Text. Methode auf `/transparenz/#siegel-und-sterne`.
 - **Preise nie im Text** (auch nicht „ab 9 €“): Anbieterpreise stehen nur in `affiliate/anbieter.json` und erscheinen
   über die Vergleichstabelle; Amazon-Preise nie. Im Text höchstens qualitativ („günstigstes Modell im Vergleich“).
   Ausgenommen sind gesetzliche Beträge (`findePreis` in `check.js`).
@@ -251,6 +258,9 @@ Fehler (Abbruch, Exit-Code 1):
 - **Werbehinweis:** `affiliate: true`, sobald Affiliate-Links oder Vergleichstabellen mit Tracking-Links vorkommen;
   das Layout bindet die HinweisBox ein (mit dem Amazon-Pflichtsatz).
 - **Autor:** `autor` im Frontmatter existiert in `site.config.json`, jedes Autorenfoto ist vorhanden.
+- **Siegel und Sterne:** bekannte Siegel, je Artikel jedes höchstens einmal; `bewertung:` mit gültigem Wert und
+  Quelle mit Jahreszahl im Linktext; beide allein in einem Absatz, nie in Überschriften oder als Referenz-Link;
+  keine Sternzeichen (★, ☆) im Text.
 - **Inhalt:** keine Preise im Text, keine vorgetäuschten Tests, keine Platzhalter, mindestens 1.000 Wörter;
   FAQ, Praxis-Notiz, Bilder, Frontmatter, interne Links, Pflichtseiten, Logo.
 - **Nach dem Build** (`--dist`): keine externen Ressourcen; jeder Affiliate-Link mit `data-affiliate` und
@@ -301,10 +311,14 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
 
 - **Markdown-Prozessor:** Astro 7; die Integration `affiliate()` setzt den unified-Prozessor aus
   `@astrojs/markdown-remark`, damit die Remark-Plugins laufen. Nicht entfernen und `affiliate()` vor `mdx()` lassen.
-- **Remark-Plugins** (`packages/affiliate/src/`): `remarkFaq`, `remarkPraxisNotiz`, `remarkAnbieter`
+- **Remark-Plugins** (`packages/affiliate/src/`): `remarkFaq`, `remarkPraxisNotiz`, `remarkBewertung` (Siegel und
+  Sterne als Inline-SVG), `remarkAnbieter`
   (`vergleich:` → Tabelle, `anbieter:` → Tracking-Link), `remarkProduktLinks` (`produkt:` →
   `https://www.amazon.de/dp/<ASIN>?tag=<amazonTag>`); alle Affiliate-Links mit `rel="sponsored nofollow noopener"`,
   `data-affiliate="<netzwerk>"` und Sternchen.
+- **Layout Tester-Helden:** Magazinstil (Kopfzeile, Logo mittig, Rubriken aus den Kategorien, Aufmacher auf der
+  Startseite, Serifenschrift aus Systemschriften `--schrift-serif`), Farben „Tinte & Messing“ (Entscheidung des
+  Nutzers vom 14.12.2026).
 - **Keine Fremdinhalte:** keine externen Skripte, Schriften, Tracker, Embeds, keine Vergleichsrechner-iframes.
   Schrift im Logo nur als Pfade. Kein JavaScript. Bei Layout-Änderungen Lighthouse nachmessen (Ziel 100, CLS 0).
 - **Rechtstexte:** Impressum, Datenschutz und Transparenz lesen ihre Angaben aus `betreiber.json` und `site.config.json`.

@@ -9,7 +9,7 @@ autor: 'christian-tietze'
 affiliate: true
 keyword: 'heizdecke test'
 heroImage: './bilder/heizdecke-test.jpg'
-heroAlt: 'Beige Strickdecke auf einem Sofa im hellen Wohnzimmer, links grüne Fläche mit dem Titel Heizdecken im Vergleich'
+heroAlt: 'Strickdecke auf einem Sofa vor einem Kamin im Winterlicht, links nachtblaue Fläche mit dem Titel Heizdecken im Vergleich'
 ---
 
 Die beste Heizdecke im aktuellen Test der Stiftung Warentest (test 12/2024) ist die Cosi Home Luxury Heated Throw mit der Note 1,6, knapp vor der Promed KHP-2.3 mit 1,7. Alle neun geprüften Heizdecken zum Zudecken wärmen ordentlich, sie unterscheiden sich aber deutlich bei Aufheizzeit, Temperaturspanne und Waschbarkeit. Welche zu dir passt, hängt davon ab, ob dir schnelle Wärme, viele Stufen oder ein niedriger Stromverbrauch wichtiger ist.
@@ -73,11 +73,15 @@ Noten aus test 12/2024 laut kaufDA und Beurer, Waschtemperaturen laut Hersteller
 
 ### Cosi Home Luxury Heated Throw
 
+[Beste Wahl](siegel:beste-wahl) [Stiftung Warentest 12/2024](bewertung:note=1,6)
+
 Die Cosi Home ist mit „gut“ (1,6) Testsiegerin bei den Heizdecken. Laut produkte-im-test.de bewertete die Stiftung Warentest Heizfunktion und Sicherheit mit „sehr gut“. Schwächer schnitt sie bei Bedienung, Gebrauchsanleitung sowie Waschen und Trocknen ab („befriedigend“). Gewaschen wird sie bei 40 Grad und behält dabei ihre Maße.
 
 **Stärken:** beste Gesamtnote, sehr gute Heizfunktion. **Schwächen:** Bedienung und Anleitung nur befriedigend. **Für wen:** alle, die die zuverlässigste Wärme im Test wollen. Zum Angebot: [Cosi Home Heizdecke](produkt:cosi-home-heizdecke).
 
 ### Promed Heizdecke KHP-2.3
+
+[Stiftung Warentest 12/2024](bewertung:note=1,7)
 
 Die Promed KHP-2.3 kam mit „gut“ (1,7) auf Platz zwei. Laut Anbieter hat sie 10 Heizstufen und einen Timer von 1 bis 9 Stunden. Im Test brauchte sie laut produkte-im-test.de aber mehr als 25 Minuten zum Aufheizen und gehörte damit zu den langsamsten Decken. Waschen ist bei 40 Grad möglich.
 
@@ -85,11 +89,15 @@ Die Promed KHP-2.3 kam mit „gut“ (1,7) auf Platz zwei. Laut Anbieter hat sie
 
 ### Medisana HB 680
 
+[Stiftung Warentest 12/2024](bewertung:note=2,2)
+
 Die Medisana HB 680 erreichte „gut“ (2,2). Laut Medisana ist sie wendbar, mit einer Seite in Strickoptik und einer Microplush-Seite, misst etwa 160 x 120 Zentimeter und hat 120 Watt. Sie hat drei Temperaturstufen, schaltet nach 180 Minuten ab und ist mit abgenommener Bedieneinheit maschinenwaschbar. Laut Testauswertung ist die Spanne der drei Stufen eher klein.
 
 **Stärken:** wohnliche Optik, einfache Bedienung mit drei Stufen. **Schwächen:** kleine Temperaturspanne, etwas kleiner als die übrigen Decken. **Für wen:** wer die Decke vor allem auf dem Sofa nutzt. Zum Angebot: [Medisana HB 680](produkt:medisana-hb-680).
 
 ### Beurer HD 75 Nordic
+
+[Stiftung Warentest 12/2024](bewertung:note=2,4)
 
 Die Beurer HD 75 Nordic erhielt laut Beurer „gut“ (2,4) und in Heizfunktion, Haltbarkeit und Sicherheit jeweils „sehr gut“. Sie hatte laut Testauswertung die geringsten Stromkosten unter den Heizdecken. Laut Beurer misst sie 180 x 130 Zentimeter, hat 6 Stufen, schaltet nach 3 Stunden ab, ist bei 30 Grad waschbar und nach OEKO-TEX Standard 100 zertifiziert. Einschränkung: Laut Testauswertung erlaubt der Hersteller insgesamt nur fünf Maschinenwäschen.
 
