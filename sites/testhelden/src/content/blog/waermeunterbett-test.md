@@ -9,7 +9,7 @@ autor: 'christian-tietze'
 affiliate: true
 keyword: 'wärmeunterbett test'
 heroImage: './bilder/waermeunterbett-test.jpg'
-heroAlt: 'Helles Schlafzimmer mit gemachtem Bett, links grüne Fläche mit dem Titel Wärmeunterbetten im Vergleich'
+heroAlt: 'Helles Schlafzimmer mit weiß bezogenem Bett, links nachtblaue Fläche mit dem Titel Wärmeunterbetten im Vergleich'
 ---
 
 Das beste Wärmeunterbett im Test der Stiftung Warentest (test 12/2024) ist das Promed UBS-2.4, gefolgt vom Medisana HU 665, beide mit dem Urteil „gut“. Das Beurer UB 60 heizt zwar gut, kam wegen Schwächen beim Waschen aber nur auf „befriedigend“. Ein Wärmeunterbett braucht laut test.de nur wenige Watt, weil Matratze und Bettdecke die Wärme gut halten.
@@ -69,17 +69,23 @@ Urteile aus test 12/2024 laut produkte-im-test.de und PC-Welt, Ausstattung laut 
 
 ### Promed Wärmeunterbett UBS-2.4
 
+[Beste Wahl](siegel:beste-wahl) [Stiftung Warentest 12/2024](bewertung:urteil=gut)
+
 Das Promed UBS-2.4 ist laut Testauswertung von produkte-im-test.de Testsieger bei den Wärmeunterbetten. Heizfunktion und Handhabung waren „gut“, die Sicherheit „sehr gut“. Laut dieser Auswertung hatte es die niedrigsten Stromkosten aller 13 Modelle im Test. Laut Händlerangaben misst es 150 x 70 Zentimeter, hat 10 Temperaturstufen, eine Schnellaufheizung, Abschaltautomatik und Überhitzungsschutz. Schwäche: Waschen und Trocknen sind mühsam.
 
 **Für wen:** alle, die ein sparsames Unterbett mit feiner Regelung suchen. Zum Angebot: [Promed Wärmeunterbett UBS-2.4](produkt:promed-ubs-2-4).
 
 ### Medisana HU 665
 
+[Preis-Tipp](siegel:preis-tipp) [Stiftung Warentest 12/2024](bewertung:note=2,0)
+
 Das Medisana HU 665 bekam laut PC-Welt „gut“ (2,0) und gilt in der Testauswertung als Preistipp. Heizfunktion „gut“, Sicherheit „sehr gut“, Abstriche gab es bei Bedienung, Aufbewahrung sowie Waschen und Trocknen. Laut Anbieter misst es rund 150 x 80 Zentimeter, hat 3 Temperaturstufen, 60 Watt, einen Überhitzungsschutz und schaltet nach 180 Minuten ab. Gewaschen wird es bei höchstens 30 Grad mit abgenommenem Schalter.
 
 **Für wen:** wer ein einfaches Unterbett zum Vorwärmen sucht. Zum Angebot: [Medisana HU 665](produkt:medisana-hu-665).
 
 ### Beurer UB 60
+
+[Stiftung Warentest 12/2024](bewertung:urteil=befriedigend)
 
 Das Beurer UB 60 heizt laut Testauswertung gut, kam aber insgesamt nur auf „befriedigend“. Der Grund ist die Haltbarkeit: Es darf höchstens fünfmal in die Maschine und läuft dabei messbar ein. Laut Beurer hat es 60 Watt, 4 Temperaturstufen und schaltet nach 3 Stunden von Stufe 4 und 3 auf Stufe 2 zurück.
 

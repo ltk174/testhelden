@@ -9,7 +9,7 @@ autor: 'andreas-beyer'
 affiliate: false
 keyword: 'wirkaufendeinauto erfahrungen'
 heroImage: './bilder/wirkaufendeinauto-erfahrungen.jpg'
-heroAlt: 'Autoschlüssel auf einer Zulassungsbescheinigung neben einem Smartphone, links Titel Auto sofort verkaufen'
+heroAlt: 'Autoschlüssel auf Fahrzeugpapieren neben einem Smartphone, links Titel Auto sofort verkaufen: Erfahrungen'
 ---
 
 wirkaufendeinauto.de ist ein schneller und bequemer Weg, ein Auto loszuwerden: Online bewerten, Termin in einer Filiale, Vertrag unterschreiben, das Geld kommt per Überweisung. Der ADAC fand in seinem Ankaufportal-Vergleich vom Juni 2024 faire Angebote für zwei Verbrenner, berichtet aber in einem Beitrag vom Juli 2026 auch über deutliche Abschläge bei der Begutachtung vor Ort. Entscheidend ist deshalb das Angebot in der Filiale, und den höchsten Preis bringt nach Einschätzung des ADAC in der Regel der Privatverkauf.

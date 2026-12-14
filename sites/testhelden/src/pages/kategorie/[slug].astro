@@ -15,6 +15,6 @@ const { gruppe } = Astro.props as { gruppe: Gruppe };
 	<div class="weit">
 		<p class="vorzeile"><a href="/kategorie/">Kategorien</a></p>
 		<h1>{gruppe.name}</h1>
-		<ArtikelListe artikel={gruppe.artikel} />
+		<ArtikelListe artikel={gruppe.artikel} spalten={3} />
 	</div>
 </Seite>

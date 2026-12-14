@@ -427,6 +427,30 @@ describe('pruefeBlog', () => {
 		assert.ok(ergebnis.warnungen.some((w) => /Autorenfoto ist nur 100×100/.test(w.meldung)));
 	});
 
+	test('Siegel und Bewertung: gültig', () => {
+		const ergebnis = pruefeBlog(
+			blog(dreiArtikel({ text: `${LINKS_AB}\n\n[Beste Wahl](siegel:beste-wahl) [AUTO BILD 03/2026](bewertung:note=1,4)\n\n[ÖKO-TEST 10/2025](bewertung:urteil=sehr-gut)\n\n[Preis-Tipp](siegel:preis-tipp)` })),
+		);
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+	});
+
+	test('Siegel: unbekannt, doppelt, in Überschrift, mit Text im Absatz', () => {
+		erwarteFehler({ text: `${LINKS_AB}\n\n[Testsieger](siegel:testsieger)` }, /Siegel „testsieger“ unbekannt/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n[Beste Wahl](siegel:beste-wahl)\n\n[Beste Wahl](siegel:beste-wahl)` }, /mehrfach im Artikel/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n## Kocher [Beste Wahl](siegel:beste-wahl)` }, /Siegel oder Bewertung in einer Überschrift/);
+		erwarteFehler({ text: `${LINKS_AB}\n\nUnser Favorit: [Beste Wahl](siegel:beste-wahl)` }, /allein in einem eigenen Absatz/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n[Beste Wahl](siegel:beste-wahl) [Preis-Tipp](siegel:preis-tipp)` }, /Höchstens ein Siegel und eine Bewertung je Absatz/);
+	});
+
+	test('Bewertung: Quelle mit Datum, gültige Werte, keine Sternzeichen', () => {
+		erwarteFehler({ text: `${LINKS_AB}\n\n[AUTO BILD](bewertung:note=1,4)` }, /Quelle mit Testdatum/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n[AUTO BILD 2026](bewertung:note=7)` }, /Note zwischen 0,5 und 6/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n[AUTO BILD 2026](bewertung:sterne=5)` }, /erwartet note=…, punkte=… oder urteil=…/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n[Test 2026](bewertung:urteil=super)` }, /Urteil muss eines von/);
+		erwarteFehler({ text: `${LINKS_AB}\n\nUnsere Wertung: ★★★★☆` }, /Sternzeichen „★“/);
+		erwarteFehler({ text: `${LINKS_AB}\n\n[x]: bewertung:note=1` }, /nicht als Referenz-Link/);
+	});
+
 	test('Logo: Pflicht mit Artikeln, ohne Artikel nur Warnung', () => {
 		const { logo, ...ohneLogo } = SITE;
 		erwarteFehler({}, /Logo fehlt/, { site: ohneLogo });

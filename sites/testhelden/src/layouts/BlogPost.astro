@@ -22,6 +22,8 @@ interface Props {
 const { artikel, headings, verwandte, faq } = Astro.props;
 const { title, description, pubDate, updatedDate, category, tags, affiliate, heroImage, heroAlt } = artikel.data;
 const autor = autorVon(artikel.data.autor);
+// Lesezeit: rund 200 Wörter je Minute (Markdown-Quelltext ohne Frontmatter)
+const lesezeit = Math.max(1, Math.round((artikel.body ?? '').split(/\s+/).filter(Boolean).length / 200));
 const url = new URL(artikelUrl(artikel), siteUrl).href;
 
 // Strukturierte Daten: BlogPosting (Autor als Person), BreadcrumbList und FAQPage (aus „Häufige Fragen“).
@@ -47,19 +49,29 @@ const jsonLd = artikelSchema({
 		<nav class="brotkrumen" aria-label="Brotkrumen">
 			<a href="/">Start</a> › <a href={kategorieUrl(category)}>{category}</a>
 		</nav>
-		<header>
+		<header class="kopf">
+			<p class="kicker"><a href={kategorieUrl(category)}>{category}</a></p>
 			<h1>{title}</h1>
-			<p class="meta">
-				{autor && (
+			<p class="vorspann">{description}</p>
+			<div class="byline">
+				{autor?.bild && (
+					<Image class="byline-foto" src={autor.bild} alt="" width={96} height={96} fit="cover" />
+				)}
+				<p class="meta">
+					{autor && (
+						<span class="autor-name">
+							Von <a href={autorPfad(autor.schluessel)} rel="author">{autor.name}</a>
+						</span>
+					)}
 					<span>
-						Von <a href={autorPfad(autor.schluessel)} rel="author">{autor.name}</a> ·{' '}
+						Aktualisiert am <FormattedDate date={updatedDate} />
+						{updatedDate.valueOf() !== pubDate.valueOf() && (
+							<> · veröffentlicht am <FormattedDate date={pubDate} /></>
+						)}
+						{' '}· {lesezeit} Min. Lesezeit
 					</span>
-				)}
-				Zuletzt aktualisiert am <FormattedDate date={updatedDate} />
-				{updatedDate.valueOf() !== pubDate.valueOf() && (
-					<span> · veröffentlicht am <FormattedDate date={pubDate} /></span>
-				)}
-			</p>
+				</p>
+			</div>
 		</header>
 
 		{affiliate && <HinweisBox anrede={site.anrede} />}
@@ -101,43 +113,84 @@ const jsonLd = artikelSchema({
 	{
 		verwandte.length > 0 && (
 			<section class="verwandte" aria-labelledby="verwandte-titel">
-				<h2 id="verwandte-titel">Passende Artikel</h2>
-				<ArtikelListe artikel={verwandte} ueberschrift="h3" />
+				<h2 id="verwandte-titel" class="rubrik">Weiterlesen</h2>
+				<ArtikelListe artikel={verwandte} ueberschrift="h3" spalten={3} />
 			</section>
 		)
 	}
 </Seite>
 
 <style>
-	.artikel,
-	.verwandte {
+	.artikel {
 		max-width: var(--breite-text);
 		margin: 0 auto;
 	}
+	.verwandte {
+		max-width: var(--breite-weit);
+		margin: 4rem auto 0;
+	}
 	.brotkrumen {
-		margin-bottom: 0.75rem;
-		font-size: 0.875rem;
+		margin-bottom: 1.25rem;
+		color: var(--grau);
+		font-size: 0.8rem;
 	}
 	.brotkrumen a {
-		color: var(--farbe-text);
+		color: inherit;
+	}
+	.kopf {
+		margin-bottom: 1.5rem;
 	}
 	h1 {
-		margin: 0 0 0.5rem;
+		margin: 0 0 0.75rem;
+		line-height: 1.1;
+	}
+	.vorspann {
+		margin: 0 0 1.25rem;
+		font-family: var(--schrift-serif);
+		font-size: 1.25rem;
+		line-height: 1.45;
+		color: color-mix(in srgb, var(--farbe-text) 80%, transparent);
+	}
+	.byline {
+		display: flex;
+		gap: 0.75rem;
+		align-items: center;
+		padding: 0.85rem 0;
+		border-top: 1px solid var(--linie);
+		border-bottom: 1px solid var(--linie);
+	}
+	.byline-foto {
+		flex: none;
+		width: 2.75rem;
+		height: 2.75rem;
+		border-radius: 50%;
+		object-fit: cover;
 	}
 	.meta {
-		margin: 0 0 1.25rem;
-		font-size: 0.9rem;
+		display: flex;
+		flex-direction: column;
+		margin: 0;
+		color: var(--grau);
+		font-size: 0.85rem;
+		line-height: 1.45;
+	}
+	.autor-name {
+		color: var(--farbe-text);
+		font-weight: 600;
+	}
+	.autor-name a {
+		color: inherit;
 	}
 	.titelbild {
 		width: 100%;
 		height: auto;
-		margin-bottom: 1.5rem;
-		border-radius: 6px;
+		margin-bottom: 2rem;
 	}
 	.artikel-fuss {
 		margin-top: 2.5rem;
 		padding-top: 1rem;
-		border-top: 1px solid color-mix(in srgb, var(--farbe-text) 15%, transparent);
+		border-top: 1px solid var(--linie);
+		font-size: 0.9rem;
 	}
 	.artikel-fuss p {
 		margin: 0 0 0.5rem;
@@ -153,13 +206,29 @@ const jsonLd = artikelSchema({
 	.tags a {
 		display: inline-block;
 		padding: 0.15rem 0.6rem;
-		border-radius: 999px;
-		background: var(--farbe-flaeche);
+		border: 1px solid var(--linie);
 		color: var(--farbe-text);
-		font-size: 0.875rem;
+		font-size: 0.8rem;
 		text-decoration: none;
 	}
-	.verwandte {
-		margin-top: 3rem;
+	.rubrik {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		margin: 0 0 1.5rem;
+		font-family: var(--schrift);
+		font-size: 0.85rem;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+	}
+	.rubrik::after {
+		content: '';
+		flex: 1;
+		border-top: 1px solid var(--linie);
+	}
+	@media (min-width: 48rem) {
+		h1 {
+			font-size: 3rem;
+		}
 	}
 </style>

@@ -1,36 +1,43 @@
 ---
+// Artikelkarten im Magazinstil: Bild, Rubrik, Titel in der Serife, Vorspann, Autor und Datum.
 import { Image } from 'astro:assets';
 import { type Artikel, artikelUrl, kategorieUrl } from '../lib/artikel';
+import { autorVon } from '../lib/autor';
 import FormattedDate from './FormattedDate.astro';
 
 interface Props {
 	artikel: Artikel[];
 	ueberschrift?: 'h2' | 'h3';
+	/** Spalten ab Tablet-Breite */
+	spalten?: 2 | 3;
 }
 
-const { artikel, ueberschrift = 'h2' } = Astro.props;
+const { artikel, ueberschrift = 'h2', spalten = 2 } = Astro.props;
 const H = ueberschrift;
 ---
 
-<ul class="artikel-liste">
+<ul class:list={['artikel-liste', `spalten-${spalten}`]}>
 	{
 		artikel.map((a) => (
 			<li>
 				<article>
 					{a.data.heroImage && (
-						<a href={artikelUrl(a)} tabindex="-1" aria-hidden="true">
+						<a class="bild" href={artikelUrl(a)} tabindex="-1" aria-hidden="true">
 							<Image class="vorschau" src={a.data.heroImage} alt="" width={600} height={315} />
 						</a>
 					)}
+					<p class="kicker">
+						<a href={kategorieUrl(a.data.category)}>{a.data.category}</a>
+					</p>
 					<H class="titel">
 						<a href={artikelUrl(a)}>{a.data.title}</a>
 					</H>
+					<p class="vorspann">{a.data.description}</p>
 					<p class="meta">
-						<a href={kategorieUrl(a.data.category)}>{a.data.category}</a> · aktualisiert am{' '}
+						{autorVon(a.data.autor)?.name && <>{autorVon(a.data.autor)?.name} · </>}
 						<FormattedDate date={a.data.updatedDate} />
 						{a.data.draft && <strong> · Entwurf</strong>}
 					</p>
-					<p>{a.data.description}</p>
 				</article>
 			</li>
 		))
@@ -40,28 +47,43 @@ const H = ueberschrift;
 <style>
 	.artikel-liste {
 		display: grid;
-		gap: 1rem;
+		gap: 2rem 1.75rem;
 		margin: 0;
 		padding: 0;
 		list-style: none;
 	}
 	article {
+		display: flex;
+		flex-direction: column;
 		height: 100%;
-		padding: 1rem;
-		border: 1px solid color-mix(in srgb, var(--farbe-text) 15%, transparent);
-		border-top: 4px solid var(--farbe-primaer);
-		border-radius: 6px;
+		padding-bottom: 1.25rem;
+		border-bottom: 1px solid var(--linie);
+	}
+	.bild {
+		display: block;
+		margin-bottom: 0.9rem;
+		overflow: hidden;
 	}
 	.vorschau {
 		display: block;
 		width: 100%;
 		height: auto;
-		margin-bottom: 0.75rem;
-		border-radius: 4px;
+	}
+	@media (prefers-reduced-motion: no-preference) {
+		.vorschau {
+			transition: transform 0.4s ease;
+		}
+		article:hover .vorschau {
+			transform: scale(1.03);
+		}
+	}
+	.kicker {
+		margin-bottom: 0.35rem;
 	}
 	.titel {
-		margin: 0 0 0.25rem;
-		font-size: 1.2rem;
+		margin: 0 0 0.5rem;
+		font-size: 1.3rem;
+		line-height: 1.22;
 	}
 	.titel a {
 		color: var(--farbe-text);
@@ -70,17 +92,28 @@ const H = ueberschrift;
 	.titel a:hover {
 		color: var(--farbe-primaer);
 		text-decoration: underline;
+		text-decoration-color: var(--farbe-akzent);
+	}
+	.vorspann {
+		margin: 0 0 0.75rem;
+		font-family: var(--schrift-serif);
+		font-size: 1rem;
+		line-height: 1.5;
+		color: color-mix(in srgb, var(--farbe-text) 85%, transparent);
 	}
 	.meta {
-		margin: 0 0 0.5rem;
-		font-size: 0.875rem;
+		margin: auto 0 0;
+		color: var(--grau);
+		font-size: 0.8rem;
 	}
-	p {
-		margin: 0;
-	}
-	@media (min-width: 48rem) {
+	@media (min-width: 40rem) {
 		.artikel-liste {
 			grid-template-columns: repeat(2, 1fr);
+		}
+	}
+	@media (min-width: 60rem) {
+		.spalten-3 {
+			grid-template-columns: repeat(3, 1fr);
 		}
 	}
 </style>

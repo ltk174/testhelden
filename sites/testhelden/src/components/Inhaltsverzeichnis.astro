@@ -46,14 +46,19 @@ for (const h of Astro.props.headings) {
 
 <style>
 	.toc {
-		margin: 0 0 2rem;
-		padding: 0.75rem 1rem;
-		border-radius: 6px;
+		margin: 0 0 2.5rem;
+		padding: 1rem 1.25rem;
+		border-top: 2px solid var(--farbe-primaer);
 		background: var(--farbe-flaeche);
+		font-size: 0.95rem;
 	}
 	summary {
 		cursor: pointer;
+		color: var(--farbe-akzent);
+		font-size: 0.75rem;
 		font-weight: 700;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
 	}
 	ol {
 		margin: 0.5rem 0 0;
@@ -68,5 +73,10 @@ for (const h of Astro.props.headings) {
 	}
 	a {
 		color: var(--farbe-text);
+		text-decoration: none;
+	}
+	a:hover {
+		text-decoration: underline;
+		text-decoration-color: var(--farbe-akzent);
 	}
 </style>

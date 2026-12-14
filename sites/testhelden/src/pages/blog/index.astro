@@ -9,6 +9,6 @@ const artikel = await alleArtikel();
 <Seite title="Alle Artikel">
 	<div class="weit">
 		<h1>Alle Artikel</h1>
-		{artikel.length ? <ArtikelListe artikel={artikel} /> : <p>Hier erscheinen bald die ersten Artikel.</p>}
+		{artikel.length ? <ArtikelListe artikel={artikel} spalten={3} /> : <p>Hier erscheinen bald die ersten Artikel.</p>}
 	</div>
 </Seite>

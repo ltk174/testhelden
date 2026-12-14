@@ -35,7 +35,8 @@ dieses Blogs. Die Canva-Vorlage steht in site.config.json unter `canva.vorlageId
 - Farben: wie `farben` in site.config.json (Fläche `primaer`, Hervorhebung `akzent`, Text `text`/`hintergrund`)
 - Bildsprache: helle Fotos aus der Canva-Bibliothek, Gegenstände im Alltag (Küche, Wohnzimmer, Garten), natürliches
   Licht, keine erkennbaren Marken
-- Aufbau: Motiv rechts, Titel links auf grüner Fläche (`primaer`), kleine Kategorie-Zeile in `akzent` darüber
+- Aufbau: Motiv rechts, Titel links auf nachtblauer Fläche (`primaer` #14213d), Titel in Serifenschrift, kleine
+  Kategorie-Zeile in Messing (`akzent`, im Bild heller #b8862f) darüber, dünne Messinglinie; ruhig und hochwertig wie ein Magazin
 - Grafiken im Text (Schaubild, Vergleich, Steckbrief): helle Fläche (`flaeche`), Linien in `primaer`,
   Hervorhebungen in `akzent`, flache Symbole statt Fotos, große Schrift
 - Titeltext im Bild: kurz (höchstens 6 Wörter), sinngleich mit dem Artikeltitel, ohne Jahreszahl
