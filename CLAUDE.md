@@ -1,7 +1,15 @@
-# Tester-Helden: Arbeitsregeln
+# Tester-Helden und Luxus-Familienurlaub: Arbeitsregeln
 
-Ein Repository für den Verbraucher-Blog **Tester-Helden** (tester-helden.de): Produkte und Dienstleistungen für Privatpersonen in Deutschland.
-Geld verdient der Blog auf zwei Wegen, oft im selben Artikel:
+Ein Repository für zwei Blogs mit gleichem Aufbau (Magazinlayout, Siegel und Sterne, eigener Content-Plan je Blog):
+
+- **Tester-Helden** (tester-helden.de, Ordner `sites/testhelden`): Produkte und Dienstleistungen für Privatpersonen
+  in Deutschland.
+- **Luxus-Familienurlaub** (luxus-familienurlaub.de, Ordner und Blog-ID `luxusfamilienurlaub`): gehobene
+  Familienreisen (Familienhotels, Resorts, Fernreisen, Kreuzfahrten, Ferienhäuser). Vor allem Awin, dazu Amazon für
+  Gepäck und Reisezubehör.
+
+Die Regeln gelten für beide Blogs; wo ein Blog abweicht, steht es dabei. Geld verdienen die Blogs auf zwei Wegen, oft
+im selben Artikel:
 
 - **Amazon** (Produkte, `produkt:`-Links, Tracking-ID `amazonTag`)
 - **Partnernetzwerke** Awin und financeAds (Verträge und Dienstleistungen wie Versicherungen oder Ferienwohnungen,
@@ -21,6 +29,8 @@ packages/affiliate/               Remark-Plugins für produkt:-, anbieter:-Links
                                   Prüfskript (affiliate-check), strukturierte Daten
 sites/vorlage/                    Ausgangspunkt für neue Blogs (nicht veröffentlichen)
 sites/testhelden/                 der Blog Tester-Helden (Ordner und Blog-ID bleiben „testhelden“)
+sites/luxusfamilienurlaub/        der Blog Luxus-Familienurlaub (gleicher Aufbau wie sites/testhelden; darunter
+                                  dieselben Dateien, dazu public/schriften/ mit der Schrift Jost)
   site.config.json                blogId, Name, Domain, Sprache, Anrede, amazonTag, Farben, Hosting,
                                   canva (ordnerId, vorlageId), autoren, logo (datei, zeichen),
                                   partnernetzwerke (awin.publisherId, financeads.adspaceId)
@@ -38,9 +48,9 @@ sites/testhelden/                 der Blog Tester-Helden (Ordner und Blog-ID ble
 Befehle (im Repository-Wurzelverzeichnis):
 
 - `npm install`: einmal pro Sitzung bzw. nach neuem Blog
-- `npm run check -w sites/testhelden`: Prüfskript (Exit-Code 1 bei Fehlern)
-- `npm run build -w sites/testhelden`: Prüfung + Astro-Build + Prüfung der gebauten Seite
-- `npm run dev -w sites/testhelden`: Dev-Server (zeigt auch Entwürfe mit `draft: true`)
+- `npm run check -w sites/<ordner>`: Prüfskript (Exit-Code 1 bei Fehlern)
+- `npm run build -w sites/<ordner>`: Prüfung + Astro-Build + Prüfung der gebauten Seite
+- `npm run dev -w sites/<ordner>`: Dev-Server (zeigt auch Entwürfe mit `draft: true`)
 - `npm test`: Tests des Affiliate-Pakets (inkl. Ende-zu-Ende-Build)
 - `npm run neuer-blog -- --domain … --blog-id … --name … --sprache de-DE [--anrede du] [--ordner …] [--tag …-21] [--farben …]`
 - `npm run farben-pruefen -- "<Vorschlag 1>" "<Vorschlag 2>" "<Vorschlag 3>"`
@@ -51,9 +61,16 @@ Befehle (im Repository-Wurzelverzeichnis):
 
 ## Content-Plan
 
-- Google Sheet „Content-Plan Testhelden“:
-  https://docs.google.com/spreadsheets/d/1UCa6AM8KxHqtnUdqkDWiHGDfjGauzxWPwyVidQrKIvw/edit
-  (Spreadsheet-ID `1UCa6AM8KxHqtnUdqkDWiHGDfjGauzxWPwyVidQrKIvw`, Zugriff über den Google-Drive-/Sheets-Connector).
+- Je Blog ein eigenes Google Sheet mit gleichem Aufbau (Zugriff über den Google-Drive-/Sheets-Connector). Skills, die
+  „den Content-Plan“ öffnen, nehmen das Sheet des jeweiligen Blogs; ohne Blog-Angabe beide nacheinander.
+
+  | Blog-ID | Sheet | Spreadsheet-ID |
+  | --- | --- | --- |
+  | `testhelden` | „Content-Plan Testhelden“ | `1UCa6AM8KxHqtnUdqkDWiHGDfjGauzxWPwyVidQrKIvw` |
+  | `luxusfamilienurlaub` | „Content-Plan Luxus-Familienurlaub“ | `1aT2tI0B80VTEnuk9JfeecIJEoXoTCu-3gi1RwLIV33A` |
+
+  Links: https://docs.google.com/spreadsheets/d/1UCa6AM8KxHqtnUdqkDWiHGDfjGauzxWPwyVidQrKIvw/edit und
+  https://docs.google.com/spreadsheets/d/1aT2tI0B80VTEnuk9JfeecIJEoXoTCu-3gi1RwLIV33A/edit
 - Tabs: **Blogs**, **Keywords**, **Produkte**, **Anbieter**, **Kategorien**, **Partnerprogramme**, **Autoren**, dazu
   „Listen“ (erlaubte Werte, SERP-Faktoren) und „Anleitung“. Gebietsschema de_DE: Formeln mit `;` und Dezimalkomma.
 - Farbe der Spaltenköpfe: blau = Nutzer, grün = Claude, braun = beide, grau = Formel.
@@ -98,7 +115,8 @@ Regeln aus dem Sheet:
 
 - **Score** = Suchvolumen × (100 − Konkurrenz) / 100 × SERP-Faktor. **Wert** = Score × CPC. Das Sheet rechnet selbst;
   die Reihenfolge beim Schreiben richtet sich nach Priorität, dann Wert.
-- **Amazon-Tracking-ID:** `ltkholdings-21` (Entscheidung des Nutzers, auch von mama-und-mehr.de genutzt). Tab Blogs ist
+- **Amazon-Tracking-ID:** `ltkholdings-21` für beide Blogs (Entscheidung des Nutzers, auch von mama-und-mehr.de
+  genutzt; für Luxus-Familienurlaub am 15.12.2026 bestätigt). Tab Blogs ist
   maßgeblich; weicht `amazonTag` in `site.config.json` ab, stoppen und nachfragen. Nie selbst eine ID erfinden. Neue
   IDs vor dem Eintragen mit der Creators API prüfen (`getItems` mit der ID als `partnerTag`).
 - **Freigegebenes Produkt:** Tab Produkte „Geprüft“ = ja (setzt der Nutzer) und API-Check „ok“. ASINs nur aus einer
@@ -125,9 +143,10 @@ Regeln aus dem Sheet:
 - **Nie Autoren erfinden.** Für Themen ohne passenden Autor den Nutzer nach Name, Profiltext und Foto fragen; bis
   dahin bleibt das Keyword „Freigegeben“ mit Notiz „Autor fehlt: <Bereich>“ liegen.
 - Vorhandene Autoren stammen aus `affiliate-blogs` (Andreas Beyer, Timon Berger, Alexander Meissner,
-  Christian Tietze; Lena Bergmann und Jonas Winter derzeit ohne Thema) und KMU-Wissen (Lars-Timon Kohrt). Ihre
-  Profiltexte sind auf die Themen von Tester-Helden zugeschnitten (Wunsch des Nutzers) und nennen die anderen Blogs
-  nicht. Keine erfundenen Erfahrungen oder eigenen Tests in Profilen; Änderungen nur nach Freigabe durch den Nutzer.
+  Christian Tietze; Lena Bergmann und Jonas Winter) und KMU-Wissen (Lars-Timon Kohrt). Ihre Profiltexte sind auf die
+  Themen des jeweiligen Blogs zugeschnitten (Wunsch des Nutzers) und nennen die anderen Blogs nicht.
+  Luxus-Familienurlaub: Lena Bergmann (Familienhotels, Resorts, Kinderbetreuung) und Jonas Winter (Fernreisen,
+  Kreuzfahrten, Ferienhäuser, Reisegepäck, Reiseschutz), Profile vom Nutzer am 15.12.2026 freigegeben. Keine erfundenen Erfahrungen oder eigenen Tests in Profilen; Änderungen nur nach Freigabe durch den Nutzer.
 - Ich- oder Wir-Erfahrungen eines Autors nur in der Praxis-Notiz (siehe unten).
 
 ## Keyword-Kriterien
@@ -149,7 +168,7 @@ Regeln aus dem Sheet:
 
 ## Schreiben
 
-- Sprache laut `site.config.json`, Anrede laut `anrede` (Tester-Helden: du), Ton laut `STIL.md`. Keine Floskeln.
+- Sprache laut `site.config.json`, Anrede laut `anrede` (Tester-Helden: du, Luxus-Familienurlaub: Sie), Ton laut `STIL.md`. Keine Floskeln.
 - 1.200 bis 2.000 Wörter. Die Einleitung beantwortet die Suchfrage in 3 Sätzen.
 - **„Test“-Keywords:** Wir testen nicht selbst. Artikel werten Tests von Stiftung Warentest, ÖKO-TEST und
   Fachmagazinen aus (mit Link und Testdatum) und vergleichen Herstellerangaben. Titel wie „Slow Juicer Test:
@@ -231,14 +250,15 @@ Regeln aus dem Sheet:
 
 ## Veröffentlichen
 
-- Vor jedem Commit `npm run check -w sites/testhelden` und `npm run build -w sites/testhelden`. Fehler beheben,
+- Vor jedem Commit `npm run check -w sites/<ordner>` und `npm run build -w sites/<ordner>` für jeden geänderten Blog. Fehler beheben,
   nichts mit Fehlern committen.
 - Taktgrenze aus Tab Blogs einhalten (veröffentlichte Artikel der letzten 7 Tage).
 - Arbeiten auf einem Branch `claude/…`; ein Pull Request je Runde, darin je Artikel eine FAKTENCHECK-LISTE
   (Behauptung + Quelle-Link), bei Vergleichen auch die geprüften Preis- bzw. Produktseiten.
 - **Automatisch veröffentlichen:** nach bestandener Prüfung Pull Request erstellen, sofort mergen (squash) und im
   Content-Plan als „Veröffentlicht“ eintragen; „Review“ nur, wenn der Nutzer `--review` bzw. „nur zur Prüfung“ verlangt.
-- Domain: **tester-helden.de** (Entscheidung des Nutzers vom 11.12.2026, Name „Tester-Helden“). Ist der Blog im Tab
+- Domains: **tester-helden.de** (Entscheidung des Nutzers vom 11.12.2026, Name „Tester-Helden“) und
+  **luxus-familienurlaub.de** (Entscheidung vom 15.12.2026, Name „Luxus-Familienurlaub“). Ist der Blog im Tab
   Blogs nicht „Aktiv“ oder die Domain dort leer: Artikel nicht veröffentlichen, sondern als Entwurf (`draft: true`)
   bzw. mit Status „Review“ ablegen und nachfragen.
 - Änderungen in `packages/` lösen Builds aller Blogs aus.
@@ -319,8 +339,13 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
 - **Layout Tester-Helden:** Magazinstil (Kopfzeile, Logo mittig, Rubriken aus den Kategorien, Aufmacher auf der
   Startseite, Serifenschrift aus Systemschriften `--schrift-serif`), Farben „Tinte & Messing“ (Entscheidung des
   Nutzers vom 14.12.2026).
+- **Layout Luxus-Familienurlaub:** dasselbe Magazinlayout (Kopie von sites/testhelden), Farben „Bordeaux & Champagner“,
+  Logo „Koffer-Symbol“ in Jost, Überschriften und Rubriken in Jost (`--schrift-titel`), Fließtext in Systemschrift
+  (Entscheidungen des Nutzers vom 15.12.2026: moderne statt Serifenschrift). Layout-Änderungen an Tester-Helden
+  gelten nicht automatisch hier (Kopie).
 - **Keine Fremdinhalte:** keine externen Skripte, Schriften, Tracker, Embeds, keine Vergleichsrechner-iframes.
-  Schrift im Logo nur als Pfade. Kein JavaScript. Bei Layout-Änderungen Lighthouse nachmessen (Ziel 100, CLS 0).
+  Schrift im Logo nur als Pfade. Eigene Schriftdateien nur lokal unter `public/schriften/` (OFL-Lizenz daneben),
+  mit `font-display: optional` und Preload (Luxus-Familienurlaub: Jost). Kein JavaScript. Bei Layout-Änderungen Lighthouse nachmessen (Ziel 100, CLS 0).
 - **Rechtstexte:** Impressum, Datenschutz und Transparenz lesen ihre Angaben aus `betreiber.json` und `site.config.json`.
   Datenschutz und Transparenz nennen Amazon, Awin und financeAds. Rechtliche Texte und `betreiber.json` ändert nur der
   Nutzer bzw. nach seiner Freigabe.

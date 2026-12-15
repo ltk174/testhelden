@@ -1,0 +1,145 @@
+---
+// Magazin-Kopf: Kopfzeile, Logo mittig, doppelte Linie, Rubriken in Versalien.
+import { logoInline } from '../lib/logo';
+import { alleArtikel, kategorien, kategorieUrl } from '../lib/artikel';
+import { site } from '../site';
+
+const rubriken = kategorien(await alleArtikel()).map((g) => ({ href: kategorieUrl(g.name), text: g.name }));
+const links = [...rubriken, { href: '/blog/', text: 'Alle Artikel' }, { href: '/ueber-uns/', text: 'Über uns' }];
+const pfad = Astro.url.pathname;
+const logo = logoInline();
+---
+
+<header class="kopf">
+	<div class="kopfzeile">
+		<div class="kopfzeile-innen">
+			<span>Familienurlaub mit Anspruch · mit Quellen</span>
+			<a href="/transparenz/">So arbeiten wir</a>
+		</div>
+	</div>
+	<div class="kopf-innen">
+		{
+			logo ? (
+				<a class="marke" href="/" aria-label={site.name} data-logo>
+					<Fragment set:html={logo} />
+				</a>
+			) : (
+				<a class="marke" href="/">
+					{site.name}
+				</a>
+			)
+		}
+		<nav aria-label="Hauptnavigation">
+			<ul>
+				{
+					links.map((l) => (
+						<li>
+							<a href={l.href} aria-current={pfad === l.href ? 'page' : undefined}>
+								{l.text}
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</nav>
+	</div>
+</header>
+
+<style>
+	.kopf {
+		background: var(--farbe-hintergrund);
+	}
+	.kopfzeile {
+		background: var(--farbe-primaer);
+		color: #fff;
+		font-size: 0.7rem;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+	}
+	.kopfzeile-innen {
+		display: flex;
+		justify-content: space-between;
+		gap: 1rem;
+		max-width: var(--breite-weit);
+		margin: 0 auto;
+		padding: 0.4rem var(--rand);
+	}
+	.kopfzeile a {
+		color: color-mix(in srgb, var(--farbe-akzent) 35%, #fff);
+		text-decoration: none;
+		white-space: nowrap;
+	}
+	.kopfzeile a:hover {
+		text-decoration: underline;
+	}
+	.kopf-innen {
+		max-width: var(--breite-weit);
+		margin: 0 auto;
+		padding: 1.1rem var(--rand) 0;
+		text-align: center;
+	}
+	.marke {
+		display: inline-block;
+		color: var(--farbe-text);
+		font-family: var(--schrift-titel);
+		font-weight: 700;
+		font-size: 1.75rem;
+		text-decoration: none;
+	}
+	.marke :global(svg.logo) {
+		display: block;
+		width: auto;
+		height: 2.5rem;
+	}
+	nav {
+		margin-top: 0.9rem;
+		border-top: 3px double color-mix(in srgb, var(--farbe-text) 40%, transparent);
+		border-bottom: 1px solid var(--linie);
+	}
+	ul {
+		display: flex;
+		justify-content: center;
+		gap: 0 1.5rem;
+		margin: 0;
+		padding: 0;
+		overflow-x: auto;
+		list-style: none;
+		scrollbar-width: none;
+	}
+	li {
+		flex: none;
+	}
+	nav a {
+		display: inline-block;
+		padding: 0.6rem 0;
+		color: var(--farbe-text);
+		font-size: 0.78rem;
+		font-weight: 600;
+		letter-spacing: 0.12em;
+		text-decoration: none;
+		text-transform: uppercase;
+	}
+	nav a:hover,
+	nav a[aria-current='page'] {
+		color: var(--farbe-primaer);
+		box-shadow: inset 0 -2px 0 var(--farbe-akzent);
+	}
+	@media (max-width: 39.99rem) {
+		.kopfzeile-innen span {
+			overflow: hidden;
+			text-overflow: ellipsis;
+			white-space: nowrap;
+		}
+		ul {
+			justify-content: flex-start;
+		}
+	}
+	@media (min-width: 40rem) {
+		.kopf-innen {
+			padding-top: 1.5rem;
+		}
+		.marke :global(svg.logo) {
+			height: 3.25rem;
+		}
+	}
+</style>

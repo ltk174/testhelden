@@ -1,0 +1,175 @@
+---
+import { webseiteSchema } from '@blogs/affiliate/schema';
+import { Image } from 'astro:assets';
+import ArtikelListe from '../components/ArtikelListe.astro';
+import FormattedDate from '../components/FormattedDate.astro';
+import Seite from '../layouts/Seite.astro';
+import { alleArtikel, artikelUrl, kategorieUrl } from '../lib/artikel';
+import { autorVon } from '../lib/autor';
+import { site } from '../site';
+
+const artikel = await alleArtikel();
+const [aufmacher, ...weitere] = artikel;
+const neueste = weitere.slice(0, 9);
+const autor = autorVon(aufmacher?.data.autor);
+const jsonLd = webseiteSchema(site);
+---
+
+<Seite title={site.name} jsonLd={jsonLd}>
+	<div class="weit">
+		<h1 class="sr-only">{site.name}: {site.beschreibung}</h1>
+
+		{
+			aufmacher ? (
+				<article class="aufmacher">
+					{aufmacher.data.heroImage && (
+						<a class="bild" href={artikelUrl(aufmacher)} tabindex="-1" aria-hidden="true">
+							<Image
+								src={aufmacher.data.heroImage}
+								alt=""
+								width={1200}
+								height={630}
+								widths={[600, 900, 1200]}
+								sizes="(min-width: 60rem) 40rem, 100vw"
+								loading="eager"
+								fetchpriority="high"
+							/>
+						</a>
+					)}
+					<div class="text">
+						<p class="kicker">
+							<a href={kategorieUrl(aufmacher.data.category)}>{aufmacher.data.category}</a> · Neu
+						</p>
+						<h2>
+							<a href={artikelUrl(aufmacher)}>{aufmacher.data.title}</a>
+						</h2>
+						<p class="vorspann">{aufmacher.data.description}</p>
+						<p class="meta">
+							{autor && <>Von {autor.name} · </>}
+							<FormattedDate date={aufmacher.data.updatedDate} />
+						</p>
+					</div>
+				</article>
+			) : (
+				<p>Hier erscheinen bald die ersten Artikel.</p>
+			)
+		}
+
+		<section class="methode" aria-labelledby="methode-titel">
+			<h2 id="methode-titel" class="kicker">So arbeiten wir</h2>
+			<ul>
+				<li><strong>Quellen statt Prospektsprache.</strong> Wir werten Angaben der Hotels und Anbieter, offizielle Klassifizierungen und Tests von Stiftung Warentest, ADAC und Fachmagazinen aus, mit Quelle und Datum.</li>
+				<li><strong>Siegel mit Begründung.</strong> „Beste Wahl“ oder „Preis-Tipp“ sind Empfehlungen der Redaktion, Sterne nur aus zitierten Testnoten.</li>
+				<li><strong>Offen bei Werbung.</strong> Mit * markierte Links sind Partnerlinks. <a href="/transparenz/">Mehr zur Methode</a></li>
+			</ul>
+		</section>
+
+		{
+			neueste.length > 0 && (
+				<section aria-labelledby="neueste">
+					<h2 id="neueste" class="rubrik">Neueste Artikel</h2>
+					<ArtikelListe artikel={neueste} ueberschrift="h3" spalten={3} />
+					{weitere.length > neueste.length && (
+						<p class="mehr">
+							<a href="/blog/">Alle Artikel ansehen</a>
+						</p>
+					)}
+				</section>
+			)
+		}
+	</div>
+</Seite>
+
+<style>
+	.aufmacher {
+		display: grid;
+		gap: 1.25rem;
+		align-items: center;
+		padding-bottom: 2rem;
+		border-bottom: 1px solid var(--linie);
+	}
+	.aufmacher .bild,
+	.aufmacher img {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+	.aufmacher h2 {
+		margin: 0 0 0.75rem;
+		font-size: 1.85rem;
+		line-height: 1.15;
+	}
+	.aufmacher h2 a {
+		color: var(--farbe-text);
+		text-decoration: none;
+	}
+	.aufmacher h2 a:hover {
+		text-decoration: underline;
+		text-decoration-color: var(--farbe-akzent);
+	}
+	.vorspann {
+		font-family: var(--schrift-titel);
+		font-size: 1.15rem;
+		line-height: 1.5;
+		color: color-mix(in srgb, var(--farbe-text) 85%, transparent);
+	}
+	.meta {
+		margin: 0;
+		color: var(--grau);
+		font-size: 0.85rem;
+	}
+	.methode {
+		margin: 2rem 0 2.5rem;
+		padding: 1.25rem 1.5rem;
+		background: var(--farbe-flaeche);
+	}
+	.methode h2 {
+		margin: 0 0 0.75rem;
+	}
+	.methode ul {
+		display: grid;
+		gap: 0.75rem 2rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+		font-size: 0.95rem;
+		line-height: 1.5;
+	}
+	.methode strong {
+		display: block;
+		font-family: var(--schrift-titel);
+		font-size: 1.05rem;
+		color: var(--farbe-primaer);
+	}
+	.rubrik {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		margin: 0 0 1.5rem;
+		font-size: 0.85rem;
+		font-family: var(--schrift);
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+	}
+	.rubrik::after {
+		content: '';
+		flex: 1;
+		border-top: 1px solid var(--linie);
+	}
+	.mehr {
+		margin-top: 2rem;
+		text-align: center;
+	}
+	@media (min-width: 60rem) {
+		.aufmacher {
+			grid-template-columns: 7fr 5fr;
+			gap: 2.5rem;
+		}
+		.aufmacher h2 {
+			font-size: 2.5rem;
+		}
+		.methode ul {
+			grid-template-columns: repeat(3, 1fr);
+		}
+	}
+</style>
