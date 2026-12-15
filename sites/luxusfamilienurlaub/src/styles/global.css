@@ -1,0 +1,405 @@
+/*
+  Grundstil, mobile-first. Farben kommen aus site.config.json (CSS-Variablen in BaseHead.astro).
+  Fließtext in Systemschriften; Überschriften, Rubriken und Logo in Jost (OFL, lokal unter
+  public/schriften/, keine externen Anfragen). font-display: optional verhindert Layout-Verschiebungen.
+*/
+
+@font-face {
+	font-family: 'Jost';
+	font-style: normal;
+	font-display: optional;
+	font-weight: 100 900;
+	src: url('/schriften/jost.woff2') format('woff2');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+		U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+	--breite-text: 44rem;
+	--breite-weit: 68rem;
+	--rand: 1rem;
+	--schrift: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	/* Überschriften und Rubriken: Jost wie im Logo, sonst moderne Systemschrift */
+	--schrift-titel: 'Jost', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+	--grau: color-mix(in srgb, var(--farbe-text) 68%, transparent);
+	--schrift-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	--linie: color-mix(in srgb, var(--farbe-text) 15%, transparent);
+}
+
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
+}
+
+html {
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+	scroll-padding-top: 1rem;
+}
+
+body {
+	margin: 0;
+	background: var(--farbe-hintergrund);
+	color: var(--farbe-text);
+	font-family: var(--schrift);
+	font-size: 1.0625rem;
+	line-height: 1.65;
+	overflow-wrap: break-word;
+	hyphens: auto;
+}
+
+main {
+	max-width: var(--breite-weit);
+	margin: 0 auto;
+	padding: 1.5rem var(--rand) 0;
+}
+
+.weit {
+	max-width: var(--breite-weit);
+	margin: 0 auto;
+}
+
+.eng {
+	max-width: var(--breite-text);
+	margin: 0 auto;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	font-family: var(--schrift-titel);
+	font-weight: 700;
+	line-height: 1.2;
+	letter-spacing: -0.005em;
+	hyphens: manual;
+	text-wrap: balance;
+}
+h1 {
+	font-size: 2rem;
+	margin: 0 0 1rem;
+}
+h2 {
+	font-size: 1.5rem;
+	margin: 2.5rem 0 0.75rem;
+}
+h3 {
+	font-size: 1.2rem;
+	margin: 1.75rem 0 0.5rem;
+}
+
+a {
+	color: var(--farbe-primaer);
+	text-decoration-color: color-mix(in srgb, var(--farbe-akzent) 70%, transparent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.18em;
+}
+a:hover {
+	text-decoration-color: currentColor;
+}
+
+/* Rubrikzeile über Titeln (Kategorie) */
+.kicker {
+	margin: 0 0 0.5rem;
+	color: var(--farbe-akzent);
+	font-family: var(--schrift);
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+.kicker a {
+	color: inherit;
+	text-decoration: none;
+}
+
+/* Fließtext der Artikel in der Systemschrift; Überschriften in Jost */
+.prose {
+	font-family: var(--schrift);
+	font-size: 1.0625rem;
+	line-height: 1.7;
+}
+.prose h2 {
+	padding-top: 1.25rem;
+	border-top: 1px solid var(--linie);
+}
+.prose table,
+.prose .vergleich-stand,
+.prose .praxis-notiz,
+.prose .bewertung,
+.prose blockquote {
+	font-family: var(--schrift);
+}
+.prose li::marker {
+	color: var(--farbe-akzent);
+}
+a:focus-visible,
+summary:focus-visible {
+	outline: 3px solid var(--farbe-akzent);
+	outline-offset: 2px;
+}
+
+p,
+ul,
+ol {
+	margin: 0 0 1rem;
+}
+
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+hr {
+	border: none;
+	border-top: 1px solid var(--linie);
+	margin: 2rem 0;
+}
+
+blockquote {
+	margin: 1.75rem 0;
+	padding: 0.25rem 0 0.25rem 1.25rem;
+	border-left: 3px solid var(--farbe-akzent);
+	font-style: italic;
+}
+blockquote > :last-child {
+	margin-bottom: 0;
+}
+
+code {
+	padding: 0.1em 0.3em;
+	border-radius: 3px;
+	background: var(--farbe-flaeche);
+	font-family: var(--schrift-mono);
+	font-size: 0.9em;
+}
+pre {
+	overflow-x: auto;
+	padding: 1rem;
+	border-radius: 6px;
+}
+pre > code {
+	padding: 0;
+	background: none;
+}
+
+/* Tabellen scrollen auf kleinen Bildschirmen seitlich, statt das Layout zu sprengen. */
+table {
+	display: block;
+	max-width: 100%;
+	overflow-x: auto;
+	margin: 1.5rem 0;
+	border-collapse: collapse;
+	font-size: 0.95rem;
+	line-height: 1.5;
+}
+th,
+td {
+	padding: 0.65rem 0.85rem;
+	border-bottom: 1px solid var(--linie);
+	text-align: left;
+	vertical-align: top;
+}
+th {
+	border-bottom: 2px solid var(--farbe-primaer);
+	color: var(--farbe-primaer);
+	font-size: 0.78rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	white-space: nowrap;
+}
+tbody tr:nth-child(even) td {
+	background: color-mix(in srgb, var(--farbe-flaeche) 55%, transparent);
+}
+
+/* Vergleichstabelle aus affiliate/anbieter.json (vergleich:-Link) und Stand-Hinweis darunter. */
+table[data-vergleich] td:first-child {
+	font-weight: 600;
+	white-space: nowrap;
+}
+/* Zielgruppe unter dem Anbieternamen und Preis-Hinweis als kleine zweite Zeile (<em> aus dem Remark-Plugin) */
+table[data-vergleich] td em {
+	display: block;
+	font-style: normal;
+	font-size: 0.85em;
+	font-weight: 400;
+	color: color-mix(in srgb, var(--farbe-text) 75%, transparent);
+}
+.vergleich-stand {
+	margin-top: -0.75rem;
+	font-size: 0.85rem;
+	color: color-mix(in srgb, var(--farbe-text) 75%, transparent);
+}
+
+/* Siegel und Sterne (Remark-Plugin remarkBewertung): Redaktionsempfehlung, Sterne nur aus zitierter Testnote */
+.bewertung {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 1rem 1.5rem;
+	align-items: center;
+	margin: 1.25rem 0 1.5rem;
+	padding: 1rem 1.25rem;
+	border: 1px solid color-mix(in srgb, var(--farbe-akzent) 35%, transparent);
+	border-radius: 4px;
+	background: var(--farbe-flaeche);
+	line-height: 1.35;
+}
+.siegel {
+	display: flex;
+	flex: none;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 7rem;
+	height: 7rem;
+	border-radius: 50%;
+	background: var(--farbe-primaer);
+	box-shadow:
+		inset 0 0 0 4px var(--farbe-primaer),
+		inset 0 0 0 5.5px color-mix(in srgb, var(--farbe-akzent) 55%, #fff);
+	color: #fff;
+	text-align: center;
+}
+.siegel-marke {
+	font-size: 0.5rem;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	opacity: 0.9;
+}
+.siegel-titel {
+	max-width: 5.5rem;
+	margin: 0.2rem 0;
+	font-family: var(--schrift-titel);
+	font-size: 1.05rem;
+	font-weight: 700;
+	line-height: 1.05;
+}
+.siegel-datum {
+	color: color-mix(in srgb, var(--farbe-akzent) 35%, #fff);
+	font-size: 0.6rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+.sterne-block {
+	flex: 1 1 14rem;
+}
+.sterne-zeile {
+	display: flex;
+	gap: 0.6rem;
+	align-items: center;
+}
+.sterne {
+	position: relative;
+	display: inline-block;
+	flex: none;
+	width: 120px;
+	height: 24px;
+}
+.sterne svg {
+	display: block;
+	width: 120px;
+	height: 24px;
+	max-width: none;
+}
+.sterne-leer {
+	fill: color-mix(in srgb, var(--farbe-text) 18%, transparent);
+}
+.sterne-voll {
+	position: absolute;
+	top: 0;
+	left: 0;
+	overflow: hidden;
+	height: 24px;
+	fill: var(--farbe-akzent);
+}
+.sterne-wert {
+	font-weight: 700;
+}
+.prose .sterne-quelle {
+	margin: 0.35rem 0 0;
+	color: var(--grau);
+	font-size: 0.8rem;
+}
+
+/* Praxis-Notiz: eigene Erfahrung des Betreibers, gekennzeichneter Kasten (Remark-Plugin remarkPraxisNotiz). */
+.praxis-notiz {
+	margin: 1.75rem 0;
+	padding: 0.9rem 1rem 0.9rem 1.1rem;
+	border: 1px solid color-mix(in srgb, var(--farbe-primaer) 25%, transparent);
+	border-left: 4px solid var(--farbe-akzent);
+	border-radius: 2px;
+	background: var(--farbe-flaeche);
+}
+.praxis-notiz > p:first-child > strong:first-child {
+	display: block;
+	margin-bottom: 0.25rem;
+	color: var(--farbe-akzent);
+	font-size: 0.75rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+.praxis-notiz > :last-child {
+	margin-bottom: 0;
+}
+
+/* Affiliate-Links: Sternchen hängt das Remark-Plugin an den Linktext. */
+a[data-affiliate] {
+	font-weight: 600;
+}
+
+.vorzeile {
+	margin: 0 0 0.25rem;
+	font-size: 0.9rem;
+}
+
+.sr-only {
+	position: absolute !important;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+	border: 0;
+}
+.sprung:focus {
+	position: static !important;
+	width: auto;
+	height: auto;
+	margin: 0;
+	clip-path: none;
+	display: block;
+	padding: 0.5rem var(--rand);
+	background: var(--farbe-akzent);
+	color: #000;
+}
+
+@media (min-width: 48rem) {
+	:root {
+		--rand: 1.5rem;
+	}
+	body {
+		font-size: 1.125rem;
+	}
+	h1 {
+		font-size: 2.75rem;
+	}
+	h2 {
+		font-size: 1.75rem;
+	}
+	main {
+		padding-top: 2.5rem;
+	}
+	table {
+		display: table;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		scroll-behavior: smooth;
+	}
+}

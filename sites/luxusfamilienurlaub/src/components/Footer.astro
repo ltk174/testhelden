@@ -1,0 +1,73 @@
+---
+import { AFFILIATE_FUSSZEILE, AMAZON_PFLICHTSATZ } from '@blogs/affiliate/config';
+import { site } from '../site';
+
+const jahr = new Date().getFullYear();
+const links = [
+	{ href: '/impressum/', text: 'Impressum' },
+	{ href: '/datenschutz/', text: 'Datenschutz' },
+	{ href: '/transparenz/', text: 'Transparenz' },
+	{ href: '/ueber-uns/', text: 'Über uns' },
+	{ href: '/rss.xml', text: 'RSS' },
+];
+---
+
+<footer class="fuss">
+	<div class="fuss-innen">
+		<nav aria-label="Rechtliches">
+			<ul>{links.map((l) => <li><a href={l.href}>{l.text}</a></li>)}</ul>
+		</nav>
+		<p>
+			{AFFILIATE_FUSSZEILE} {AMAZON_PFLICHTSATZ}
+		</p>
+		<p class="marke">&copy; {jahr} {site.name} · Familienreisen mit Quellen</p>
+	</div>
+</footer>
+
+<style>
+	.fuss {
+		margin-top: 4rem;
+		border-top: 3px double color-mix(in srgb, var(--farbe-akzent) 60%, transparent);
+		background: var(--farbe-primaer);
+		color: color-mix(in srgb, #fff 82%, transparent);
+		font-size: 0.85rem;
+		line-height: 1.55;
+	}
+	.fuss-innen {
+		max-width: var(--breite-weit);
+		margin: 0 auto;
+		padding: 2rem var(--rand) 2.5rem;
+	}
+	ul {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem 1.5rem;
+		margin: 0 0 1.25rem;
+		padding: 0;
+		list-style: none;
+	}
+	a {
+		color: #fff;
+		font-size: 0.75rem;
+		font-weight: 600;
+		letter-spacing: 0.12em;
+		text-decoration: none;
+		text-transform: uppercase;
+	}
+	a:hover {
+		text-decoration: underline;
+		text-decoration-color: color-mix(in srgb, var(--farbe-akzent) 40%, #fff);
+	}
+	a:focus-visible {
+		outline-color: #fff;
+	}
+	p {
+		max-width: var(--breite-text);
+		margin: 0 0 0.5rem;
+	}
+	.marke {
+		margin-top: 1rem;
+		font-family: var(--schrift-titel);
+		color: #fff;
+	}
+</style>

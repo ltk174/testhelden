@@ -1,0 +1,60 @@
+{
+  "blogId": "luxusfamilienurlaub",
+  "name": "Luxus-Familienurlaub",
+  "domain": "luxus-familienurlaub.de",
+  "sprache": "de-DE",
+  "beschreibung": "Luxus-Familienurlaub vergleicht Familienhotels, Resorts, Ferienhäuser und Reiseanbieter der gehobenen Klasse und zeigt, welche Reise zu Ihrer Familie passt.",
+  "anrede": "Sie",
+  "amazonTag": "ltkholdings-21",
+  "farben": {
+    "primaer": "#5a1f33",
+    "akzent": "#866114",
+    "hintergrund": "#fcf9f4",
+    "text": "#221a1c",
+    "flaeche": "#f3ebe0"
+  },
+  "hosting": {
+    "anbieter": "Vercel Inc.",
+    "sitz": "USA"
+  },
+  "canva": {
+    "ordnerId": "FAHd1u07KmE",
+    "vorlageId": "DAHd1vgPMIg"
+  },
+  "logo": {
+    "datei": "logo.svg",
+    "zeichen": "logo-zeichen.svg"
+  },
+  "partnernetzwerke": {
+    "awin": {
+      "publisherId": "3181080"
+    },
+    "financeads": {
+      "adspaceId": ""
+    }
+  },
+  "autoren": {
+    "lena-bergmann": {
+      "name": "Lena Bergmann",
+      "foto": "lena-bergmann.jpg",
+      "beschreibung": "Lena Bergmann schreibt bei Luxus-Familienurlaub über Familienhotels und Resorts der gehobenen Klasse. Sie vergleicht, was die Häuser Familien laut eigenen Angaben bieten: Kinderbetreuung nach Altersgruppen, Familiensuiten, Spa- und Ruhezeiten für Eltern, Verpflegung und Anreise. Ihr Ziel ist, Ihnen die Wahl eines Hotels zu erleichtern, das zu Ihren Kindern, Ihren Ansprüchen und Ihrem Reisezeitraum passt.",
+      "themen": [
+        "Familienhotels",
+        "Resorts",
+        "Kinderbetreuung"
+      ]
+    },
+    "jonas-winter": {
+      "name": "Jonas Winter",
+      "foto": "jonas-winter.jpg",
+      "beschreibung": "Jonas Winter beschäftigt sich bei Luxus-Familienurlaub mit Reisen, bei denen die Planung den Unterschied macht: Fernreisen, Kreuzfahrten, Ferienhäuser und Villen sowie Gepäck und Reiseschutz für Familien. Er bereitet die Angaben von Veranstaltern, Reedereien und Anbietern verständlich auf und zeigt, worauf es bei Leistungen, Stornobedingungen und Ausstattung ankommt.",
+      "themen": [
+        "Fernreisen",
+        "Kreuzfahrten",
+        "Ferienhäuser",
+        "Reisegepäck",
+        "Reiseschutz"
+      ]
+    }
+  }
+}
