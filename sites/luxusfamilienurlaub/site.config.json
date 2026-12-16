@@ -21,6 +21,9 @@
     "ordnerId": "FAHd1u07KmE",
     "vorlageId": "DAHd1vgPMIg"
   },
+  "fotos": {
+    "jeArtikel": 4
+  },
   "logo": {
     "datei": "logo.svg",
     "zeichen": "logo-zeichen.svg"

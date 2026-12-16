@@ -1,6 +1,8 @@
 ---
 import HinweisBox from '@blogs/affiliate/HinweisBox.astro';
 import { artikelSchema } from '@blogs/affiliate/schema';
+import { NACHWEIS_REL, nachweisTeile } from '@blogs/affiliate';
+import bildnachweise from 'virtual:blog-bildnachweise';
 import type { MarkdownHeading } from 'astro';
 import { Image } from 'astro:assets';
 import FormattedDate from '../components/FormattedDate.astro';
@@ -20,6 +22,9 @@ interface Props {
 }
 
 const { artikel, headings, verwandte, faq } = Astro.props;
+// Bildnachweis des Titelbilds (Foto aus freier Quelle, Datei ./bilder/<slug>.jpg)
+const slugName = artikel.id.split('/').pop();
+const titelNachweis = ['jpg', 'jpeg', 'png', 'webp'].map((e) => bildnachweise[`${slugName}.${e}`]).find(Boolean);
 const { title, description, pubDate, updatedDate, category, tags, affiliate, heroImage, heroAlt } = artikel.data;
 const autor = autorVon(artikel.data.autor);
 // Lesezeit: rund 200 Wörter je Minute (Markdown-Quelltext ohne Frontmatter)
@@ -89,6 +94,13 @@ const jsonLd = artikelSchema({
 					loading="eager"
 					fetchpriority="high"
 				/>
+			)
+		}
+		{
+			heroImage && titelNachweis && (
+				<p class="bildnachweis titelbild-nachweis" data-titelbild-nachweis>
+					{nachweisTeile(titelNachweis, 'Titelbild').map((t) => (t.href ? <a href={t.href} rel={NACHWEIS_REL}>{t.text}</a> : t.text))}
+				</p>
 			)
 		}
 

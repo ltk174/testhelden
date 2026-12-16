@@ -15,6 +15,9 @@
     "build": "npm run build --workspaces --if-present",
     "neuer-blog": "node scripts/neuer-blog.js",
     "farben-pruefen": "node scripts/farben-pruefen.js",
-    "logo": "node scripts/logo.js"
+    "logo": "node scripts/logo.js",
+    "fotos-suchen": "node scripts/fotos-suchen.js",
+    "foto-laden": "node scripts/foto-laden.js",
+    "titelbild-foto": "node scripts/titelbild-foto.js"
   }
 }

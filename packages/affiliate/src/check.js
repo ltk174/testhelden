@@ -35,6 +35,7 @@ import { istPraxisNotiz, praxisText } from './praxis.js';
 import { BEWERTUNG_PRAEFIX, QUELLE_MUSTER, SIEGEL_PRAEFIX, istBewertungsAbsatz, leseBewertung, leseSiegel } from './bewertung.js';
 import { ANBIETER_PRAEFIX, VERGLEICH_PRAEFIX, vergleichsAnbieter } from './remark-anbieter.js';
 import { PRODUKT_PRAEFIX } from './remark-produkt-links.js';
+import { NACHWEISE_PFAD, fotoSchluessel, pruefeNachweis } from './fotos.js';
 
 export const ARTIKEL_ORDNER = path.join('src', 'content', 'blog');
 export const ARTIKEL_PFAD = '/blog/';
@@ -200,6 +201,26 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
 		}
 	}
 
+	// 2c. Bildnachweise echter Fotos (src/content/blog/bilder/nachweise.json) -------------------
+	/** @type {import('./fotos.js').Bildnachweise} */
+	let nachweise = {};
+	if (gibt(NACHWEISE_PFAD)) {
+		try {
+			const roh = JSON.parse(lies(NACHWEISE_PFAD));
+			if (!roh || typeof roh !== 'object' || Array.isArray(roh)) {
+				fehler(NACHWEISE_PFAD, 'Muss ein Objekt { "<dateiname>": { autor, quelle, plattform, lizenz, lizenzUrl, abgerufen } } sein.');
+			} else {
+				nachweise = roh;
+				for (const [datei, e] of Object.entries(roh)) {
+					pruefeNachweis(e).forEach((m) => fehler(NACHWEISE_PFAD, `${datei}: ${m}`));
+					if (!gibt(path.join(path.dirname(NACHWEISE_PFAD), datei))) warnung(NACHWEISE_PFAD, `${datei}: Bilddatei fehlt.`);
+				}
+			}
+		} catch (e) {
+			fehler(NACHWEISE_PFAD, `Kein gültiges JSON: ${/** @type {Error} */ (e).message}`);
+		}
+	}
+
 	/** Anbieter, die in veröffentlichten Artikeln vorkommen (für die Prüfung veralteter Angaben). */
 	/** @type {Set<string>} */
 	const genutzteAnbieter = new Set();
@@ -258,6 +279,7 @@ export function pruefeBlog(blogVerzeichnis, optionen = {}) {
 			site,
 			anbieter,
 			produkte,
+			nachweise,
 			genutzteAnbieter,
 			veroeffentlichteIds,
 			fehler: (m, z) => fehler(a.datei, m, z),
@@ -354,6 +376,7 @@ function leseArtikel(absolut, datei, relativ, fehler) {
  *   site: import('./config.js').SiteConfig | undefined,
  *   anbieter: import('./config.js').AnbieterDaten,
  *   produkte: import('./config.js').Produkte,
+ *   nachweise: import('./fotos.js').Bildnachweise,
  *   genutzteAnbieter: Set<string>,
  *   veroeffentlichteIds: Set<string>,
  *   blogVerzeichnis: string,
@@ -618,9 +641,14 @@ function pruefeArtikel(a, k) {
 }
 
 /**
- * Titelbild aus dem Frontmatter und Bilder im Text.
+ * Titelbild aus dem Frontmatter und Bilder im Text. Blogs mit "fotos" in site.config.json: Titelbild aus einem
+ * echten Foto mit Bildnachweis und mindestens fotos.jeArtikel Fotos im Text, dazu mindestens eine eigene Grafik.
  * @param {Artikel} a
- * @param {{ blogVerzeichnis: string, fehler: (meldung: string, zeile?: number) => void, warnung: (meldung: string, zeile?: number) => void }} k
+ * @param {{
+ *   blogVerzeichnis: string, site: import('./config.js').SiteConfig | undefined,
+ *   nachweise: import('./fotos.js').Bildnachweise,
+ *   fehler: (meldung: string, zeile?: number) => void, warnung: (meldung: string, zeile?: number) => void,
+ * }} k
  */
 function pruefeTitelbild(a, k) {
 	const { heroImage, heroAlt } = a.daten;
@@ -645,11 +673,34 @@ function pruefeTitelbild(a, k) {
 		k.warnung(`heroAlt hat ${heroAlt.length} Zeichen (empfohlen höchstens ${MAX_ALT}).`, 1);
 	}
 
-	// Bilder im Text: lokal und mit Alt-Text (Vergleichsgrafik, Schaubild oder Steckbrief aus Canva)
+	const fotoPflicht = k.site?.fotos?.jeArtikel;
+	if (fotoPflicht && typeof heroImage === 'string') {
+		const schluessel = fotoSchluessel(heroImage);
+		const e = schluessel ? k.nachweise[schluessel] : undefined;
+		if (schluessel && !new RegExp(`^${a.id.split('/').pop()}\\.(?:jpe?g|png|webp)$`, 'i').test(schluessel)) {
+			k.fehler(`Titelbild ${heroImage}: Dateiname muss der Slug sein (./${BILDER_ORDNER}/${a.id.split('/').pop()}.jpg), damit der Bildnachweis erscheint.`, 1);
+		}
+		if (!e) {
+			k.fehler(`Titelbild ${heroImage}: Bildnachweis fehlt in ${NACHWEISE_PFAD} (Foto aus freier Quelle mit Titel, Skill /fotos).`, 1);
+		} else {
+			pruefeNachweis(e, { titelbild: true }).forEach((m) => k.fehler(`Titelbild ${heroImage}: ${m}`, 1));
+		}
+	}
+
+	// Bilder im Text: lokal und mit Alt-Text (Vergleichsgrafik, Schaubild oder Steckbrief aus Canva; bei Blogs mit
+	// "fotos" außerdem echte Fotos mit Bildnachweis, je allein in einem Absatz)
 	let grafiken = 0;
-	visit(a.baum, 'image', (bild) => {
+	let fotos = 0;
+	visit(a.baum, 'image', (bild, _i, eltern) => {
 		const z = bild.position?.start.line;
-		if (bild.url !== heroImage) grafiken++;
+		const schluessel = fotoSchluessel(bild.url);
+		const istFoto = Boolean(fotoPflicht && schluessel && k.nachweise[schluessel]);
+		if (istFoto) {
+			fotos++;
+			const allein = eltern?.type === 'paragraph' && eltern.children.every((c) => c === bild || (c.type === 'text' && !c.value.trim()));
+			if (!allein) k.fehler(`Foto ${bild.url} steht nicht allein in einem Absatz (sonst fehlt die Bildunterschrift mit Bildnachweis).`, z);
+			if (bild.url === heroImage) k.fehler(`Das Titelbild ${bild.url} zählt nicht als Foto im Text: andere Fotos verwenden.`, z);
+		} else if (bild.url !== heroImage) grafiken++;
 		if (/^(?:[a-z]+:)?\/\//i.test(bild.url)) {
 			k.fehler(`Externes Bild ${bild.url}: nur eigene Bilder unter ./${BILDER_ORDNER}/ (keine Hersteller- oder Anbieterbilder).`, z);
 		} else if (!existsSync(path.join(artikelOrdner, bild.url))) {
@@ -657,6 +708,12 @@ function pruefeTitelbild(a, k) {
 		}
 		if (!bild.alt?.trim()) k.fehler(`Bild ${bild.url} ohne Alt-Text (![Beschreibung](…)).`, z);
 	});
+	if (fotoPflicht && fotos < fotoPflicht) {
+		k.fehler(
+			`Nur ${fotos} Fotos im Text (mindestens ${fotoPflicht}): echte Fotos aus freien Quellen mit Eintrag in ${NACHWEISE_PFAD}, ` +
+				`je allein in einem Absatz: ![Beschreibung](./${BILDER_ORDNER}/${a.id}-foto-1.jpg) (Skill /fotos).`,
+		);
+	}
 	if (!grafiken) {
 		k.fehler(
 			`Keine Grafik im Text: mindestens ein eigenes Bild außer dem Titelbild, z. B. ![Beschreibung](./${BILDER_ORDNER}/${a.id}-schaubild.jpg) ` +
@@ -890,6 +947,13 @@ function pruefeDist(blogVerzeichnis, site, veroeffentlicht, fehler, warnung) {
 		if (!/<meta property="og:image"/.test(html)) fehler(datei, 'og:image fehlt (Titelbild für Vorschauen in sozialen Netzen).');
 		if (a.daten.affiliate === true && !html.includes('data-affiliate-hinweis')) {
 			fehler(datei, 'Werbehinweis (HinweisBox) fehlt im gebauten Artikel.');
+		}
+		if (site?.fotos?.jeArtikel) {
+			const fotos = (html.match(/<figure[^>]*data-foto[^>]*>[\s\S]*?<\/figure>/g) ?? []).filter((f) => /<figcaption[^>]*bildnachweis/.test(f));
+			if (fotos.length < site.fotos.jeArtikel) {
+				fehler(datei, `Nur ${fotos.length} Fotos mit Bildnachweis im gebauten Artikel (mindestens ${site.fotos.jeArtikel}).`);
+			}
+			if (!html.includes('data-titelbild-nachweis')) fehler(datei, 'Bildnachweis des Titelbilds fehlt im gebauten Artikel.');
 		}
 		const autor = typeof a.daten.autor === 'string' ? site?.autoren?.[a.daten.autor] : undefined;
 		pruefeStrukturierteDaten(html, findeFaq(a.baum)?.eintraege.length ?? 0, (m) => fehler(datei, m), autor?.name);

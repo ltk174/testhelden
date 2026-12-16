@@ -151,6 +151,30 @@ img {
 	height: auto;
 }
 
+/* Echte Fotos im Artikel (figure aus remarkBildnachweis) und Bildnachweise */
+.prose figure.foto {
+	margin: 2rem 0;
+}
+.prose figure.foto img {
+	display: block;
+	width: 100%;
+	border-radius: 3px;
+}
+.bildnachweis {
+	margin: 0.45rem 0 0;
+	color: var(--grau);
+	font-family: var(--schrift);
+	font-size: 0.78rem;
+	font-style: normal;
+	line-height: 1.4;
+}
+.bildnachweis a {
+	color: inherit;
+}
+.titelbild-nachweis {
+	margin: -1.6rem 0 2rem;
+}
+
 hr {
 	border: none;
 	border-top: 1px solid var(--linie);
