@@ -54,7 +54,7 @@ Seit dem 1. Januar 2024 werden laut ADAC keine Kinderreisepässe mehr ausgestell
 
 Für Fernreisen ist das wichtig, weil viele Länder eine Mindestgültigkeit verlangen und einzelne Länder einen verlängerten Kinderreisepass nicht anerkennen, etwa die Malediven laut Auswärtigem Amt. Prüfen Sie die Dokumente deshalb vor der Buchung, nicht erst kurz vor dem Abflug.
 
-**Rechenbeispiel Passgültigkeit:** Ihr Kind hat einen Kinderreisepass, der am 30. September abläuft. Sie planen Thailand in den Herbstferien mit Einreise am 15. Oktober. Thailand verlangt sechs Monate Gültigkeit ab Einreise, also bis mindestens 15. April des Folgejahres. Der Pass reicht nicht, und er läuft sogar schon vor der Reise ab. Ein neuer Reisepass muss also rechtzeitig beantragt werden; die Ausstellung kann einige Wochen dauern.
+**Rechenbeispiel Passgültigkeit:** Ihr Kind hat einen Kinderreisepass, der am 30. September abläuft. Sie planen Thailand in den Herbstferien mit Einreise am 15. Oktober. Thailand verlangt sechs Monate Gültigkeit ab Einreise, also bis mindestens 15. April des Folgejahres. Der Pass reicht nicht, und er läuft sogar schon vor der Reise ab. Ein neuer Reisepass muss also rechtzeitig beantragt werden; die Ausstellung kann einige Wochen dauern. Wie Antrag, Unterlagen und Expresspass funktionieren, erklärt unser Ratgeber [Reisepass fürs Kind](/blog/reisepass-kind/).
 
 ![Reisender mit Rollkoffer auf einem Laufband im Flughafen](./bilder/fernreise-mit-kindern-gepaeck.jpg)
 
@@ -80,7 +80,7 @@ Planen Sie vor jeder Fernreise eine reisemedizinische Beratung ein, bei Kinderar
 - welcher Mückenschutz in welchem Alter infrage kommt,
 - was in die Reiseapotheke gehört, etwa Mittel gegen Fieber und Durchfall in kindgerechter Dosierung.
 
-Besprechen Sie dort auch, wie Sie Ihr Kind am Reiseziel vor Sonne und Hitze schützen und wie Sie bei Fieber oder Durchfall unterwegs vorgehen. Notieren Sie sich vor der Abreise, wo am Urlaubsort der nächste Arzt oder die nächste Klinik ist.
+Besprechen Sie dort auch, wie Sie Ihr Kind am Reiseziel vor Sonne und Hitze schützen und wie Sie bei Fieber oder Durchfall unterwegs vorgehen. Notieren Sie sich vor der Abreise, wo am Urlaubsort der nächste Arzt oder die nächste Klinik ist. Eine Checkliste für die Reiseapotheke finden Sie im Ratgeber [Reiseapotheke für Kinder](/blog/reiseapotheke-kinder/).
 
 ## Versicherung und Krisenvorsorge
 
