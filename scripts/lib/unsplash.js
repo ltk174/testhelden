@@ -4,6 +4,8 @@
 // Zugang: Der Access Key steht NICHT im Repository. In der Cloud-Umgebung fügt der Proxy ihn ein
 // (Netzwerk-Secret für api.unsplash.com, Header „Authorization“, Wert „Client-ID <Access Key>“).
 // Lokal ersatzweise die Umgebungsvariable UNSPLASH_ACCESS_KEY. Den Secret Key braucht diese Anbindung nicht.
+// Node schickt fetch-Anfragen nur mit NODE_USE_ENV_PROXY=1 über den Proxy (sonst fehlt der Schlüssel):
+// deshalb immer über npm run fotos-suchen / npm run foto-laden aufrufen, die das setzen.
 //
 // Regeln der Unsplash-API (https://help.unsplash.com/en/articles/2511245-unsplash-api-guidelines), umgesetzt hier
 // und in scripts/foto-laden.js:
@@ -76,8 +78,11 @@ async function hole(pfad) {
 	if (schluessel) headers.Authorization = `Client-ID ${schluessel}`;
 	const antwort = await fetch(url, { headers });
 	if (antwort.status === 401) {
+		const ohneProxy = !schluessel && process.env.HTTPS_PROXY && process.env.NODE_USE_ENV_PROXY !== '1';
 		throw new Error(
-			'Unsplash: kein Zugang (401). Netzwerk-Secret für api.unsplash.com fehlt (Header „Authorization“, Wert „Client-ID <Access Key>“) oder der Schlüssel ist ungültig.',
+			ohneProxy
+				? 'Unsplash: kein Zugang (401), weil die Anfrage nicht über den Proxy lief. Über npm run fotos-suchen bzw. npm run foto-laden aufrufen (setzt NODE_USE_ENV_PROXY=1).'
+				: 'Unsplash: kein Zugang (401). Netzwerk-Secret für api.unsplash.com fehlt (Header „Authorization“, Wert „Client-ID <Access Key>“) oder der Schlüssel ist ungültig.',
 		);
 	}
 	if (antwort.status === 403 || antwort.status === 429) {
