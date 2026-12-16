@@ -16,8 +16,8 @@
     "neuer-blog": "node scripts/neuer-blog.js",
     "farben-pruefen": "node scripts/farben-pruefen.js",
     "logo": "node scripts/logo.js",
-    "fotos-suchen": "node scripts/fotos-suchen.js",
-    "foto-laden": "node scripts/foto-laden.js",
+    "fotos-suchen": "NODE_USE_ENV_PROXY=1 node --disable-warning=UNDICI-EHPA scripts/fotos-suchen.js",
+    "foto-laden": "NODE_USE_ENV_PROXY=1 node --disable-warning=UNDICI-EHPA scripts/foto-laden.js",
     "titelbild-foto": "node scripts/titelbild-foto.js"
   }
 }
