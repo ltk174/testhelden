@@ -345,6 +345,74 @@ describe('pruefeBlog', () => {
 		assert.equal(ok.fehler.length, 0, meldungen(ok));
 	});
 
+	describe('Blogs mit echten Fotos (site.config "fotos")', () => {
+		const NACHWEIS = {
+			autor: 'Max Muster',
+			quelle: 'https://www.flickr.com/photos/123/456',
+			plattform: 'Flickr',
+			lizenz: 'CC BY 2.0',
+			lizenzUrl: 'https://creativecommons.org/licenses/by/2.0/',
+			abgerufen: '2026-12-15',
+		};
+		const FOTOS = '![Pool am Abend](./bilder/foto-1.png)\n\n![Strand am Morgen](./bilder/foto-2.png)';
+		/** Drei Artikel mit Titelbild <slug>.png und zwei Fotos; nachweise und Text des Hauptartikels änderbar. */
+		function fotoBlog({ nachweise = {}, text = FOTOS, daten = {} } = {}) {
+			const alle = {
+				'haupt.png': { ...NACHWEIS, bearbeitung: 'Ausschnitt, Titel ergänzt' },
+				'a.png': { ...NACHWEIS, bearbeitung: 'Ausschnitt, Titel ergänzt' },
+				'b.png': { ...NACHWEIS, bearbeitung: 'Ausschnitt, Titel ergänzt' },
+				'foto-1.png': NACHWEIS,
+				'foto-2.png': NACHWEIS,
+				...nachweise,
+			};
+			const dateien = {
+				'haupt.md': artikel({ text: `${LINKS_AB}\n\n${text}`, daten: { heroImage: './bilder/haupt.png', ...daten } }),
+				'a.md': artikel({ text: `[Haupt](/blog/haupt/) und [B](/blog/b/).\n\n${FOTOS}`, daten: { heroImage: './bilder/a.png' } }),
+				'b.md': artikel({ text: `[Haupt](/blog/haupt/) und [A](/blog/a/).\n\n${FOTOS}`, daten: { heroImage: './bilder/b.png' } }),
+			};
+			const dir = blog(dateien, { site: { ...SITE, fotos: { jeArtikel: 2 } } });
+			for (const datei of ['haupt.png', 'a.png', 'b.png']) writeFileSync(path.join(dir, 'src/content/blog/bilder', datei), pngBild());
+			for (const datei of ['foto-1.png', 'foto-2.png']) writeFileSync(path.join(dir, 'src/content/blog/bilder', datei), pngBild(1200, 800));
+			writeFileSync(path.join(dir, 'src/content/blog/bilder/nachweise.json'), JSON.stringify(alle));
+			return pruefeBlog(dir);
+		}
+
+		test('gültiger Foto-Blog', () => {
+			const ergebnis = fotoBlog();
+			assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+		});
+
+		test('zu wenige Fotos, Grafik zählt nicht als Foto', () => {
+			assert.match(meldungen(fotoBlog({ text: '![Pool am Abend](./bilder/foto-1.png)' })), /Nur 1 Fotos im Text \(mindestens 2\)/);
+			assert.match(meldungen(fotoBlog({ text: GRAFIK })), /Nur 0 Fotos/);
+		});
+
+		test('Titelbild ohne Nachweis, mit Share-Alike-Lizenz oder falschem Dateinamen', () => {
+			assert.match(meldungen(fotoBlog({ nachweise: { 'haupt.png': undefined } })), /Titelbild \.\/bilder\/haupt\.png: Bildnachweis fehlt/);
+			const sa = { ...NACHWEIS, lizenz: 'CC BY-SA 4.0', lizenzUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', bearbeitung: 'x' };
+			assert.match(meldungen(fotoBlog({ nachweise: { 'haupt.png': sa } })), /Share-Alike/);
+			assert.match(meldungen(fotoBlog({ daten: { heroImage: './bilder/a.png' } })), /Dateiname muss der Slug sein/);
+		});
+
+		test('ungültiger Nachweis und Foto nicht allein im Absatz', () => {
+			assert.match(meldungen(fotoBlog({ nachweise: { 'foto-1.png': { ...NACHWEIS, lizenz: 'CC BY-NC 2.0' } } })), /foto-1\.png: Lizenz „CC BY-NC 2\.0“ ist nicht erlaubt/);
+			assert.match(
+				meldungen(fotoBlog({ text: 'Text ![Pool am Abend](./bilder/foto-1.png)\n\n![Strand](./bilder/foto-2.png)' })),
+				/steht nicht allein in einem Absatz/,
+			);
+		});
+
+		test('Blog ohne "fotos" bleibt bei den bisherigen Regeln', () => {
+			const ergebnis = pruefeBlog(blog(dreiArtikel({})));
+			assert.ok(!/Fotos im Text/.test(meldungen(ergebnis)), meldungen(ergebnis));
+		});
+
+		test('"fotos" in site.config.json', () => {
+			assert.deepEqual(pruefeSiteConfig({ ...mitBetreiber(SITE, '/gibtsnicht'), fotos: { jeArtikel: 4 } }).filter((m) => /fotos/.test(m)), []);
+			assert.match(pruefeSiteConfig({ ...SITE, fotos: { jeArtikel: 0 } }).join(), /Feld "fotos"/);
+		});
+	});
+
 	test('Grafik im Text fehlt (Titelbild zählt nicht)', () => {
 		erwarteFehler({ grafik: '' }, /Keine Grafik im Text/);
 		erwarteFehler({ grafik: '![Kocher auf dem Tisch](./bilder/titel.png)' }, /Keine Grafik im Text/);

@@ -12,6 +12,7 @@ import { isUnifiedProcessor, unified } from '@astrojs/markdown-remark';
 import { findeBetreiberDatei, ladeAnbieter, ladeProdukte, ladeSiteConfig } from './config.js';
 import remarkBewertung from './bewertung.js';
 import remarkFaq from './faq.js';
+import remarkBildnachweis, { NACHWEISE_PFAD, ladeBildnachweise } from './fotos.js';
 import remarkPraxisNotiz from './praxis.js';
 import remarkAnbieter from './remark-anbieter.js';
 import remarkProduktLinks from './remark-produkt-links.js';
@@ -24,6 +25,8 @@ export const DEUTSCHE_ANFUEHRUNGSZEICHEN = {
 
 /** Virtuelles Modul mit der geprüften Konfiguration (site.config.json + betreiber.json). */
 export const CONFIG_MODUL = 'virtual:blog-config';
+/** Virtuelles Modul mit den Bildnachweisen echter Fotos (src/content/blog/bilder/nachweise.json). */
+export const NACHWEISE_MODUL = 'virtual:blog-bildnachweise';
 
 /** @returns {import('astro').AstroIntegration} */
 export default function affiliate() {
@@ -35,20 +38,25 @@ export default function affiliate() {
 				const site = ladeSiteConfig(wurzel);
 				const anbieter = ladeAnbieter(wurzel);
 				const produkte = ladeProdukte(wurzel);
+				const nachweise = ladeBildnachweise(wurzel);
 				addWatchFile(path.join(wurzel, 'site.config.json'));
+				addWatchFile(path.join(wurzel, NACHWEISE_PFAD));
 				addWatchFile(path.join(wurzel, 'affiliate', 'anbieter.json'));
 				addWatchFile(path.join(wurzel, 'affiliate', 'produkte.json'));
 				const betreiberDatei = findeBetreiberDatei(wurzel);
 				if (betreiberDatei) addWatchFile(betreiberDatei);
 
-				const aufgeloest = `\0${CONFIG_MODUL}`;
+				const module = { [CONFIG_MODUL]: site, [NACHWEISE_MODUL]: nachweise };
 				updateConfig({
 					vite: {
 						plugins: [
 							{
 								name: 'blogs-affiliate-config',
-								resolveId: (id) => (id === CONFIG_MODUL ? aufgeloest : undefined),
-								load: (id) => (id === aufgeloest ? `export default ${JSON.stringify(site)};` : undefined),
+								resolveId: (id) => (Object.hasOwn(module, id) ? `\0${id}` : undefined),
+								load: (id) =>
+									id.startsWith('\0') && Object.hasOwn(module, id.slice(1))
+										? `export default ${JSON.stringify(module[/** @type {keyof typeof module} */ (id.slice(1))])};`
+										: undefined,
 							},
 						],
 					},
@@ -59,6 +67,7 @@ export default function affiliate() {
 				const plugins = [
 					remarkFaq,
 					remarkPraxisNotiz,
+					[remarkBildnachweis, { nachweise }],
 					[remarkBewertung, { name: site.name }],
 					[remarkAnbieter, { anbieter }],
 					[remarkProduktLinks, { produkte, tag: site.amazonTag }],

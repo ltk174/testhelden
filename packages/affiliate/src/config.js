@@ -67,6 +67,8 @@ import path from 'node:path';
  * @property {{ ordnerId?: string, vorlageId?: string }} [canva]  Canva-Ordner und Titelbild-Vorlage des Blogs
  * @property {Record<string, Autor>} [autoren]  Pflicht, sobald der Blog Artikel hat (Prüfskript)
  * @property {Logo} [logo]          Pflicht, sobald der Blog Artikel hat (Prüfskript)
+ * @property {{ jeArtikel: number }} [fotos]  Echte Fotos aus freien Quellen: Titelbild aus einem Foto mit Titel und
+ *                                  mindestens jeArtikel Fotos im Text, je mit Bildnachweis (src/content/blog/bilder/nachweise.json)
  */
 
 /**
@@ -241,6 +243,12 @@ export function pruefeSiteConfig(c) {
 					fehler.push(`Feld "logo.${feld}" muss ein SVG-Dateiname in src/inhalte/ sein, z. B. "logo.svg".`);
 				}
 			}
+		}
+	}
+	if (c.fotos !== undefined) {
+		const je = istObjekt(c.fotos) ? c.fotos.jeArtikel : undefined;
+		if (typeof je !== 'number' || !Number.isInteger(je) || je < 1) {
+			fehler.push('Feld "fotos" muss { "jeArtikel": <ganze Zahl ab 1> } sein (Mindestzahl echter Fotos je Artikel).');
 		}
 	}
 	if (c.canva !== undefined && !istObjekt(c.canva)) {

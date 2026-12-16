@@ -24,7 +24,7 @@ Vercel-Projekt (Root Directory `sites/<ordner>`). Affiliate-System und Prüfskri
 CLAUDE.md                         diese Regeln
 betreiber.json                    Betreiberangaben für Impressum/Datenschutz (zentral)
 .claude/skills/                   /keywords, /naechste-artikel, /produkte-pruefen, /anbieter-pruefen, /partner-abgleich,
-                                  /freigeben, /artikel-aktualisieren, /titelbild, /logo
+                                  /freigeben, /artikel-aktualisieren, /titelbild, /fotos, /logo
 packages/affiliate/               Remark-Plugins für produkt:-, anbieter:-Links und vergleich:-Tabellen, HinweisBox,
                                   Prüfskript (affiliate-check), strukturierte Daten
 sites/vorlage/                    Ausgangspunkt für neue Blogs (nicht veröffentlichen)
@@ -39,7 +39,8 @@ sites/luxusfamilienurlaub/        der Blog Luxus-Familienurlaub (gleicher Aufbau
   affiliate/produkte.json         geprüfte Amazon-Produkte (aus Tab Produkte)
   affiliate/anbieter.json         Kategorien und freigegebene Anbieter (aus Tab Anbieter und Kategorien)
   src/content/blog/<slug>.md      die Artikel (Dateiname = Slug, URL https://<domain>/blog/<slug>/)
-  src/content/blog/bilder/        Titelbilder <slug>.jpg und Grafiken im Text (aus Canva)
+  src/content/blog/bilder/        Titelbilder <slug>.jpg und Grafiken im Text (aus Canva), bei Foto-Blogs auch
+                                  Fotos und nachweise.json (Bildnachweise, Skill /fotos)
   src/inhalte/ueber-uns.md        Text der Über-uns-Seite
   src/inhalte/autoren/<schluessel>.jpg|png   Fotos der Autoren
   src/inhalte/logo.svg, logo-zeichen.svg, logo-entwurf.json   Logo (Skill /logo)
@@ -54,6 +55,9 @@ Befehle (im Repository-Wurzelverzeichnis):
 - `npm test`: Tests des Affiliate-Pakets (inkl. Ende-zu-Ende-Build)
 - `npm run neuer-blog -- --domain … --blog-id … --name … --sprache de-DE [--anrede du] [--ordner …] [--tag …-21] [--farben …]`
 - `npm run farben-pruefen -- "<Vorschlag 1>" "<Vorschlag 2>" "<Vorschlag 3>"`
+- `npm run fotos-suchen -- "<Suchbegriff>" [--quer] [--nur-bearbeitbar] [--vorschau <ordner>]` (Openverse, Kontaktabzug)
+- `npm run foto-laden -- --site sites/<ordner> --openverse <id> --datei <name>.jpg [--titelbild "<Titel>" --kategorie …]`
+  (Lizenzabgleich, Download, Bildnachweis; Skill `/fotos`)
 - `LOGO_WERKZEUG=/tmp/logo-werkzeug npm run logo -- --site sites/<ordner> <a.json> <b.json> --aus <ordner>`
   (Skill `/logo`). cdn.jsdelivr.net ist in der Cloud-Umgebung gesperrt: Schriften vorher mit
   `npm install --prefix /tmp/logo-werkzeug @fontsource/<schrift>` holen und die `.woff`-Dateien
@@ -247,6 +251,18 @@ Regeln aus dem Sheet:
   Text: Vergleichsgrafik (Vergleich, X vs. Y, Alternativen; ohne Preise), Schaubild (Ratgeber, Vorlage/Rechner) oder
   Steckbrief (Anbieter-Check). Nur Angaben, die mit Quelle im Artikel stehen. Nur eigene Bilder aus Canva, lokal unter
   `./bilder/`, mit Alt-Text.
+- **Echte Fotos** (Blogs mit `"fotos": { "jeArtikel": N }` in `site.config.json`, derzeit Luxus-Familienurlaub mit 4;
+  Wunsch des Nutzers vom 16.12.2026; Skill `/fotos`):
+  - Titelbild aus einem echten Foto mit Titel (`npm run foto-laden -- … --titelbild "<Titel>"`), Datei `<slug>.jpg`;
+    dazu mindestens N Fotos im Text, jedes als eigener Absatz `![Alt-Text](./bilder/<datei>.jpg)`. Die Grafik im Text
+    aus Canva bleibt Pflicht.
+  - Nur frei lizenzierte Fotos mit kommerzieller Nutzung (CC0, Public Domain, CC BY, CC BY-SA nur unverändert im
+    Text, Unsplash-, Pexels-, Pixabay-Lizenz; nie NC/ND), gefunden über Openverse (`npm run fotos-suchen`) oder die
+    Plattform selbst. Nie Fotos von Hotel-, Veranstalter- oder Buchungsseiten, keine erkennbaren Kindergesichter,
+    keine Logos im Vordergrund. Ein Foto einem genannten Hotel nur zuordnen, wenn die Fotoseite es belegt.
+  - Jedes Foto hat einen Eintrag in `src/content/blog/bilder/nachweise.json` (Urheber, Fotoseite, Plattform, Lizenz,
+    Lizenz-URL, Abrufdatum; Titelbild zusätzlich `bearbeitung`). `foto-laden` gleicht die Lizenz auf der Fotoseite ab
+    und schreibt den Eintrag; nie von Hand erfinden. Daraus entstehen beim Build Bildunterschrift und Titelbild-Nachweis.
 
 ## Veröffentlichen
 
@@ -283,15 +299,19 @@ Fehler (Abbruch, Exit-Code 1):
   keine Sternzeichen (★, ☆) im Text.
 - **Inhalt:** keine Preise im Text, keine vorgetäuschten Tests, keine Platzhalter, mindestens 1.000 Wörter;
   FAQ, Praxis-Notiz, Bilder, Frontmatter, interne Links, Pflichtseiten, Logo.
+- **Fotos** (nur Blogs mit `fotos`): `nachweise.json` gültig (Pflichtfelder, https, erlaubte Lizenz); Titelbild
+  `<slug>.jpg|png|webp` mit Nachweis, bearbeitbarer Lizenz (kein SA) und `bearbeitung`; mindestens `jeArtikel` Fotos
+  mit Nachweis im Text, jedes allein in einem Absatz; dazu weiter mindestens eine Grafik.
 - **Nach dem Build** (`--dist`): keine externen Ressourcen; jeder Affiliate-Link mit `data-affiliate` und
   `rel="sponsored nofollow"`, Amazon-Links mit der richtigen Tracking-ID; Affiliate-Hinweis und Amazon-Pflichtsatz im
   Footer jeder Seite; HinweisBox in jedem Affiliate-Artikel; Autorenkasten und Person des Artikelautors; Profilseite
   `/autoren/<schluessel>/` mit ProfilePage je Autor; `og:image`; robots.txt mit Sitemap; BlogPosting,
-  BreadcrumbList, FAQPage.
+  BreadcrumbList, FAQPage; bei Foto-Blogs je Artikel mindestens `jeArtikel` Fotos mit Bildunterschrift
+  (`figure[data-foto]` mit `figcaption.bildnachweis`) und der Titelbild-Nachweis.
 
 Warnungen (kein Abbruch): Angaben älter als 90 Tage, Impressum unvollständig, Autorenfoto unter 400 px, Logo fehlt,
 ERGÄNZEN in STIL.md oder src/inhalte/, Praxis-Notiz fehlt, Canva-Vorlage fehlt, heroAlt zu lang, Kontrast, Entwürfe,
-doppelte ASINs.
+doppelte ASINs, Bildnachweis ohne Bilddatei.
 
 Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als Test nach `packages/affiliate/test/`.
 

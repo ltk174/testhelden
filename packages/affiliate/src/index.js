@@ -18,6 +18,17 @@ export {
 } from './config.js';
 export { default as affiliate } from './integration.js';
 export {
+	FOTO_LIZENZEN,
+	NACHWEIS_REL,
+	NACHWEISE_PFAD,
+	fotoLizenz,
+	fotoSchluessel,
+	ladeBildnachweise,
+	nachweisTeile,
+	pruefeNachweis,
+	default as remarkBildnachweis,
+} from './fotos.js';
+export {
 	AFFILIATE_REL,
 	ANBIETER_PRAEFIX,
 	VERGLEICH_PRAEFIX,

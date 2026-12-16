@@ -39,6 +39,9 @@ A. Vorlage des Blogs (einmalig; wenn canva.vorlageId leer ist oder --vorlage)
    Nutzer danach etwas, die Vorlage neu anlegen.
 
 B. Titelbild je Artikel
+Blogs mit "fotos" in site.config.json (Luxus-Familienurlaub): Titelbild nicht aus Canva, sondern aus einem
+echten Foto mit Titel (Skill /fotos, scripts/foto-laden.js --titelbild). Die Schritte unten gelten dort
+nicht; Teil C (Grafik im Text aus Canva) gilt weiter.
 1. Artikel lesen: title, category, keyword, Inhalt. Bildtitel festlegen: höchstens
    6 Wörter, sinngleich mit dem Artikeltitel, ohne Jahreszahl, korrekt geschrieben.
 2. create-design mit references = [canva.vorlageId] (Stil übernehmen), gleichem

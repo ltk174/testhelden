@@ -56,11 +56,15 @@ wenn der Nutzer es ausdrücklich verlangt; "schreibe die Artikel" heißt veröff
    f. Titelbild nach .claude/skills/titelbild/SKILL.md (Teil B) erstellen und
       einbinden, dazu die Grafik im Text nach Artikeltyp (Teil C: Vergleichsgrafik,
       Schaubild oder Steckbrief). Fehlt die Canva-Vorlage des Blogs, zuerst Teil A.
+      Blogs mit "fotos" in site.config.json (Luxus-Familienurlaub): Titelbild aus
+      einem echten Foto mit Titel und mindestens fotos.jeArtikel Fotos im Text nach
+      .claude/skills/fotos/SKILL.md; die Grafik im Text kommt weiter aus Canva.
    g. npm run check -w sites/<ordner> und npm run build -w sites/<ordner>;
       Fehler beheben, max. 3 Versuche, sonst Status "Fehler" mit Grund.
 4. Alle Artikel samt Bildern auf einem Branch committen, Pull Request erstellen.
    Im PR je Artikel eine FAKTENCHECK-LISTE (Behauptung + Quelle-Link) und die
-   Canva-Links von Titelbild und Grafik.
+   Canva-Links von Titelbild und Grafik (Foto-Blogs: Liste „Fotos“ mit Fotoseite
+   und Lizenz je Bild).
 5. Ohne --review: Pull Request mergen (squash). Mit --review: nicht mergen,
    Status "Review", PR-Link in Spalte PR / Vorschau (bei Vercel-Vorschau deren Link).
 6. Nach dem Merge je Artikel eintragen: Status "Veröffentlicht", Slug,
