@@ -2,9 +2,12 @@
 // Lädt ein echtes Foto aus freier Quelle in den Blog und trägt den Bildnachweis ein
 // (src/content/blog/bilder/nachweise.json). Vorher wird die Lizenz auf der Quellseite abgeglichen.
 //
-// Aus Openverse (Kandidat aus npm run fotos-suchen):
+// Aus Unsplash oder Openverse (Kandidat aus npm run fotos-suchen):
+//   npm run foto-laden -- --site sites/luxusfamilienurlaub --unsplash <id> --datei <slug>-foto-1.jpg
 //   npm run foto-laden -- --site sites/luxusfamilienurlaub --openverse <id> --datei <slug>-foto-1.jpg
-// Von Hand (z. B. Unsplash, Pexels, Pixabay):
+// Unsplash: Lizenz und Ausschluss von Unsplash+ kommen aus der API, der Download wird Unsplash gemeldet
+// (Pflicht laut API-Richtlinien), Fotograf und Fotoseite werden mit utm-Links genannt.
+// Von Hand (z. B. Pexels, Pixabay):
 //   npm run foto-laden -- --site … --url <bilddatei> --quelle <fotoseite> --autor "…" --plattform Unsplash \
 //     --lizenz "Unsplash-Lizenz" --lizenz-url https://unsplash.com/license --datei <name>.jpg
 // Titelbild (Foto mit Titel, Dateiname = Slug):
@@ -21,12 +24,14 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { NACHWEISE_PFAD, pruefeNachweis } from '../packages/affiliate/src/fotos.js';
 import { USER_AGENT, openverseBild } from './lib/openverse.js';
+import { unsplashBild, unsplashDownloadMelden } from './lib/unsplash.js';
 import { titelbildAusFoto } from './titelbild-foto.js';
 
 const { values: a } = parseArgs({
 	options: {
 		site: { type: 'string' },
 		openverse: { type: 'string' },
+		unsplash: { type: 'string' },
 		url: { type: 'string' },
 		quelle: { type: 'string' },
 		autor: { type: 'string' },
@@ -54,7 +59,15 @@ if (a.titelbild && !a.kategorie) abbruch('--titelbild braucht --kategorie.');
 
 /** @type {Record<string, any>} */
 let e;
-if (a.openverse) {
+/** @type {string | undefined} */
+let downloadMelden;
+if (a.unsplash && a.openverse) abbruch('Entweder --unsplash oder --openverse.');
+if (a.unsplash) {
+	const k = await unsplashBild(a.unsplash).catch((f) => abbruch(f.message));
+	if (!k.downloadLocation) abbruch('Unsplash liefert keine download_location: Foto nicht verwenden.');
+	downloadMelden = k.downloadLocation;
+	e = { autor: k.autor, autorUrl: k.autorUrl, quelle: k.quelle, plattform: k.plattform, lizenz: k.lizenz, lizenzUrl: k.lizenzUrl, titel: k.titel || undefined, original: k.original };
+} else if (a.openverse) {
 	const k = await openverseBild(a.openverse);
 	e = { autor: k.autor, quelle: k.quelle, plattform: k.plattform, lizenz: k.lizenz, lizenzUrl: k.lizenzUrl, titel: k.titel || undefined, original: k.original };
 } else {
@@ -67,7 +80,9 @@ const meldungen = pruefeNachweis(e, { titelbild: Boolean(a.titelbild) });
 if (meldungen.length) abbruch(`Bildnachweis unvollständig oder Lizenz nicht erlaubt:\n- ${meldungen.join('\n- ')}`);
 
 // Lizenz auf der Quellseite abgleichen (Openverse-Daten können veraltet sein)
-if (!a['ohne-lizenzabgleich']) {
+if (a.unsplash) {
+	console.log('✓ Unsplash-Lizenz laut API (kein Unsplash+).');
+} else if (!a['ohne-lizenzabgleich']) {
 	const kennung = new URL(e.lizenzUrl).pathname.replace(/^\/|\/$/g, '').replace(/\/deed\..*$/, '');
 	const antwort = await fetch(e.quelle, { headers: { 'User-Agent': USER_AGENT } }).catch((f) => abbruch(`Quellseite nicht erreichbar: ${f.message}`));
 	if (!antwort.ok) abbruch(`Quellseite antwortet mit HTTP ${antwort.status}: Lizenz von Hand prüfen, dann --ohne-lizenzabgleich.`);
@@ -79,7 +94,8 @@ if (!a['ohne-lizenzabgleich']) {
 	console.log(`✓ Lizenz ${e.lizenz} auf der Quellseite bestätigt.`);
 }
 
-// Herunterladen
+// Herunterladen (Unsplash: Download vorher melden)
+if (downloadMelden) await unsplashDownloadMelden(downloadMelden).catch((f) => abbruch(f.message));
 const quelleBild = e.original;
 const antwort = await fetch(quelleBild, { headers: { 'User-Agent': USER_AGENT } });
 if (!antwort.ok) abbruch(`Bild nicht ladbar: HTTP ${antwort.status} (${quelleBild}).`);

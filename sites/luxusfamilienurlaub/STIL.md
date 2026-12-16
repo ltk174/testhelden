@@ -45,7 +45,7 @@ Ein Reisemagazin lebt von Fotos: Titelbilder und mindestens 4 Fotos je Artikel s
   Champagner-Gold, im Bild heller #c9a24a, Text `text`/`hintergrund`)
 - Fotos: hell, warm, natürliches Licht, scharf und hochwertig (Meer, Berge, Pool, Suite, Strand, Region,
   Schiff von außen); Menschen nur klein, von hinten oder als Beiwerk, keine erkennbaren Kindergesichter
-- Quellen: Openverse (Flickr, Wikimedia Commons), Unsplash, Pexels, Pixabay mit Lizenz für kommerzielle Nutzung
+- Quellen: zuerst Unsplash (über die API), dann Openverse (Flickr, Wikimedia Commons), Pexels, Pixabay mit Lizenz für kommerzielle Nutzung
   (CC0, Public Domain, CC BY, CC BY-SA nur unverändert im Text); nie NC/ND, nie Fotos von Hotel-, Veranstalter-
   oder Buchungsseiten. Jedes Foto mit Bildnachweis (`src/content/blog/bilder/nachweise.json`)
 - Ein Foto zeigt nur dann ein bestimmtes Hotel oder Schiff, wenn die Fotoseite das belegt; sonst neutral

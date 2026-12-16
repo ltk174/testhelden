@@ -6,6 +6,7 @@
 // src/content/blog/bilder/nachweise.json (Schlüssel = Dateiname):
 //   "familienhotel-tirol-pool.jpg": {
 //     "autor": "Max Muster",                      wie auf der Quellseite angegeben
+//     "autorUrl": "https://unsplash.com/@…",       optional: Profil des Urhebers (Unsplash: Pflicht, mit utm)
 //     "quelle": "https://www.flickr.com/photos/…", Seite des Fotos (Lizenz dort geprüft)
 //     "plattform": "Flickr",                      Flickr, Wikimedia Commons, Unsplash, Pexels, Pixabay …
 //     "lizenz": "CC BY 2.0",                      siehe FOTO_LIZENZEN
@@ -45,6 +46,7 @@ export const FOTO_LIZENZEN = [
 /**
  * @typedef {object} Bildnachweis
  * @property {string} autor
+ * @property {string} [autorUrl]
  * @property {string} quelle
  * @property {string} plattform
  * @property {string} lizenz
@@ -76,6 +78,8 @@ export function pruefeNachweis(e, optionen = {}) {
 	if (!e || typeof e !== 'object' || Array.isArray(e)) return ['Eintrag muss ein Objekt sein.'];
 	for (const feld of ['autor', 'plattform', 'lizenz']) if (!istText(e[feld])) fehler.push(`„${feld}“ fehlt.`);
 	if (!istHttps(e.quelle)) fehler.push('„quelle“ muss die https-Adresse der Fotoseite sein (dort die Lizenz prüfen).');
+	if (e.autorUrl !== undefined && !istHttps(e.autorUrl)) fehler.push('„autorUrl“ muss eine https-Adresse sein.');
+	if (e.plattform === 'Unsplash' && !istHttps(e.autorUrl)) fehler.push('„autorUrl“ fehlt (Unsplash verlangt einen Link zum Fotografen).');
 	if (!istHttps(e.lizenzUrl)) fehler.push('„lizenzUrl“ muss die https-Adresse des Lizenztexts sein.');
 	if (typeof e.abgerufen !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(e.abgerufen)) fehler.push('„abgerufen“ fehlt (JJJJ-MM-TT).');
 	if (istText(e.lizenz)) {
@@ -123,7 +127,14 @@ export function fotoSchluessel(url) {
  */
 export function nachweisTeile(e, label = 'Foto') {
 	/** @type {{ text: string, href?: string }[]} */
-	const teile = [{ text: `${label}: ${e.autor} / ` }, { text: e.plattform, href: e.quelle }, { text: ', ' }, { text: e.lizenz, href: e.lizenzUrl }];
+	const teile = [
+		{ text: `${label}: ` },
+		istHttps(e.autorUrl) ? { text: e.autor, href: e.autorUrl } : { text: e.autor },
+		{ text: ' / ' },
+		{ text: e.plattform, href: e.quelle },
+		{ text: ', ' },
+		{ text: e.lizenz, href: e.lizenzUrl },
+	];
 	if (istText(e.bearbeitung)) teile.push({ text: ', bearbeitet' });
 	return teile;
 }

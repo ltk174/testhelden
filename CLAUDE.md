@@ -55,8 +55,9 @@ Befehle (im Repository-Wurzelverzeichnis):
 - `npm test`: Tests des Affiliate-Pakets (inkl. Ende-zu-Ende-Build)
 - `npm run neuer-blog -- --domain … --blog-id … --name … --sprache de-DE [--anrede du] [--ordner …] [--tag …-21] [--farben …]`
 - `npm run farben-pruefen -- "<Vorschlag 1>" "<Vorschlag 2>" "<Vorschlag 3>"`
-- `npm run fotos-suchen -- "<Suchbegriff>" [--quer] [--nur-bearbeitbar] [--vorschau <ordner>]` (Openverse, Kontaktabzug)
-- `npm run foto-laden -- --site sites/<ordner> --openverse <id> --datei <name>.jpg [--titelbild "<Titel>" --kategorie …]`
+- `npm run fotos-suchen -- "<Suchbegriff>" [--quelle alle|unsplash|openverse] [--quer] [--nur-bearbeitbar] [--vorschau <ordner>]`
+  (Unsplash und Openverse, Kontaktabzug)
+- `npm run foto-laden -- --site sites/<ordner> --unsplash <id> | --openverse <id> --datei <name>.jpg [--titelbild "<Titel>" --kategorie …]`
   (Lizenzabgleich, Download, Bildnachweis; Skill `/fotos`)
 - `LOGO_WERKZEUG=/tmp/logo-werkzeug npm run logo -- --site sites/<ordner> <a.json> <b.json> --aus <ordner>`
   (Skill `/logo`). cdn.jsdelivr.net ist in der Cloud-Umgebung gesperrt: Schriften vorher mit
@@ -257,8 +258,9 @@ Regeln aus dem Sheet:
     dazu mindestens N Fotos im Text, jedes als eigener Absatz `![Alt-Text](./bilder/<datei>.jpg)`. Die Grafik im Text
     aus Canva bleibt Pflicht.
   - Nur frei lizenzierte Fotos mit kommerzieller Nutzung (CC0, Public Domain, CC BY, CC BY-SA nur unverändert im
-    Text, Unsplash-, Pexels-, Pixabay-Lizenz; nie NC/ND), gefunden über Openverse (`npm run fotos-suchen`) oder die
-    Plattform selbst. Nie Fotos von Hotel-, Veranstalter- oder Buchungsseiten, keine erkennbaren Kindergesichter,
+    Text, Unsplash-, Pexels-, Pixabay-Lizenz; nie NC/ND), gefunden über die Unsplash-API und Openverse
+    (`npm run fotos-suchen`) oder die Plattform selbst. Unsplash nur über die API (`--unsplash <id>`): kein Unsplash+,
+    Download wird Unsplash gemeldet, Fotograf und Fotoseite mit utm-Links im Nachweis (`autorUrl`). Nie Fotos von Hotel-, Veranstalter- oder Buchungsseiten, keine erkennbaren Kindergesichter,
     keine Logos im Vordergrund. Ein Foto einem genannten Hotel nur zuordnen, wenn die Fotoseite es belegt.
   - Jedes Foto hat einen Eintrag in `src/content/blog/bilder/nachweise.json` (Urheber, Fotoseite, Plattform, Lizenz,
     Lizenz-URL, Abrufdatum; Titelbild zusätzlich `bearbeitung`). `foto-laden` gleicht die Lizenz auf der Fotoseite ab
@@ -345,6 +347,10 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
   `GET /api/v1/affiliate/programs/partnerships?adspace=…&partnership[status]=ALL&iso_country2=de` und
   `GET /api/v1/affiliate/program/{program_id}/advertisingmaterials?adspace=…&subid=<blogId>`. Vergleichsrechner-Endpunkte
   nicht nutzen.
+- **Unsplash-API** (Skill `/fotos`, `scripts/lib/unsplash.js`): Zugang als Netzwerk-Secret der Umgebung für
+  `api.unsplash.com` (Header `Authorization`, Wert `Client-ID <Access Key>`; Anwendung des Nutzers, eingerichtet am
+  16.12.2026), nie im Chat, Sheet, Repository oder in Befehlen; der Secret Key wird nicht gebraucht. Demo-Zugang mit
+  50 Anfragen je Stunde. Name der Anwendung für die utm-Links: `UNSPLASH_APP_NAME` (Standard `luxus_familienurlaub`).
 - Schnittstellenfehler (Rate-Limit, fehlende Berechtigung) nicht wiederholen und nie als „keine Daten“ deuten.
 
 ## Technik
