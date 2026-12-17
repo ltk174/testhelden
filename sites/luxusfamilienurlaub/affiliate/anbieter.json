@@ -112,6 +112,91 @@
         "Kreuzfahrten": true,
         "Busreisen": true
       }
+    },
+    "sonnenklar-tv-sri-lanka": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Furlaub%2Fsri-lanka.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/urlaub/sri-lanka.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Sri-Lanka-Pauschalreise suchen",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    },
+    "sonnenklar-tv-zypern": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Furlaub%2Fzypern.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/urlaub/zypern.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Zypern-Pauschalreise suchen",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    },
+    "sonnenklar-tv-rhodos": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Furlaub%2Fgriechenland%2Frhodos.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/urlaub/griechenland/rhodos.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Rhodos-Pauschalreise suchen",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    },
+    "sonnenklar-tv-kreta": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Furlaub%2Fgriechenland%2Fkreta.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/urlaub/griechenland/kreta.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Kreta-Pauschalreise suchen",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    },
+    "sonnenklar-tv-fuerteventura": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Furlaub%2Fspanien%2Ffuerteventura.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/urlaub/spanien/fuerteventura.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Fuerteventura-Pauschalreise suchen",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
     }
   }
 }
