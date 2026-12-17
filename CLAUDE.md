@@ -223,6 +223,11 @@ Regeln aus dem Sheet:
   - Netzwerke: nur `[Name](anbieter:schluessel)` für Anbieter mit Tracking-Link; nie handgeschriebene awin1.com- oder
     financeads.net-Links
   - höchstens ein Link je Produkt bzw. Anbieter und Abschnitt (Text bis zur nächsten Überschrift), nie in Überschriften
+  - **Links früh und sichtbar** (Wunsch des Nutzers vom 17.12.2026: die Blogs sollen Geld verdienen): der erste
+    Affiliate-Link direkt unter der Einleitung als eigener Absatz mit sprechendem Linktext, z. B.
+    `**Angebote vergleichen:** [Pauschalreisen nach Kreta mit Flug und Hotel bei sonnenklar.TV](anbieter:…).`,
+    spätestens nach 300 Wörtern (Prüfskript); insgesamt mindestens 2 bis 3 Links in verschiedenen passenden
+    Abschnitten (Einleitung, z. B. Reisezeit bzw. Empfehlung, Hotel/Buchung bzw. Produktabschnitt)
   - Produkte und Anbieter ohne Partnerprogramm dürfen und sollen fair verglichen werden (ohne Link)
 - Mindestens 2 interne Links auf passende Artikel desselben Blogs, Format `/blog/<slug>/`.
 - **Praxis-Notiz** (eigene Erfahrung, je Artikel höchstens eine):
@@ -293,6 +298,7 @@ Fehler (Abbruch, Exit-Code 1):
   - `vergleich:`: Kategorie existiert, mindestens 2 Anbieter, Link allein in einem Absatz; je Kategorie höchstens 4 Merkmale.
   - Keine handgeschriebenen Amazon- oder Netzwerk-Links, auch nicht in HTML/MDX; höchstens ein Link je Produkt bzw.
     Anbieter und Abschnitt; keine Affiliate-Links in Überschriften.
+  - Der erste Affiliate-Link steht spätestens nach 300 Wörtern (Einleitung).
 - **Werbehinweis:** `affiliate: true`, sobald Affiliate-Links oder Vergleichstabellen mit Tracking-Links vorkommen;
   das Layout bindet die HinweisBox ein (mit dem Amazon-Pflichtsatz).
 - **Autor:** `autor` im Frontmatter existiert in `site.config.json`, jedes Autorenfoto ist vorhanden.
@@ -312,7 +318,7 @@ Fehler (Abbruch, Exit-Code 1):
   (`figure[data-foto]` mit `figcaption.bildnachweis`) und der Titelbild-Nachweis.
 
 Warnungen (kein Abbruch): Angaben älter als 90 Tage, Impressum unvollständig, Autorenfoto unter 400 px, Logo fehlt,
-ERGÄNZEN in STIL.md oder src/inhalte/, Praxis-Notiz fehlt, Canva-Vorlage fehlt, heroAlt zu lang, Kontrast, Entwürfe,
+ERGÄNZEN in STIL.md oder src/inhalte/, Praxis-Notiz fehlt, nur ein Affiliate-Link im Artikel, Canva-Vorlage fehlt, heroAlt zu lang, Kontrast, Entwürfe,
 doppelte ASINs, Bildnachweis ohne Bilddatei.
 
 Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als Test nach `packages/affiliate/test/`.

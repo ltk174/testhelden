@@ -14,6 +14,8 @@ heroAlt: 'Breiter Sandstrand in einer Bucht mit Sonnenschirmen, Hotels und Berge
 
 Für Familien mit kleinen Kindern ist auf Rhodos meist die Ostküste die bessere Wahl: Dort liegen Sandbuchten wie Stegna, Agathi und Glystra, deren Wasser laut DERTOUR-Reisemagazin flach abfällt. Zum Baden eignen sich laut ADAC die Monate Juni bis September, für Ausflüge mit dem Mietwagen April, Mai, September und Oktober. Für die Einreise genügen Personalausweis oder Kinderreisepass, sie müssen aber gültig sein, weil an griechischen Flughäfen streng kontrolliert wird.
 
+**Angebote vergleichen:** [Pauschalreisen nach Rhodos mit Flug und Hotel bei sonnenklar.TV](anbieter:sonnenklar-tv-rhodos). Hotels, die sich für Familien eignen, sind dort mit dem Merkmal „Familie“ gekennzeichnet.
+
 ## Für wen sich Rhodos mit Kindern lohnt
 
 Rhodos ist laut ADAC die viertgrößte Insel Griechenlands und verbindet Badeurlaub mit Ausflügen, die auch Kinder begeistern können: eine mittelalterliche Altstadt, ein Tal voller Schmetterlinge, Quellen im schattigen Wald und einen großen Wasserpark. Die Wege bleiben dabei überschaubar, die meisten Ziele erreichen Sie als Tagesausflug vom Hotel aus.
@@ -32,6 +34,8 @@ Der ADAC empfiehlt für Rhodos zwei Zeitfenster, je nachdem, was Sie vorhaben:
 ![Schaubild: Ostküste mit Sandbuchten und flachem Einstieg für kleine Kinder, Westküste windiger; Baden Juni bis September, Ausflüge April, Mai, September, Oktober](./bilder/rhodos-mit-kindern-schaubild.jpg)
 
 **Rechenbeispiel für die Pfingstferien:** Sie reisen Ende Mai. Die Reise liegt dann im Ausflugsfenster des ADAC und fällt mit dem Beginn der Schmetterlingszeit im Tal Petaloudes zusammen (Ende Mai bis Ende August). Baden ist möglich, weil das Wasser laut ADAC ab Mai 21 bis 26 °C hat; die besten Badebedingungen beginnen laut ADAC aber erst im Juni. In den Sommerferien im Juli ist das Meer wärmer, dafür planen Sie wegen der Hitze Strand und Ausflüge in die Morgen- und Abendstunden. Die Herbstferien Anfang Oktober verbinden beides: Das Wasser liegt laut ADAC noch in der Spanne von 21 bis 26 °C, und der Oktober zählt wieder zum Ausflugsfenster.
+
+Pauschalreisen nach Rhodos für Ihren Ferientermin können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-rhodos) vergleichen.
 
 ## Ostküste oder Westküste?
 

@@ -41,6 +41,10 @@ export const ARTIKEL_ORDNER = path.join('src', 'content', 'blog');
 export const ARTIKEL_PFAD = '/blog/';
 export const PFLICHTSEITEN = ['impressum', 'datenschutz', 'ueber-uns', 'transparenz'];
 export const MIN_WOERTER = 1000;
+/** Der erste Affiliate-Link steht in der Einleitung bzw. spätestens nach so vielen Wörtern (Wunsch des Nutzers vom 17.12.2026). */
+export const ERSTER_AFFILIATE_LINK_MAX_WOERTER = 300;
+/** So viele Affiliate-Links (in verschiedenen Abschnitten) soll ein Affiliate-Artikel mindestens haben. */
+export const MIN_AFFILIATE_LINKS = 2;
 export const MIN_INTERNE_LINKS = 2;
 /** Empfohlene Mindestkante des Autorenfotos in Pixeln. */
 export const MIN_AUTORENFOTO = 400;
@@ -371,6 +375,18 @@ function leseArtikel(absolut, datei, relativ, fehler) {
 }
 
 /**
+ * Zählt ein Link als Affiliate-Link (anbieter:, produkt: oder vergleich: mit Tracking-Link)?
+ * @param {string} url
+ * @param {{ anbieter: import('./config.js').AnbieterDaten }} k
+ */
+function istAffiliateZiel(url, k) {
+	if (url.startsWith(ANBIETER_PRAEFIX) || url.startsWith(PRODUKT_PRAEFIX)) return true;
+	if (!url.startsWith(VERGLEICH_PRAEFIX)) return false;
+	const ergebnis = vergleichsAnbieter(k.anbieter, url);
+	return !('fehler' in ergebnis) && ergebnis.schluessel.some((s) => k.anbieter.anbieter[s].link);
+}
+
+/**
  * @param {Artikel} a
  * @param {{
  *   site: import('./config.js').SiteConfig | undefined,
@@ -633,11 +649,28 @@ function pruefeArtikel(a, k) {
 	// Wortzahl
 	/** @type {string[]} */
 	const texte = [];
+	/** @param {string} text */
+	const zaehle = (text) => (text.match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) ?? []).length;
+	let bisher = 0;
+	/** @type {{ woerter: number, knoten: import('unist').Node } | undefined} */
+	let ersterAffiliateLink;
 	visit(baum, (knoten) => {
-		if (knoten.type === 'text' || knoten.type === 'inlineCode') texte.push(knoten.value);
+		if (knoten.type === 'text' || knoten.type === 'inlineCode') {
+			texte.push(knoten.value);
+			bisher += zaehle(knoten.value);
+		}
+		if (!ersterAffiliateLink && knoten.type === 'link' && istAffiliateZiel(knoten.url, k)) ersterAffiliateLink = { woerter: bisher, knoten };
 	});
-	const woerter = (texte.join(' ').match(/[\p{L}\p{N}][\p{L}\p{N}'’-]*/gu) ?? []).length;
+	const woerter = zaehle(texte.join(' '));
 	if (woerter < MIN_WOERTER) k.fehler(`Nur ${woerter} Wörter (mindestens ${MIN_WOERTER}).`);
+
+	// Affiliate-Links früh und mehrfach: der erste in der Einleitung, insgesamt mindestens zwei
+	if (ersterAffiliateLink && ersterAffiliateLink.woerter > ERSTER_AFFILIATE_LINK_MAX_WOERTER) {
+		k.fehler(`Erster Affiliate-Link erst nach ${ersterAffiliateLink.woerter} Wörtern (spätestens nach ${ERSTER_AFFILIATE_LINK_MAX_WOERTER}, am besten direkt unter der Einleitung).`, zeile(ersterAffiliateLink.knoten));
+	}
+	if (affiliateLinks > 0 && affiliateLinks < MIN_AFFILIATE_LINKS) {
+		k.warnung(`Nur ${affiliateLinks} Affiliate-Link im Artikel (mindestens ${MIN_AFFILIATE_LINKS} in verschiedenen Abschnitten: Einleitung und passende Abschnitte).`);
+	}
 }
 
 /**

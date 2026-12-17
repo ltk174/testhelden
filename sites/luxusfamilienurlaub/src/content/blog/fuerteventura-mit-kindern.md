@@ -14,6 +14,8 @@ heroAlt: 'Luftblick auf eine Lagune mit türkisfarbenem Wasser und hellen Sandb�
 
 Fuerteventura ist ein Ganzjahresziel für Familien: Laut ADAC liegen die Tagestemperaturen im Sommer meist bei 25 bis 30 °C und im Winter bei 18 bis 24 °C. Für kleine Kinder eignen sich vor allem flache, geschützte Strände wie die Playa de Sotavento im Süden und die Grandes Playas de Corralejo im Norden. An der wilden Westküste und an einigen bekannten Naturstränden sollten Kinder dagegen wegen starker Strömungen nicht baden.
 
+**Angebote vergleichen:** [Pauschalreisen nach Fuerteventura mit Flug und Hotel bei sonnenklar.TV](anbieter:sonnenklar-tv-fuerteventura). Hotels, die sich für Familien eignen, sind dort mit dem Merkmal „Familie“ gekennzeichnet.
+
 ## Für wen sich Fuerteventura mit Kindern lohnt
 
 Fuerteventura ist laut DERTOUR-Reisemagazin mit knapp 260 Kilometern Küste die größte Insel der Kanaren. Die Insel lebt vom Strand: weite Sandflächen, Dünen und Lagunen, dazu ein Klima, das laut ADAC ganzjährig mild ist. Das macht Fuerteventura vor allem für Familien interessant, die in den Herbst-, Winter- oder Osterferien Sonne suchen und dafür keine Fernreise unternehmen möchten.
@@ -40,6 +42,8 @@ Quelle: Deutscher Wetterdienst, Klimawerte Fuerteventura (Flughafen), veröffent
 **Rechenbeispiel Herbstferien gegen Osterferien:** Im Oktober liegt das Meer laut DWD im Mittel bei 22 °C, im April bei 17 °C. Die Lufttemperatur unterscheidet sich mit 26 °C zu 22 °C weniger stark. Wer mit Kindern vor allem baden möchte, fährt deshalb besser im Herbst; in den Osterferien ist das Meer 5 °C kühler.
 
 **Calima:** Laut ADAC und Auswärtigem Amt kommt es auf den Kanaren mehrfach im Jahr zu Calima, bei der der Ostwind feinen Saharastaub auf die Inseln trägt. Die Sicht kann eingeschränkt sein, die Temperaturen steigen, und Atemwege können gereizt werden. Eine Calima dauert laut ADAC einige Stunden bis mehrere Tage.
+
+Pauschalreisen nach Fuerteventura für Ihren Ferientermin können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-fuerteventura) vergleichen.
 
 ## Familienstrände auf Fuerteventura
 

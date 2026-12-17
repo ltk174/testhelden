@@ -14,6 +14,8 @@ heroAlt: 'Kreuzfahrtschiff auf offenem Meer unter blauem Himmel mit Wolken'
 
 Eine Kreuzfahrt mit Kindern ist eine bequeme Art, mehrere Ziele zu sehen, ohne Koffer zu packen, wenn Mindestalter, Route und Kinderbetreuung zur Familie passen. Babys dürfen je nach Reederei erst ab einem bestimmten Alter mit; bei AIDA sind es laut Reederei sechs Monate, auf Routen mit drei oder mehr Seetagen am Stück zwölf Monate. Große Reedereien bieten Kinderclubs nach Altersgruppen, die sich aber in Alter, Öffnungszeiten und darin unterscheiden, ob sie im Reisepreis enthalten sind.
 
+**Angebote vergleichen:** [Kreuzfahrten für Familien bei sonnenklar.TV](anbieter:sonnenklar-tv-kreuzfahrt). Das Reiseportal bietet nach eigenen Angaben auch Kreuzfahrten mit breitem Unterhaltungsprogramm für Familien an.
+
 ## Für wen sich eine Kreuzfahrt mit Kindern eignet
 
 Eine Kreuzfahrt verbindet Hotel, Verpflegung, Kinderprogramm und Ortswechsel. Die Kabine bleibt dieselbe, während das Schiff nachts zum nächsten Hafen fährt. Für Familien mit kleinen Kindern ist das ein großer Vorteil gegenüber einer Rundreise, bei der jede Etappe Packen, Fahren und ein neues Bett bedeutet.
@@ -71,6 +73,8 @@ MSC teilt die Kinderclubs nach Altersgruppen ein: Baby Club bis 3 Jahre, Mini Cl
 **Kabine:** Mit Kindern lohnt eine Kabine mit Balkon oder eine Familienkabine mit getrennten Schlafbereichen. Wenn das Kind abends schläft, sitzen die Eltern auf dem Balkon statt im dunklen Zimmer. Fragen Sie nach Verbindungskabinen, wenn Sie mit älteren Kindern reisen.
 
 **Landgänge:** Planen Sie Ausflüge nach dem Rhythmus Ihres Kindes. Ein kurzer Spaziergang in der Hafenstadt mit Spielplatz oder Strand ist mit Kleinkindern oft entspannter als eine lange Busfahrt zu einer Sehenswürdigkeit. Achten Sie auf die Rückkehrzeit zum Schiff und planen Sie großzügig Puffer ein.
+
+Routen und Termine für die Ferien können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-kreuzfahrt) vergleichen.
 
 ![Passagiere auf einem Pier zwischen zwei angelegten Kreuzfahrtschiffen](./bilder/kreuzfahrt-mit-kindern-landgang.jpg)
 

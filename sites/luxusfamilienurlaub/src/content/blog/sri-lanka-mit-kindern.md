@@ -14,6 +14,8 @@ heroAlt: 'Breiter Sandstrand mit Palmen und flachen Wellen am Indischen Ozean'
 
 Sri Lanka eignet sich für Familien, wenn Reisezeit und Küste zusammenpassen: Laut ADAC ist die West- und Südküste von Dezember bis April die beste Wahl, die Ostküste von Mai bis September. Kinder brauchen einen Reisepass, der bei der Einreise noch sechs Monate gültig ist, und vor der Reise eine elektronische Einreisegenehmigung (ETA). Gesundheitlich stehen 2026 Mückenschutz gegen Dengue und eine gute Reisekrankenversicherung im Vordergrund, unterwegs ein Fahrer statt eines Mietwagens.
 
+**Angebote vergleichen:** [Pauschalreisen nach Sri Lanka mit Flug und Hotel bei sonnenklar.TV](anbieter:sonnenklar-tv-sri-lanka). Hotels, die sich für Familien eignen, sind dort mit dem Merkmal „Familie“ gekennzeichnet.
+
 ## Für wen sich Sri Lanka mit Kindern lohnt
 
 Sri Lanka verbindet Badeurlaub mit Teeplantagen im Hochland, Tempeln und Nationalparks mit Elefanten. Für Familien entscheidet vor allem, wie viel Bewegung die Kinder mögen: Zwei Wochen an einem Strand sind ein anderer Urlaub als eine Rundreise mit Fahrer durch Hochland und Kulturdreieck.
@@ -32,6 +34,8 @@ Sri Lanka hat zwei Monsune, die zu unterschiedlichen Zeiten unterschiedliche Tei
 - **Norden:** laut ADAC von Januar bis März sowie von Juli bis September.
 
 Das Auswärtige Amt weist darauf hin, dass sich die Regenzeiten wegen des Klimawandels nicht mehr klar abgrenzen lassen. In allen Regionen kann es über das ganze Jahr zu länger anhaltendem Regen und Überschwemmungen kommen. Planen Sie deshalb Puffer für Ausflüge ein und wählen Sie ein Hotel, in dem auch ein Regentag angenehm ist.
+
+Pauschalreisen nach Sri Lanka für Ihren Ferientermin können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-sri-lanka) vergleichen.
 
 ![Sandstrand mit geneigten Palmen und Liegestühlen im Schatten](./bilder/sri-lanka-mit-kindern-strand.jpg)
 

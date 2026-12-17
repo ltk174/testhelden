@@ -14,6 +14,8 @@ heroAlt: 'Luftaufnahme eines Inselresorts auf den Malediven mit Wasservillen am 
 
 Die Malediven eignen sich für Familien, die Ruhe, warmes Wasser und kurze Wege suchen, denn auf einer Resortinsel liegt alles in Gehweite. Als trockenere Reisezeit gilt laut offiziellem Tourismusportal der Nordostmonsun von November bis April, der Südwestmonsun von Mai bis Oktober bringt mehr Regen. Kinder brauchen einen eigenen Reisepass, und für jede Person wird vor der Ankunft die digitale Einreiseerklärung IMUGA ausgefüllt.
 
+**Angebote vergleichen:** [Malediven-Reisen mit Flug und Resort bei sonnenklar.TV](anbieter:sonnenklar-tv-malediven). Resorts, die sich für Familien eignen, sind dort mit dem Merkmal „Familie“ gekennzeichnet.
+
 ## Für wen sich die Malediven mit Kindern eignen
 
 Ein Malediven-Urlaub ist ein Inselurlaub im wörtlichen Sinn: Die meisten Familien verbringen die ganze Zeit auf einer Resortinsel, die oft in wenigen Minuten zu umrunden ist. Sightseeing, Städte und lange Ausflüge gibt es kaum. Das ist ideal für Familien, die nach einem anstrengenden Jahr vor allem Zeit miteinander, Strand und Wasser wollen. Für Kinder, die viel Abwechslung brauchen, ist ein Ziel wie [Thailand mit Kindern](/blog/thailand-mit-kindern/) oft die bessere Wahl.
@@ -32,6 +34,8 @@ Auf den Malediven ist es das ganze Jahr warm. Das offizielle Tourismusportal Vis
 ![Schaubild: Nordostmonsun November bis April eher trocken, Südwestmonsun Mai bis Oktober mehr Regen, Temperaturen ganzjährig um 26 bis 31 Grad](./bilder/malediven-mit-kindern-schaubild.jpg)
 
 Für Familien mit Schulkindern heißt das: Die Sommerferien fallen in die feuchtere Jahreszeit. Ein Urlaub ist dann trotzdem möglich, Sie sollten aber ein Resort wählen, in dem auch ein Regentag angenehm ist, etwa mit überdachtem Kinderbereich oder Spielzimmer. Das Auswärtige Amt weist außerdem darauf hin, dass Dengue-Fieber vor allem während und nach der Regenzeit auftritt (mehr dazu unten).
+
+Pauschalreisen nach den Malediven für Ihren Ferientermin können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-malediven) vergleichen.
 
 ## Anreise und Transfer zum Resort
 

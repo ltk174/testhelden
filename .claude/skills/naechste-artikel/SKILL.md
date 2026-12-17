@@ -51,6 +51,10 @@ wenn der Nutzer es ausdrücklich verlangt; "schreibe die Artikel" heißt veröff
       trotzdem schreiben, in der Notiz "Praxis-Notiz fehlt" ergänzen.
       FAQ-Abschnitt "## Häufige Fragen" mit 3-5 "###"-Fragen (aus den Sistrix-Fragen
       in der Notiz) immer einbauen; daraus entstehen die strukturierten Daten.
+      Affiliate-Links früh und sichtbar: der erste direkt unter der Einleitung als eigener
+      Absatz mit sprechendem Linktext („**Angebote vergleichen:** [Pauschalreisen nach X mit
+      Flug und Hotel bei <Anbieter>](anbieter:…).“), spätestens nach 300 Wörtern (Prüfskript),
+      insgesamt 2–3 Links in verschiedenen passenden Abschnitten (höchstens einer je Abschnitt).
       Mindestens 2 interne Links auf bestehende Artikel; passende ältere Artikel
       bei Bedarf um einen Link auf den neuen ergänzen (updatedDate nicht ändern).
    f. Titelbild nach .claude/skills/titelbild/SKILL.md (Teil B) erstellen und
