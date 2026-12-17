@@ -174,6 +174,22 @@ describe('pruefeBlog', () => {
 	test('unbekannter anbieter:-Schlüssel', () =>
 		erwarteFehler({ daten: { affiliate: true }, text: `${LINKS_AB} [X](anbieter:fehlt)` }, /„fehlt“ fehlt in affiliate\/anbieter\.json/));
 
+	test('erster Affiliate-Link spätestens nach 300 Wörtern, sonst Fehler; nur ein Link gibt eine Warnung', () => {
+		const spaet = dreiArtikel({ daten: { affiliate: true } });
+		spaet['haupt.md'] = spaet['haupt.md'].replace(GRAFIK, `[Gaskocher](anbieter:gaskocher)\n\n${GRAFIK}`);
+		assert.match(meldungen(pruefeBlog(blog(spaet))), /Erster Affiliate-Link erst nach \d+ Wörtern/);
+
+		const frueh = pruefeBlog(blog(dreiArtikel({ daten: { affiliate: true }, text: `${LINKS_AB}\n\n[Gaskocher](anbieter:gaskocher)` })));
+		assert.doesNotMatch(meldungen(frueh), /Erster Affiliate-Link/);
+		assert.match(frueh.warnungen.map((w) => w.meldung).join('\n'), /Nur 1 Affiliate-Link/);
+
+		const zwei = dreiArtikel({ daten: { affiliate: true }, text: `${LINKS_AB}\n\n[Gaskocher](anbieter:gaskocher)` });
+		zwei['haupt.md'] = zwei['haupt.md'].replace(GRAFIK, `[Gaskocher](anbieter:gaskocher)\n\n${GRAFIK}`);
+		const ergebnis = pruefeBlog(blog(zwei));
+		assert.equal(ergebnis.fehler.length, 0, meldungen(ergebnis));
+		assert.doesNotMatch(ergebnis.warnungen.map((w) => w.meldung).join('\n'), /Affiliate-Link/);
+	});
+
 	test('Anbieter ohne Tracking-Link darf nicht verlinkt werden', () =>
 		erwarteFehler({ daten: { affiliate: true }, text: `${LINKS_AB} [X](anbieter:ohnelink)` }, /noch keinen Tracking-Link/));
 

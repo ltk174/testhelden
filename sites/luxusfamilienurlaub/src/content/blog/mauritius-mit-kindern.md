@@ -14,6 +14,8 @@ heroAlt: 'Luftaufnahme einer Halbinsel mit Berg vor einer türkisfarbenen Lagune
 
 Mauritius ist ein gutes Fernziel für Familien, die Badeurlaub in einer geschützten Lagune mit Ausflügen an Land verbinden möchten. Laut Tourismusportal Mauritius Now dauert der milde Winter von Mai bis Oktober, der heiße Sommer von November bis April; Zyklone sind laut Auswärtigem Amt von November bis Mai möglich. Kinder brauchen einen eigenen Reisepass oder noch gültigen Kinderreisepass, der sechs Monate über das Reiseende hinaus gilt, und vor der Einreise wird das All in One Travel Form ausgefüllt.
 
+**Angebote vergleichen:** [Pauschalreisen nach Mauritius mit Flug und Hotel bei sonnenklar.TV](anbieter:sonnenklar-tv-mauritius). Hotels, die sich für Familien eignen, sind dort mit dem Merkmal „Familie“ gekennzeichnet.
+
 ## Für wen sich Mauritius mit Kindern eignet
 
 Mauritius liegt wie die Malediven im Indischen Ozean, ist aber eine richtige Insel mit Bergen, Wäldern, Wasserfällen, Dörfern und Märkten. Für Familien heißt das: Sie wohnen in einem Strandhotel an der Lagune und können trotzdem Ausflüge in Naturparks oder zu Tieren unternehmen. Das macht Mauritius besonders für Kinder im Schulalter interessant, die nach ein paar Strandtagen Abwechslung suchen.
@@ -32,6 +34,8 @@ Mauritius liegt auf der Südhalbkugel, die Jahreszeiten sind also umgekehrt. Das
 ![Schaubild: Sommer November bis April, Zyklonsaison November bis Mai, Winter Mai bis Oktober mit 22 bis 28 Grad an der Küste](./bilder/mauritius-mit-kindern-schaubild.jpg)
 
 Für Familien mit Schulkindern bedeutet das: Die Sommerferien fallen in den mauritischen Winter, eine gute Zeit für Ausflüge. Herbst- und Osterferien liegen im mauritischen Sommer und damit in der Zyklonsaison. Planen Sie dann bei Anschlussflügen und Ausflügen Puffer ein und prüfen Sie vor der Abreise die Hinweise des Auswärtigen Amts.
+
+Pauschalreisen nach Mauritius für Ihren Ferientermin können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-mauritius) vergleichen.
 
 ## Ausflüge, die Familien lieben
 

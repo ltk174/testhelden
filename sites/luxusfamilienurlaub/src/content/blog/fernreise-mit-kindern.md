@@ -14,6 +14,8 @@ heroAlt: 'Reisende mit Gepäck in einer hellen Flughafenhalle mit großen Glasfe
 
 Eine Fernreise mit Kindern gelingt, wenn Alter, Reiseziel und Reisezeit zusammenpassen und Pass, Gesundheit und Versicherung früh geklärt sind. Das Tropeninstitut rät bei Säuglingen und Kleinkindern bis etwa fünf bis sechs Jahren zu Zurückhaltung bei Tropenreisen, besonders in Malariagebiete. Für ältere Kinder sind Ziele mit geringem Gesundheitsrisiko, guter Versorgung und kurzen Transfers die beste Wahl.
 
+**Angebote vergleichen:** [Fernreisen für Familien mit Flug und Hotel bei sonnenklar.TV](anbieter:sonnenklar-tv-fernreisen). Das Reiseportal führt Fernreisen als eigene Reiseart.
+
 ## Ab welchem Alter ist eine Fernreise mit Kindern sinnvoll?
 
 Eine gesetzliche Altersgrenze gibt es nicht. Entscheidend ist, wie gut ein Kind Hitze, Klimawechsel, Infektionen und einen langen Flug verkraftet. Das Tropeninstitut schreibt, dass Kinder auf Reisen in Länder mit niedrigerem hygienischem Standard grundsätzlich stärker gefährdet sind als Erwachsene. Bei Säuglingen und Kleinkindern bis etwa fünf bis sechs Jahren sei Zurückhaltung bei Tropenreisen angebracht; viele Kinderärzte raten in diesem Alter davon ab. In Malariagebieten ist zusätzlich eine Prophylaxe nötig.

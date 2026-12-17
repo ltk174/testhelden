@@ -14,6 +14,8 @@ heroAlt: 'Longtail-Boot am Sandstrand vor einer bewaldeten Felswand in Thailand'
 
 Thailand eignet sich gut für Familien, wenn Reisezeit und Küste zusammenpassen: Von November bis März ist laut thailändischem Fremdenverkehrsamt die Andamanensee mit Phuket, Krabi und Khao Lak die erste Wahl, in den heißen Monaten eher der Golf von Thailand rund um Ko Samui und Hua Hin. Kinder brauchen ein eigenes Reisedokument, das bei der Einreise noch mindestens sechs Monate gültig ist, und jede Person füllt vorab die digitale Einreisekarte TDAC aus. Gesundheitlich stehen Mückenschutz gegen Dengue, Sonnenschutz und eine gute Reisekrankenversicherung im Vordergrund.
 
+**Angebote vergleichen:** [Pauschalreisen nach Thailand mit Flug und Hotel bei sonnenklar.TV](anbieter:sonnenklar-tv-thailand). Hotels, die sich für Familien eignen, sind dort mit dem Merkmal „Familie“ gekennzeichnet.
+
 ## Für wen sich Thailand mit Kindern lohnt
 
 Thailand verbindet Strandurlaub mit Städten, Tempeln und Natur, ohne dass Sie täglich umziehen müssen. Für Familien zählt vor allem, wie viel Wechsel die Kinder mögen: Eine Woche Bangkok plus zwei Wochen Strand ist ein anderer Urlaub als drei Wochen an einem Ort. Kleine Kinder profitieren von kurzen Transfers und einem Hotel mit Schatten am Pool, Schulkinder eher von Ausflügen mit dem Boot oder zu Tempeln.
@@ -31,6 +33,8 @@ Laut thailändischem Fremdenverkehrsamt bringt der Südwestmonsun von Juni bis S
 - **Andamanensee (Phuket, Krabi, Khao Lak):** laut Fremdenverkehrsamt von November bis März bestens für Badeurlaub geeignet. Das passt zu Herbst-, Weihnachts- und Winterferien.
 - **Golf von Thailand (Ko Samui, Ko Phangan, Ko Tao, Hua Hin):** über die heißen Sommermonate besser zum Baden geeignet. Das Auswärtige Amt weist aber darauf hin, dass es im Südosten der Halbinsel, auch auf Ko Samui, von November bis Januar zu Starkregen und vereinzelten Tropenstürmen kommt.
 - **Regenzeit:** Laut Auswärtigem Amt kommt es vor allem von Mai bis Oktober häufig zu großflächigen Überschwemmungen und Erdrutschen. Wer in den Sommerferien reist, plant deshalb Puffer für Ausflüge ein und wählt ein Hotel, in dem auch ein Regentag angenehm ist.
+
+Pauschalreisen nach Thailand für Ihren Ferientermin können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-thailand) vergleichen.
 
 ![Longtail-Boot vor einer bewaldeten Kalksteininsel in türkisfarbenem Wasser](./bilder/thailand-mit-kindern-longtail-boot.jpg)
 

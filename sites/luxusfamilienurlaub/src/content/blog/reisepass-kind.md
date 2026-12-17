@@ -6,13 +6,15 @@ updatedDate: 2026-12-16
 category: 'Reiseplanung'
 tags: ['Reisepass Kind', 'Reiseplanung', 'Einreise']
 autor: 'jonas-winter'
-affiliate: false
+affiliate: true
 keyword: 'reisepass kind'
 heroImage: './bilder/reisepass-kind.jpg'
 heroAlt: 'Reisepass im Gegenlicht vor einem Flugzeugfenster'
 ---
 
 Ein Kind braucht für Reisen außerhalb Europas einen eigenen elektronischen Reisepass; Kinderreisepässe werden seit dem 1. Januar 2024 nicht mehr ausgestellt. Beantragt wird er bei der Passbehörde am Wohnort, das Kind muss persönlich mit, und bei gemeinsamem Sorgerecht müssen beide Eltern zustimmen. Planen Sie mindestens sechs bis acht Wochen ein; für kurzfristige Reisen gibt es den Expresspass und den vorläufigen Reisepass.
+
+**Fernreise geplant?** [Fernreisen für Familien bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-fernreisen).
 
 ## Kinderreisepass, Reisepass oder Personalausweis?
 
@@ -96,6 +98,8 @@ Für Familien mit mehreren Kindern lohnt sich ein Gedanke: Weil der Pass sechs J
 - Kopien oder Fotos der Pässe getrennt vom Original aufbewahren.
 
 Wie Sie Fernreise, Reisezeit und Gesundheitsvorsorge insgesamt planen, lesen Sie in unserem Ratgeber [Fernreise mit Kindern](/blog/fernreise-mit-kindern/). Die Einreisebestimmungen für beliebte Ziele finden Sie in den Artikeln zu den [Malediven mit Kindern](/blog/malediven-mit-kindern/) und [Thailand mit Kindern](/blog/thailand-mit-kindern/).
+
+Ist der Pass beantragt, können Sie Fernreisen mit Flug und Hotel zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-fernreisen) vergleichen.
 
 ![Nahaufnahme gestempelter Seiten in einem Reisepass](./bilder/reisepass-kind-stempel.jpg)
 

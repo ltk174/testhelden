@@ -14,6 +14,8 @@ heroAlt: 'Sandstrand mit türkisfarbenem Wasser, Strohschirm und Felsküste im H
 
 Kreta eignet sich gut für einen Familienurlaub, weil die Insel lange Sandstrände mit flachem Wasser, antike Stätten und Ausflugsziele wie ein großes Aquarium verbindet. Baden kann man laut ADAC ohne zu frieren von Mai bis Oktober; in Iraklion liegt das Meer laut Deutschem Wetterdienst dann zwischen 19 und 25 °C. Für die Einreise genügen Personalausweis oder Kinderreisepass, sie müssen aber gültig sein, weil an griechischen Flughäfen streng kontrolliert wird.
 
+**Angebote vergleichen:** [Pauschalreisen nach Kreta mit Flug und Hotel bei sonnenklar.TV](anbieter:sonnenklar-tv-kreta). Hotels, die sich für Familien eignen, sind dort mit dem Merkmal „Familie“ gekennzeichnet.
+
 ## Für wen sich Kreta mit Kindern lohnt
 
 Kreta ist laut ADAC die größte Insel Griechenlands. Das hat für Familien zwei Seiten: Es gibt sehr unterschiedliche Strände, Städte und Landschaften, aber die Wege zwischen Ost und West sind lang. Wer mit kleinen Kindern reist, wählt deshalb eine Region als Standort und plant von dort aus einzelne Tagesausflüge.
@@ -41,6 +43,8 @@ Quelle: Deutscher Wetterdienst, Klimawerte Iraklion, veröffentlicht vom ADAC.
 Für Wanderungen und Ausflüge nennt der ADAC den April und den Oktober mit angenehmen 20 °C. Die Mittelwerte täuschen etwas über die Spitzen hinweg: Im Hochsommer klettern die Temperaturen laut ADAC gern über 35 °C. ADAC Reisen rät Familien in Juli und August zu einem angepassten Tagesablauf mit Siesta gegen Mittag. Ab November regnet es laut ADAC häufiger, und viele Restaurants und Hotels gehen in die Winterpause.
 
 **Rechenbeispiel für die Herbstferien:** Sie reisen in der ersten Oktoberhälfte. Das Meer hat laut DWD-Werten im Oktober im Mittel 23 °C, nur 1 °C weniger als im Juli. Die Luft ist mit 23,1 °C im Mittel gut 5 °C kühler als im Juli (28,6 °C). Für eine Familie mit kleinen Kindern ist der Oktober damit eine ruhigere Alternative zum Hochsommer, mit rund 6 Sonnenstunden pro Tag statt 12 und etwas mehr Regentagen.
+
+Pauschalreisen nach Kreta für Ihren Ferientermin können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-kreta) vergleichen.
 
 ## Strände für Familien
 

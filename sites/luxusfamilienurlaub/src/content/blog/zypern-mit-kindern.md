@@ -14,6 +14,8 @@ heroAlt: 'Sandstrand in einer weiten Bucht mit hellen Kalksteinklippen und türk
 
 Zypern passt gut zu Familien, die Badeurlaub mit kurzen Wegen suchen: Laut Visit Cyprus liegt das Meer von Juni bis November über 22 °C, im August bei bis zu 27 °C. Für die Einreise reicht der Personalausweis, weil Zypern zur EU gehört; da die Insel nicht zum Schengenraum zählt, wird er aber kontrolliert und muss dabei sein. Für Familien mit kleinen Kindern eignen sich vor allem flache Buchten im Osten um Protaras und im Westen bei Paphos.
 
+**Angebote vergleichen:** [Pauschalreisen nach Zypern mit Flug und Hotel bei sonnenklar.TV](anbieter:sonnenklar-tv-zypern). Hotels, die sich für Familien eignen, sind dort mit dem Merkmal „Familie“ gekennzeichnet.
+
 ## Für wen sich Zypern mit Kindern lohnt
 
 Zypern verbindet einen langen Badesommer mit kurzen Wegen: Strand, Wasserpark und Ausflug in die Berge lassen sich in einem Urlaub kombinieren, ohne das Hotel zu wechseln. Die Insel eignet sich damit für Familien mit Kleinkindern ebenso wie für Schulkinder, die mehr erleben wollen als den Pool.
@@ -32,6 +34,8 @@ Laut Visit Cyprus, dem Fremdenverkehrsamt der Insel, dauert der trockene Sommer 
 - **November:** tagsüber noch angenehm warm, Schwimmen ist laut Visit Cyprus noch möglich.
 
 **Rechenbeispiel für die Herbstferien:** Sie reisen Ende Oktober. Laut Visit Cyprus liegt das offene Meer von Juni bis November über 22 °C. Damit ist Baden in den Herbstferien möglich, während das Wasser im Winter zwischen Januar und März bei 16 bis 17 °C liegt. Für eine Familie mit Kleinkind sind die Herbstferien deshalb oft angenehmer als der Hochsommer: warmes Meer, aber keine Hitze von bis zu 38 °C am Nachmittag.
+
+Pauschalreisen nach Zypern für Ihren Ferientermin können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv-zypern) vergleichen.
 
 ![Luftaufnahme einer Bucht mit türkisfarbenem, flachem Wasser und Sandstrand](./bilder/zypern-mit-kindern-bucht.jpg)
 
