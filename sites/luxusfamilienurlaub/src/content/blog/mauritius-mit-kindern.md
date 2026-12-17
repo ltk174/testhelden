@@ -58,7 +58,7 @@ Die Wahl der Küste und des Hotels prägt den Urlaub auf Mauritius stärker als 
 4. **Entfernung zu Ausflugszielen:** Prüfen Sie auf der Karte, wie weit die Parks und Wanderwege, die Sie besuchen möchten, vom Hotel entfernt sind. Mit kleinen Kindern sind lange Autofahrten an Ausflugstagen anstrengend.
 5. **Transfer vom Flughafen:** Fragen Sie nach der Fahrzeit vom Flughafen zum Hotel und planen Sie sie nach dem Langstreckenflug ein.
 
-Pauschalreisen nach Mauritius mit Flug und Hotel können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv) vergleichen. Das Reiseportal führt Mauritius unter seinen Urlaubszielen und hat eine eigene Seite für Familienurlaub mit Hotels mit Kinderbetreuung. Die Fragen oben klären Sie trotzdem direkt mit dem Hotel, bevor Sie buchen.
+Pauschalreisen nach Mauritius mit Flug und Hotel können Sie zum Beispiel auf der Mauritius-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-mauritius) vergleichen. Das Reiseportal kennzeichnet dort Hotels, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben klären Sie trotzdem direkt mit dem Hotel, bevor Sie buchen.
 
 ![Weißer Sandstrand mit Palmen, Liegen und Sonnenschirmen auf Mauritius](./bilder/mauritius-mit-kindern-strand.jpg)
 
@@ -113,4 +113,4 @@ Das Tourismusportal Mauritius Now nennt unter anderem den Casela Nature Park mit
 - ADAC: [Kinderreisepass abgeschafft](https://www.adac.de/reise-freizeit/ratgeber/reisen-mit-kindern/kinderpass), abgerufen 16.12.2026
 - Tropeninstitut: [Reisen mit Kindern](https://tropeninstitut.de/reisetipps/reisen-mit-kindern), abgerufen 16.12.2026
 - Auswärtiges Amt: [Krisenvorsorgeliste ELEFAND](https://www.auswaertiges-amt.de/de/reiseundsicherheit/elefand), abgerufen 16.12.2026
-- sonnenklar.TV: [Urlaubsziele und Familienurlaub](https://www.sonnenklar.tv/familienurlaub.html), abgerufen 17.12.2026
+- sonnenklar.TV: [Mauritius Urlaub](https://www.sonnenklar.tv/urlaub/mauritius.html), abgerufen 17.12.2026

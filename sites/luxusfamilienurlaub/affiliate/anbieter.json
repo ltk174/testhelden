@@ -2,7 +2,12 @@
   "kategorien": {
     "reiseveranstalter": {
       "name": "Reiseveranstalter und Reiseportale",
-      "merkmale": ["Familienangebote", "Fernreisen", "Kreuzfahrten", "Busreisen"]
+      "merkmale": [
+        "Familienangebote",
+        "Fernreisen",
+        "Kreuzfahrten",
+        "Busreisen"
+      ]
     }
   },
   "anbieter": {
@@ -12,8 +17,95 @@
       "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&platform=pl",
       "geprueft": "2026-12-17",
       "quelle": "https://www.sonnenklar.tv/familienurlaub.html",
-      "kategorien": ["reiseveranstalter"],
+      "kategorien": [
+        "reiseveranstalter"
+      ],
       "geeignetFuer": "Familien, die Pauschal-, Fern- oder Kreuzfahrtreisen online buchen möchten",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    },
+    "sonnenklar-tv-thailand": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Furlaub%2Fthailand.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/urlaub/thailand.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Thailand-Pauschalreise suchen",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    },
+    "sonnenklar-tv-malediven": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Furlaub%2Fmalediven.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/urlaub/malediven.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Malediven-Reise suchen",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    },
+    "sonnenklar-tv-mauritius": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Furlaub%2Fmauritius.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/urlaub/mauritius.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Mauritius-Reise suchen",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    },
+    "sonnenklar-tv-fernreisen": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Ffernreisen.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/fernreisen.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Fernreise als Pauschalreise buchen möchten",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    },
+    "sonnenklar-tv-kreuzfahrt": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&ued=https%3A%2F%2Fwww.sonnenklar.tv%2Fkreuzfahrt.html&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/kreuzfahrt.html",
+      "kategorien": [
+        "reiseveranstalter"
+      ],
+      "geeignetFuer": "Familien, die eine Kreuzfahrt buchen möchten",
       "merkmale": {
         "Familienangebote": true,
         "Fernreisen": true,

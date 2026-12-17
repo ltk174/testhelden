@@ -57,7 +57,7 @@ Auf den Malediven entscheidet die Wahl des Resorts über fast alles, denn Sie ve
 4. **Medizinische Versorgung:** Laut Visit Maldives hat jedes Atoll mindestens ein Krankenhaus, und die meisten Resorts haben eine eigene Klinik oder einen Arzt. Fragen Sie, wie es beim gewählten Resort aussieht.
 5. **Verpflegung:** Halbpension, Vollpension oder All-inclusive, und ob es Kindermenüs oder flexible Essenszeiten gibt. Auf einer Insel gibt es keine Alternative zum Resortrestaurant.
 
-Malediven-Reisen mit Flug und Resort können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv) vergleichen. Das Reiseportal führt die Malediven unter seinen Urlaubszielen und hat eine eigene Seite für Familienurlaub mit Hotels mit Kinderbetreuung. Die Fragen oben klären Sie trotzdem direkt mit dem Resort, bevor Sie buchen.
+Malediven-Reisen mit Flug und Resort können Sie zum Beispiel auf der Malediven-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-malediven) vergleichen. Das Reiseportal kennzeichnet dort Resorts, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben klären Sie trotzdem direkt mit dem Resort, bevor Sie buchen.
 
 ![Weißer Sandstrand mit Palme und Wasservillen im Hintergrund auf den Malediven](./bilder/malediven-mit-kindern-strand.jpg)
 
@@ -119,4 +119,4 @@ Mit Kindern, die noch nicht sicher schwimmen, ist eine Strandvilla meist die ent
 - ADAC: [Kinderreisepass abgeschafft](https://www.adac.de/reise-freizeit/ratgeber/reisen-mit-kindern/kinderpass), abgerufen 16.12.2026
 - Tropeninstitut: [Reisen mit Kindern](https://tropeninstitut.de/reisetipps/reisen-mit-kindern), abgerufen 16.12.2026
 - Auswärtiges Amt: [Krisenvorsorgeliste ELEFAND](https://www.auswaertiges-amt.de/de/reiseundsicherheit/elefand), abgerufen 16.12.2026
-- sonnenklar.TV: [Urlaubsziele und Familienurlaub](https://www.sonnenklar.tv/familienurlaub.html), abgerufen 17.12.2026
+- sonnenklar.TV: [Malediven Urlaub](https://www.sonnenklar.tv/urlaub/malediven.html), abgerufen 17.12.2026
