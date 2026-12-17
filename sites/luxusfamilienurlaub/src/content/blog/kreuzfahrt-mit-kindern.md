@@ -2,11 +2,11 @@
 title: 'Kreuzfahrt mit Kindern: Mindestalter, Kinderclubs und Planung'
 description: 'Kreuzfahrt mit Kindern: ab welchem Alter Babys an Bord dürfen und welche Kinderclubs AIDA, Mein Schiff, MSC und Royal Caribbean bieten.'
 pubDate: 2026-12-16
-updatedDate: 2026-12-16
+updatedDate: 2026-12-17
 category: 'Kreuzfahrten'
 tags: ['Kreuzfahrt mit Kindern', 'Kinderbetreuung', 'Familienurlaub']
 autor: 'jonas-winter'
-affiliate: false
+affiliate: true
 keyword: 'kreuzfahrt mit kindern'
 heroImage: './bilder/kreuzfahrt-mit-kindern.jpg'
 heroAlt: 'Kreuzfahrtschiff auf offenem Meer unter blauem Himmel mit Wolken'
@@ -84,6 +84,8 @@ MSC teilt die Kinderclubs nach Altersgruppen ein: Baby Club bis 3 Jahre, Mini Cl
 4. **Reisedokumente:** Je nach Route brauchen Kinder einen Reisepass; Kinderreisepässe werden laut ADAC seit dem 1. Januar 2024 nicht mehr ausgestellt.
 5. **Versicherung:** Eine Reisekrankenversicherung, die auch den Rücktransport abdeckt, empfiehlt das Auswärtige Amt für jede Auslandsreise.
 
+Kreuzfahrten lassen sich auch über Reiseportale wie [sonnenklar.TV](anbieter:sonnenklar-tv) buchen, das Kreuzfahrten als eigene Reiseart führt. Die Punkte der Checkliste klären Sie dann direkt mit der Reederei.
+
 ## Häufige Fragen
 
 ### Ab welchem Alter dürfen Babys auf eine Kreuzfahrt?
@@ -110,3 +112,4 @@ Mit kleinen Kindern ist eine Balkonkabine oder Familienkabine mit getrenntem Sch
 - MSC Cruises: [Kids Clubs](https://www.msccruises.co.uk/onboard/family/kids-clubs), abgerufen 16.12.2026
 - ADAC: [Kinderreisepass abgeschafft](https://www.adac.de/reise-freizeit/ratgeber/reisen-mit-kindern/kinderpass), abgerufen 16.12.2026
 - Auswärtiges Amt: [Reisekrankenversicherung](https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-gesundheit/350944-350944), abgerufen 16.12.2026
+- sonnenklar.TV: [Urlaubsziele und Familienurlaub](https://www.sonnenklar.tv/familienurlaub.html), abgerufen 17.12.2026
