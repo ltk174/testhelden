@@ -2,11 +2,11 @@
 title: 'Malediven mit Kindern: Reisezeit, Resortwahl und Einreise für Familien'
 description: 'Malediven mit Kindern planen: beste Reisezeit, Transfer per Boot oder Wasserflugzeug, das passende Resort und was Kinder für die Einreise brauchen.'
 pubDate: 2026-12-16
-updatedDate: 2026-12-16
+updatedDate: 2026-12-17
 category: 'Fernreisen'
 tags: ['Malediven', 'Fernreise mit Kindern', 'Indischer Ozean']
 autor: 'jonas-winter'
-affiliate: false
+affiliate: true
 keyword: 'malediven mit kindern'
 heroImage: './bilder/malediven-mit-kindern.jpg'
 heroAlt: 'Luftaufnahme eines Inselresorts auf den Malediven mit Wasservillen am Riff'
@@ -56,6 +56,8 @@ Auf den Malediven entscheidet die Wahl des Resorts über fast alles, denn Sie ve
 3. **Hausriff und Lagune:** Ein flacher, ruhiger Strandabschnitt ist für kleine Kinder wichtiger als ein spektakuläres Riff, das erst nach einigen Metern Schwimmen beginnt.
 4. **Medizinische Versorgung:** Laut Visit Maldives hat jedes Atoll mindestens ein Krankenhaus, und die meisten Resorts haben eine eigene Klinik oder einen Arzt. Fragen Sie, wie es beim gewählten Resort aussieht.
 5. **Verpflegung:** Halbpension, Vollpension oder All-inclusive, und ob es Kindermenüs oder flexible Essenszeiten gibt. Auf einer Insel gibt es keine Alternative zum Resortrestaurant.
+
+Malediven-Reisen mit Flug und Resort können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv) vergleichen. Das Reiseportal führt die Malediven unter seinen Urlaubszielen und hat eine eigene Seite für Familienurlaub mit Hotels mit Kinderbetreuung. Die Fragen oben klären Sie trotzdem direkt mit dem Resort, bevor Sie buchen.
 
 ![Weißer Sandstrand mit Palme und Wasservillen im Hintergrund auf den Malediven](./bilder/malediven-mit-kindern-strand.jpg)
 
@@ -117,3 +119,4 @@ Mit Kindern, die noch nicht sicher schwimmen, ist eine Strandvilla meist die ent
 - ADAC: [Kinderreisepass abgeschafft](https://www.adac.de/reise-freizeit/ratgeber/reisen-mit-kindern/kinderpass), abgerufen 16.12.2026
 - Tropeninstitut: [Reisen mit Kindern](https://tropeninstitut.de/reisetipps/reisen-mit-kindern), abgerufen 16.12.2026
 - Auswärtiges Amt: [Krisenvorsorgeliste ELEFAND](https://www.auswaertiges-amt.de/de/reiseundsicherheit/elefand), abgerufen 16.12.2026
+- sonnenklar.TV: [Urlaubsziele und Familienurlaub](https://www.sonnenklar.tv/familienurlaub.html), abgerufen 17.12.2026

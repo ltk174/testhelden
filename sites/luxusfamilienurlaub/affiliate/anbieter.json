@@ -1,4 +1,25 @@
 {
-  "kategorien": {},
-  "anbieter": {}
+  "kategorien": {
+    "reiseveranstalter": {
+      "name": "Reiseveranstalter und Reiseportale",
+      "merkmale": ["Familienangebote", "Fernreisen", "Kreuzfahrten", "Busreisen"]
+    }
+  },
+  "anbieter": {
+    "sonnenklar-tv": {
+      "name": "sonnenklar.TV",
+      "netzwerk": "awin",
+      "link": "https://www.awin1.com/cread.php?awinmid=14603&awinaffid=3181080&campaign=&clickref=luxusfamilienurlaub&clickref2=&clickref3=&clickref4=&clickref5=&clickref6=&platform=pl",
+      "geprueft": "2026-12-17",
+      "quelle": "https://www.sonnenklar.tv/familienurlaub.html",
+      "kategorien": ["reiseveranstalter"],
+      "geeignetFuer": "Familien, die Pauschal-, Fern- oder Kreuzfahrtreisen online buchen möchten",
+      "merkmale": {
+        "Familienangebote": true,
+        "Fernreisen": true,
+        "Kreuzfahrten": true,
+        "Busreisen": true
+      }
+    }
+  }
 }
