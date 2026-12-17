@@ -46,7 +46,7 @@ Für drei beliebte Familienziele im Überblick, jeweils nach Auswärtigem Amt (S
 
 Ausführlich lesen Sie das in unseren Ratgebern [Thailand mit Kindern](/blog/thailand-mit-kindern/), [Malediven mit Kindern](/blog/malediven-mit-kindern/) und [Mauritius mit Kindern](/blog/mauritius-mit-kindern/). Eine Alternative ohne lange Transfers und Zeitverschiebung an jedem Ziel ist eine [Kreuzfahrt mit Kindern](/blog/kreuzfahrt-mit-kindern/).
 
-Wer Flug und Hotel als Pauschalreise buchen möchte, findet Fernreisen zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv). Das Reiseportal führt Fernreisen als eigene Reiseart und Thailand, die Malediven und Mauritius unter seinen Urlaubszielen.
+Wer Flug und Hotel als Pauschalreise buchen möchte, findet Fernreisen zum Beispiel auf der Fernreisen-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-fernreisen). Das Reiseportal führt Fernreisen als eigene Reiseart und Thailand, die Malediven und Mauritius unter seinen Urlaubszielen.
 
 ![Schaubild: Zeitplan für eine Fernreise mit Kindern von Reisepass und Arztbesuch bis zu Einreiseformular und Abflug](./bilder/fernreise-mit-kindern-schaubild.jpg)
 
@@ -118,4 +118,4 @@ Mindestens eine Reisekrankenversicherung, die auch einen medizinisch sinnvollen 
 - Auswärtiges Amt: [Reisekrankenversicherung](https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-gesundheit/350944-350944) und [Krisenvorsorgeliste ELEFAND](https://www.auswaertiges-amt.de/de/reiseundsicherheit/elefand), abgerufen 16.12.2026
 - Auswärtiges Amt: Reise- und Sicherheitshinweise für [Thailand](https://www.auswaertiges-amt.de/de/service/laender/thailand-node/thailandsicherheit/201558), [Malediven](https://www.auswaertiges-amt.de/de/service/laender/malediven-node/maledivensicherheit/220382) und [Mauritius](https://www.auswaertiges-amt.de/de/service/laender/mauritius-node/mauritiussicherheit/206994), Stand 16.12.2026
 - ADAC: [Thailand: Impfungen, Krankheiten und Einreise](https://www.adac.de/gesundheit/reiselaender/thailand/), abgerufen 16.12.2026
-- sonnenklar.TV: [Urlaubsziele und Familienurlaub](https://www.sonnenklar.tv/familienurlaub.html), abgerufen 17.12.2026
+- sonnenklar.TV: [Fernreisen](https://www.sonnenklar.tv/fernreisen.html), abgerufen 17.12.2026

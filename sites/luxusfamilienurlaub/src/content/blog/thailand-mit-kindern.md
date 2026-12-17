@@ -75,7 +75,7 @@ Ein Familienurlaub in Thailand gelingt vor allem über die Unterkunft. Diese Pun
 4. **Transferzeit vom Flughafen:** Nach einem Langstreckenflug zählt jede Stunde, die das Kind nicht mehr im Auto sitzt.
 5. **Erreichbarkeit eines Arztes:** Hotelarzt, Klinik in der Nähe und wie der Transport organisiert ist.
 
-Pauschalreisen nach Thailand mit Flug und Hotel können Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv) vergleichen. Das Reiseportal führt Thailand unter seinen Urlaubszielen und hat eine eigene Seite für Familienurlaub mit Hotels mit Kinderbetreuung. Die Fragen oben stellen Sie trotzdem direkt dem Hotel, bevor Sie buchen.
+Pauschalreisen nach Thailand mit Flug und Hotel können Sie zum Beispiel auf der Thailand-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-thailand) vergleichen. Das Reiseportal kennzeichnet dort Hotels, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben stellen Sie trotzdem direkt dem Hotel, bevor Sie buchen.
 
 ![Pool einer Hotelanlage mit Palmen und Liegen am Rand](./bilder/thailand-mit-kindern-resort-pool.jpg)
 
@@ -107,4 +107,4 @@ Seit dem 15. September 2026 gewährt Thailand bei visumfreier Einreise laut Ausw
 - ADAC: [Kinderreisepass abgeschafft](https://www.adac.de/reise-freizeit/ratgeber/reisen-mit-kindern/kinderpass), abgerufen 16.12.2026
 - Tropeninstitut: [Reisen mit Kindern](https://tropeninstitut.de/reisetipps/reisen-mit-kindern), abgerufen 16.12.2026
 - Auswärtiges Amt: [Reisekrankenversicherung](https://www.auswaertiges-amt.de/de/reiseundsicherheit/reise-gesundheit/350944-350944) und [Krisenvorsorgeliste ELEFAND](https://www.auswaertiges-amt.de/de/reiseundsicherheit/elefand), abgerufen 16.12.2026
-- sonnenklar.TV: [Urlaubsziele und Familienurlaub](https://www.sonnenklar.tv/familienurlaub.html), abgerufen 17.12.2026
+- sonnenklar.TV: [Thailand Urlaub](https://www.sonnenklar.tv/urlaub/thailand.html), abgerufen 17.12.2026
