@@ -111,6 +111,8 @@ Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxu
 
 **Hotel finden:** [Kreta-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-kreta). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
+Sie haben den Flug schon oder reisen mit der Fähre an? Dann können Sie Hotels auf Kreta auch einzeln bei [HOTEL DE](anbieter:hotel-de) suchen und dort nach Hotelart, Gästebewertung und Ausstattung filtern.
+
 ## Häufige Fragen
 
 ### Welcher Teil von Kreta ist am besten für Kinder?

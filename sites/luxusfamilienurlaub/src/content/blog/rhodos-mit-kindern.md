@@ -112,6 +112,8 @@ Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxu
 
 **Hotel finden:** [Rhodos-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-rhodos). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
+Wenn Sie Flug und Hotel getrennt buchen möchten, können Sie Hotels auf Rhodos auch bei [HOTEL DE](anbieter:hotel-de) suchen und die Ergebnisse nach Hotelart, Gästebewertung und Ausstattung filtern.
+
 ## Häufige Fragen
 
 ### Welcher Ort auf Rhodos ist mit Kindern am besten?

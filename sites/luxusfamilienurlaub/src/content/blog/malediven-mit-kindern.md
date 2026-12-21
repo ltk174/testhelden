@@ -63,6 +63,8 @@ Auf den Malediven entscheidet die Wahl des Resorts über fast alles, denn Sie ve
 
 **Resort finden:** [Malediven-Resorts mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-malediven). Familiengeeignete Resorts erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Resort.
 
+Wer Flug und Unterkunft lieber getrennt bucht, kann Resorts auf den Malediven auch bei [HOTEL DE](anbieter:hotel-de) suchen. Fragen Sie in diesem Fall direkt beim Resort nach dem Transfer per Boot oder Wasserflugzeug.
+
 ![Weißer Sandstrand mit Palme und Wasservillen im Hintergrund auf den Malediven](./bilder/malediven-mit-kindern-strand.jpg)
 
 ## Einreise mit Kindern: Dokumente und IMUGA

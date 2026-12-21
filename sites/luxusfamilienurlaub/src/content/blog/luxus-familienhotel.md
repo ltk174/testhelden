@@ -98,6 +98,8 @@ Schicken Sie dem Hotel vor der Buchung diese Fragen. Die Antworten zeigen schnel
 
 Hotels mit Flug vergleichen Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv); die Fragen oben klären Sie dann direkt mit dem Hotel.
 
+Für Familienhotels in Deutschland, Österreich oder Südtirol, die Sie mit dem Auto erreichen, brauchen Sie keinen Flug. Solche Häuser können Sie auch bei [HOTEL DE](anbieter:hotel-de) suchen und dort nach Hotelart, etwa Familienhotel, filtern.
+
 ![Holzdeck mit Liegen am Pool, umgeben von tropischen Pflanzen und Bergen](./bilder/luxus-familienhotel-garten.jpg)
 
 ## Häufige Fragen

@@ -81,6 +81,8 @@ Ein Familienurlaub in Thailand gelingt vor allem über die Unterkunft. Diese Pun
 
 **Hotel finden:** [Thailand-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-thailand). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
+Sie haben den Flug schon gebucht oder möchten Flug und Hotel getrennt planen? Dann können Sie Hotels in Thailand auch bei [HOTEL DE](anbieter:hotel-de) suchen und die Ergebnisse dort nach Hotelart, Gästebewertung und Ausstattung filtern.
+
 ![Pool einer Hotelanlage mit Palmen und Liegen am Rand](./bilder/thailand-mit-kindern-resort-pool.jpg)
 
 Wenn Sie noch zwischen mehreren Fernzielen schwanken, helfen unsere Ratgeber zu den [Malediven mit Kindern](/blog/malediven-mit-kindern/) und [Mauritius mit Kindern](/blog/mauritius-mit-kindern/): Beide sind ruhiger, aber weniger abwechslungsreich als Thailand.
