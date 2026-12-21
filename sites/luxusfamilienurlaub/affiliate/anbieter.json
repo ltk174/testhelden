@@ -8,6 +8,24 @@
         "Kreuzfahrten",
         "Busreisen"
       ]
+    },
+    "reise-kreditkarte": {
+      "name": "Kreditkarten mit Reiseleistungen",
+      "merkmale": [
+        "Lounge-Zugang",
+        "Reiseversicherungen",
+        "Zusatzkarten",
+        "Fremdwährung"
+      ]
+    },
+    "reiseversicherung": {
+      "name": "Reiseversicherungen für Familien",
+      "merkmale": [
+        "Reiserücktritt",
+        "Auslandskranken",
+        "Familientarif",
+        "Selbstbehalt"
+      ]
     }
   },
   "anbieter": {
@@ -196,6 +214,114 @@
         "Fernreisen": true,
         "Kreuzfahrten": true,
         "Busreisen": true
+      }
+    },
+    "american-express-platinum": {
+      "name": "American Express Platinum Card",
+      "netzwerk": "financeads",
+      "link": "https://www.financeads.net/tc.php?t=76971C14013823T",
+      "geprueft": "2026-12-21",
+      "quelle": "https://www.americanexpress.com/de-de/kreditkarte/platinum-card/",
+      "kategorien": [
+        "reise-kreditkarte"
+      ],
+      "preis": {
+        "ab": 60,
+        "einheit": "Monat",
+        "hinweis": "oder 720 € jährlich"
+      },
+      "geeignetFuer": "Familien, die mehrmals im Jahr fliegen und Lounges sowie umfassende Reiseversicherungen nutzen",
+      "merkmale": {
+        "Lounge-Zugang": "Priority Pass und Global Lounge Collection inklusive",
+        "Reiseversicherungen": "Rücktritt, Abbruch, Auslandskranken, Gepäck (bei Zahlung mit der Karte)",
+        "Zusatzkarten": "1 Platinum und 4 weitere inklusive",
+        "Fremdwährung": "keine Angabe auf der Produktseite"
+      }
+    },
+    "american-express-gold": {
+      "name": "American Express Gold Card",
+      "netzwerk": "financeads",
+      "link": "https://www.financeads.net/tc.php?t=76971C14013192T",
+      "geprueft": "2026-12-21",
+      "quelle": "https://www.americanexpress.com/de-de/kreditkarte/goldcard/",
+      "kategorien": [
+        "reise-kreditkarte"
+      ],
+      "preis": {
+        "ab": 20,
+        "einheit": "Monat"
+      },
+      "geeignetFuer": "Familien, die eine Kreditkarte mit Reiserücktritt und Auslandskranken suchen",
+      "merkmale": {
+        "Lounge-Zugang": "Priority Pass vergünstigt",
+        "Reiseversicherungen": "Rücktritt, Abbruch, Auslandskranken (bei Zahlung mit der Karte)",
+        "Zusatzkarten": "1 inklusive",
+        "Fremdwährung": "2 %"
+      }
+    },
+    "hilton-honors-kreditkarte": {
+      "name": "Hilton Honors Kreditkarte",
+      "netzwerk": "financeads",
+      "link": "https://www.financeads.net/tc.php?t=76971C5220121558T",
+      "geprueft": "2026-12-21",
+      "quelle": "https://www.hilton.com/de/p/hilton-honors/credit-cards/advanzia/",
+      "kategorien": [
+        "reise-kreditkarte"
+      ],
+      "preis": {
+        "ab": 6,
+        "einheit": "Monat",
+        "hinweis": "effektiver Jahreszins 24,95 % bei Teilzahlung"
+      },
+      "geeignetFuer": "Familien, die regelmäßig in Hotels der Hilton-Gruppe übernachten",
+      "merkmale": {
+        "Lounge-Zugang": "keine Angabe",
+        "Reiseversicherungen": "ja, Umfang laut Versicherungsbedingungen",
+        "Zusatzkarten": "keine Angabe",
+        "Fremdwährung": "keine Auslandsgebühr, Kursaufschlag"
+      }
+    },
+    "redion": {
+      "name": "Redion",
+      "netzwerk": "financeads",
+      "link": "https://www.financeads.net/tc.php?t=76971C296655446T",
+      "geprueft": "2026-12-21",
+      "quelle": "https://www.redion.de/privatkunden/reiseversicherung/reiseruecktrittsversicherung",
+      "kategorien": [
+        "reiseversicherung"
+      ],
+      "preis": {
+        "ab": 41,
+        "einheit": "Jahr",
+        "hinweis": "Reiserücktritt Jahresschutz, Einzelperson, mit 20 % Selbstbehalt"
+      },
+      "geeignetFuer": "Familien, die Reiserücktritt und Auslandskranken als Jahresschutz suchen",
+      "merkmale": {
+        "Reiserücktritt": true,
+        "Auslandskranken": "separat oder im Premium-Schutz",
+        "Familientarif": "bis 7 Personen unter 28",
+        "Selbstbehalt": "wählbar, z. B. 20 %"
+      }
+    },
+    "dfv": {
+      "name": "DFV AuslandsreiseSchutz",
+      "netzwerk": "direkt",
+      "geprueft": "2026-12-21",
+      "quelle": "https://www.deutsche-familienversicherung.de/gesundheit-vorsorge/krankenzusatzversicherung/auslandskrankenversicherung/",
+      "kategorien": [
+        "reiseversicherung"
+      ],
+      "preis": {
+        "ab": 20,
+        "einheit": "Jahr",
+        "hinweis": "Einzelperson, Familie ab 40 €"
+      },
+      "geeignetFuer": "Familien, die nur eine Auslandsreisekrankenversicherung ohne Selbstbehalt suchen",
+      "merkmale": {
+        "Reiserücktritt": false,
+        "Auslandskranken": true,
+        "Familientarif": true,
+        "Selbstbehalt": "keiner"
       }
     }
   }
