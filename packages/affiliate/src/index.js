@@ -37,6 +37,7 @@ export {
 	vergleichsTabelle,
 } from './remark-anbieter.js';
 export { PRODUKT_PRAEFIX, default as remarkProduktLinks } from './remark-produkt-links.js';
+export { istAngebotsAbsatz, default as remarkAngebot } from './angebot.js';
 export { pruefeBlog } from './check.js';
 export { TITELBILD_BREITE, TITELBILD_HOEHE, bildGroesse, pruefeTitelbildMasse } from './bild.js';
 export { FAQ_MAX, FAQ_MIN, findeFaq, default as remarkFaq } from './faq.js';

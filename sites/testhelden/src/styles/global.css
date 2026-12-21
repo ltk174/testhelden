@@ -333,6 +333,65 @@ table[data-vergleich] td em {
 	margin-bottom: 0;
 }
 
+/* Angebotskasten: wichtigster Affiliate-Link als Button (Remark-Plugin remarkAngebot), ohne JavaScript. */
+.angebotskasten {
+	display: block;
+	margin: 1.5rem 0 1.75rem;
+	padding: 1rem 1.1rem 1.1rem;
+	border: 1px solid color-mix(in srgb, var(--farbe-akzent) 45%, transparent);
+	border-top: 4px solid var(--farbe-akzent);
+	border-radius: 4px;
+	background: var(--farbe-flaeche);
+	font-family: var(--schrift);
+}
+.angebot-titel {
+	display: block;
+	margin-bottom: 0.6rem;
+	color: var(--farbe-akzent);
+	font-size: 0.75rem;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+.prose a.angebot-button,
+a.angebot-button {
+	display: inline-block;
+	max-width: 100%;
+	padding: 0.75rem 1.25rem;
+	border-radius: 4px;
+	background: var(--farbe-primaer);
+	color: #fff;
+	font-weight: 700;
+	line-height: 1.35;
+	text-decoration: none;
+	hyphens: manual;
+}
+a.angebot-button::after {
+	content: ' \2192';
+}
+a.angebot-button:hover,
+a.angebot-button:focus-visible {
+	background: color-mix(in srgb, var(--farbe-primaer) 82%, #000);
+	color: #fff;
+}
+a.angebot-button:focus-visible {
+	outline: 3px solid var(--farbe-akzent);
+	outline-offset: 2px;
+}
+@media (max-width: 40rem) {
+	.prose a.angebot-button,
+	a.angebot-button {
+		display: block;
+	}
+}
+.angebot-hinweis {
+	display: block;
+	margin-top: 0.6rem;
+	color: var(--grau);
+	font-size: 0.875rem;
+	font-style: normal;
+}
+
 /* Affiliate-Links: Sternchen hängt das Remark-Plugin an den Linktext. */
 a[data-affiliate] {
 	font-weight: 600;
