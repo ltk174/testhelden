@@ -111,7 +111,9 @@ Auf Fuerteventura hängt der Urlaub an der Lage des Hotels. Diese Punkte sollten
 4. **Kinderclub:** Ab welchem Alter, zu welchen Zeiten und in welcher Sprache wird betreut?
 5. **Transfer:** Wie weit ist das Hotel vom Flughafen entfernt? Die Dünen von Corralejo erreichen Sie laut ADAC in einer guten halben Stunde.
 
-Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxus-Familienhotel](/blog/luxus-familienhotel/) zusammengefasst. Wer im Sommer lieber ans Mittelmeer reist, findet im Ratgeber [Kreta mit Kindern](/blog/kreta-mit-kindern/) ein Ziel mit wärmerem Meer in den Sommerferien. Pauschalreisen nach Fuerteventura mit Flug und Hotel können Sie zum Beispiel auf der Fuerteventura-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-fuerteventura) vergleichen. Das Reiseportal kennzeichnet dort Hotels, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
+Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxus-Familienhotel](/blog/luxus-familienhotel/) zusammengefasst. Wer im Sommer lieber ans Mittelmeer reist, findet im Ratgeber [Kreta mit Kindern](/blog/kreta-mit-kindern/) ein Ziel mit wärmerem Meer in den Sommerferien.
+
+**Hotel finden:** [Fuerteventura-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-fuerteventura). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
 ## Häufige Fragen
 

@@ -79,7 +79,7 @@ Ein Familienurlaub in Thailand gelingt vor allem über die Unterkunft. Diese Pun
 4. **Transferzeit vom Flughafen:** Nach einem Langstreckenflug zählt jede Stunde, die das Kind nicht mehr im Auto sitzt.
 5. **Erreichbarkeit eines Arztes:** Hotelarzt, Klinik in der Nähe und wie der Transport organisiert ist.
 
-Pauschalreisen nach Thailand mit Flug und Hotel können Sie zum Beispiel auf der Thailand-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-thailand) vergleichen. Das Reiseportal kennzeichnet dort Hotels, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben stellen Sie trotzdem direkt dem Hotel, bevor Sie buchen.
+**Hotel finden:** [Thailand-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-thailand). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
 ![Pool einer Hotelanlage mit Palmen und Liegen am Rand](./bilder/thailand-mit-kindern-resort-pool.jpg)
 

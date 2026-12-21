@@ -61,7 +61,7 @@ Auf den Malediven entscheidet die Wahl des Resorts über fast alles, denn Sie ve
 4. **Medizinische Versorgung:** Laut Visit Maldives hat jedes Atoll mindestens ein Krankenhaus, und die meisten Resorts haben eine eigene Klinik oder einen Arzt. Fragen Sie, wie es beim gewählten Resort aussieht.
 5. **Verpflegung:** Halbpension, Vollpension oder All-inclusive, und ob es Kindermenüs oder flexible Essenszeiten gibt. Auf einer Insel gibt es keine Alternative zum Resortrestaurant.
 
-Malediven-Reisen mit Flug und Resort können Sie zum Beispiel auf der Malediven-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-malediven) vergleichen. Das Reiseportal kennzeichnet dort Resorts, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben klären Sie trotzdem direkt mit dem Resort, bevor Sie buchen.
+**Resort finden:** [Malediven-Resorts mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-malediven). Familiengeeignete Resorts erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Resort.
 
 ![Weißer Sandstrand mit Palme und Wasservillen im Hintergrund auf den Malediven](./bilder/malediven-mit-kindern-strand.jpg)
 
