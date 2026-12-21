@@ -88,7 +88,7 @@ Besprechen Sie dort auch, wie Sie Ihr Kind am Reiseziel vor Sonne und Hitze sch�
 
 ## Versicherung und Krisenvorsorge
 
-**Reisekrankenversicherung:** Das Auswärtige Amt empfiehlt vor jeder Auslandsreise eine Reisekrankenversicherung, die im Notfall auch einen Rettungsflug nach Deutschland abdeckt. Ohne sie tragen Sie die Kosten für Behandlung und Rücktransport im Ausland in der Regel selbst. Achten Sie darauf, dass alle Kinder mitversichert sind.
+**Reisekrankenversicherung:** Das Auswärtige Amt empfiehlt vor jeder Auslandsreise eine Reisekrankenversicherung, die im Notfall auch einen Rettungsflug nach Deutschland abdeckt. Ohne sie tragen Sie die Kosten für Behandlung und Rücktransport im Ausland in der Regel selbst. Achten Sie darauf, dass alle Kinder mitversichert sind. Worauf es beim Familientarif ankommt, erklärt unser Ratgeber [Auslandskrankenversicherung für Familien](/blog/auslandskrankenversicherung-familie/); für den Fall einer Stornierung vor der Reise lesen Sie den Ratgeber [Reiserücktrittsversicherung für Familien](/blog/reiseruecktrittsversicherung-familie/).
 
 **ELEFAND:** In die Krisenvorsorgeliste des Auswärtigen Amts tragen Sie sich vor der Reise kostenlos ein, auch über eine App. Mitreisende Familienmitglieder lassen sich dabei als Begleitpersonen erfassen. Im Krisenfall kann die Botschaft Sie so erreichen.
 
