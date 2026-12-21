@@ -89,6 +89,8 @@ Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxu
 
 **Hotel finden:** [Zypern-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-zypern). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
+Wenn Sie den Flug schon gebucht haben, können Sie Hotels auf Zypern auch einzeln bei [HOTEL DE](anbieter:hotel-de) suchen und nach Hotelart, Gästebewertung und Ausstattung filtern.
+
 ## Häufige Fragen
 
 ### Wo auf Zypern mit Kindern?

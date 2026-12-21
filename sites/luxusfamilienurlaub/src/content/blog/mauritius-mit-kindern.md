@@ -64,6 +64,8 @@ Die Wahl der Küste und des Hotels prägt den Urlaub auf Mauritius stärker als 
 
 **Hotel finden:** [Mauritius-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-mauritius). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
+Sie möchten Flug und Hotel getrennt buchen? Hotels auf Mauritius können Sie auch bei [HOTEL DE](anbieter:hotel-de) suchen und dort nach Hotelart, Gästebewertung und Ausstattung filtern; den Transfer vom Flughafen organisieren Sie dann selbst oder über das Hotel.
+
 ![Weißer Sandstrand mit Palmen, Liegen und Sonnenschirmen auf Mauritius](./bilder/mauritius-mit-kindern-strand.jpg)
 
 ## Einreise mit Kindern: Dokumente und Formular

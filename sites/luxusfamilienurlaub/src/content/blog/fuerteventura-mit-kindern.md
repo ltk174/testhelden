@@ -115,6 +115,8 @@ Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxu
 
 **Hotel finden:** [Fuerteventura-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-fuerteventura). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
+Sie möchten Flug und Hotel getrennt planen? Hotels auf Fuerteventura können Sie auch bei [HOTEL DE](anbieter:hotel-de) suchen und dort nach Hotelart, Gästebewertung und Ausstattung filtern.
+
 ## Häufige Fragen
 
 ### Welcher Ort auf Fuerteventura ist am besten für Familien mit Kindern?

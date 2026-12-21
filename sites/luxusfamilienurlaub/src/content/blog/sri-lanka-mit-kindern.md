@@ -100,6 +100,8 @@ Ein Familienurlaub in Sri Lanka gelingt vor allem über die Unterkunft. Diese Pu
 
 **Hotel finden:** [Sri-Lanka-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-sri-lanka). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
+Bei einer Rundreise mit mehreren Stationen buchen viele Familien die Hotels einzeln. Dafür können Sie Hotels in Sri Lanka auch bei [HOTEL DE](anbieter:hotel-de) suchen und nach Hotelart, Gästebewertung und Ausstattung filtern.
+
 Wenn Sie noch zwischen mehreren Fernzielen schwanken: [Thailand mit Kindern](/blog/thailand-mit-kindern/) bietet ähnlich viel Abwechslung, die [Malediven mit Kindern](/blog/malediven-mit-kindern/) sind ruhiger und ganz auf Badeurlaub ausgelegt.
 
 ## Häufige Fragen

@@ -93,6 +93,8 @@ Wie sich ein Luxus-Familienhotel von einem gewöhnlichen Familienhotel untersche
 
 Hotels mit Flug für Ihren Reisetermin vergleichen Sie zum Beispiel bei [sonnenklar.TV](anbieter:sonnenklar-tv); die Liste oben klären Sie dann direkt mit dem Hotel.
 
+Fahren Sie mit dem Auto in ein Familienhotel in Deutschland oder Österreich, brauchen Sie keine Pauschalreise. Hotels können Sie dann auch bei [HOTEL DE](anbieter:hotel-de) suchen und dort nach Hotelart und Ausstattung filtern.
+
 ![Schaubild: Urlaub mit Baby in vier Schritten mit Reiseziel, Anreise, Sonnenschutz und Hotel](./bilder/urlaub-mit-baby-schaubild.jpg)
 
 ## Packliste: das Wichtigste für Baby
