@@ -62,7 +62,7 @@ Die Wahl der Küste und des Hotels prägt den Urlaub auf Mauritius stärker als 
 4. **Entfernung zu Ausflugszielen:** Prüfen Sie auf der Karte, wie weit die Parks und Wanderwege, die Sie besuchen möchten, vom Hotel entfernt sind. Mit kleinen Kindern sind lange Autofahrten an Ausflugstagen anstrengend.
 5. **Transfer vom Flughafen:** Fragen Sie nach der Fahrzeit vom Flughafen zum Hotel und planen Sie sie nach dem Langstreckenflug ein.
 
-Pauschalreisen nach Mauritius mit Flug und Hotel können Sie zum Beispiel auf der Mauritius-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-mauritius) vergleichen. Das Reiseportal kennzeichnet dort Hotels, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben klären Sie trotzdem direkt mit dem Hotel, bevor Sie buchen.
+**Hotel finden:** [Mauritius-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-mauritius). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
 ![Weißer Sandstrand mit Palmen, Liegen und Sonnenschirmen auf Mauritius](./bilder/mauritius-mit-kindern-strand.jpg)
 

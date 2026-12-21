@@ -48,7 +48,7 @@ Für drei beliebte Familienziele im Überblick, jeweils nach Auswärtigem Amt (S
 
 Ausführlich lesen Sie das in unseren Ratgebern [Thailand mit Kindern](/blog/thailand-mit-kindern/), [Malediven mit Kindern](/blog/malediven-mit-kindern/) und [Mauritius mit Kindern](/blog/mauritius-mit-kindern/). Eine Alternative ohne lange Transfers und Zeitverschiebung an jedem Ziel ist eine [Kreuzfahrt mit Kindern](/blog/kreuzfahrt-mit-kindern/).
 
-Wer Flug und Hotel als Pauschalreise buchen möchte, findet Fernreisen zum Beispiel auf der Fernreisen-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-fernreisen). Das Reiseportal führt Fernreisen als eigene Reiseart und Thailand, die Malediven und Mauritius unter seinen Urlaubszielen.
+**Fernreise buchen:** [Fernreisen mit Flug und Hotel bei sonnenklar.TV ansehen](anbieter:sonnenklar-tv-fernreisen). Das Reiseportal führt Fernreisen als eigene Reiseart und Thailand, die Malediven und Mauritius unter seinen Urlaubszielen.
 
 ![Schaubild: Zeitplan für eine Fernreise mit Kindern von Reisepass und Arztbesuch bis zu Einreiseformular und Abflug](./bilder/fernreise-mit-kindern-schaubild.jpg)
 

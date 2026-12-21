@@ -88,7 +88,7 @@ Routen und Termine für die Ferien können Sie zum Beispiel bei [sonnenklar.TV](
 4. **Reisedokumente:** Je nach Route brauchen Kinder einen Reisepass; Kinderreisepässe werden laut ADAC seit dem 1. Januar 2024 nicht mehr ausgestellt.
 5. **Versicherung:** Eine Reisekrankenversicherung, die auch den Rücktransport abdeckt, empfiehlt das Auswärtige Amt für jede Auslandsreise.
 
-Kreuzfahrten lassen sich auch über Reiseportale wie [sonnenklar.TV](anbieter:sonnenklar-tv-kreuzfahrt) buchen, das nach eigenen Angaben auch „Kreuzfahrten für Familien mit einem breiten Unterhaltungsprogramm“ anbietet. Die Punkte der Checkliste klären Sie dann direkt mit der Reederei.
+**Kreuzfahrt finden:** [Familien-Kreuzfahrten bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-kreuzfahrt). Das Reiseportal bietet nach eigenen Angaben „Kreuzfahrten für Familien mit einem breiten Unterhaltungsprogramm“ an; die Punkte der Checkliste klären Sie direkt mit der Reederei.
 
 ## Häufige Fragen
 

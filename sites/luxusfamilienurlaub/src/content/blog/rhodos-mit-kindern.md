@@ -108,7 +108,9 @@ Auf Rhodos lohnt es sich, das Hotel nach dem Strand auszuwählen, nicht umgekehr
 4. **Kinderbecken und Babyausstattung:** beschattetes Planschbecken, Babybett, Hochstuhl, Flaschenwärmer.
 5. **Entfernung zum Flughafen:** Mit kleinen Kindern macht ein kurzer Transfer die An- und Abreise deutlich entspannter.
 
-Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxus-Familienhotel](/blog/luxus-familienhotel/) zusammengefasst. Wer zwischen griechischen Inseln und Zypern schwankt, findet im Ratgeber [Zypern mit Kindern](/blog/zypern-mit-kindern/) den Vergleich zu einer Insel mit noch längerer Badesaison. Pauschalreisen nach Rhodos mit Flug und Hotel können Sie zum Beispiel auf der Rhodos-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-rhodos) vergleichen. Das Reiseportal kennzeichnet dort Hotels, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
+Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxus-Familienhotel](/blog/luxus-familienhotel/) zusammengefasst. Wer zwischen griechischen Inseln und Zypern schwankt, findet im Ratgeber [Zypern mit Kindern](/blog/zypern-mit-kindern/) den Vergleich zu einer Insel mit noch längerer Badesaison.
+
+**Hotel finden:** [Rhodos-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-rhodos). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
 ## Häufige Fragen
 

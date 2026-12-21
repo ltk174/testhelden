@@ -107,7 +107,9 @@ Auf Kreta entscheidet vor allem die Region über den Urlaub. Diese Fragen helfen
 4. **Kinderclub:** Ab welchem Alter und zu welchen Zeiten, in welcher Sprache?
 5. **Transfer:** Wie weit ist das Hotel vom Flughafen Heraklion oder Chania entfernt?
 
-Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxus-Familienhotel](/blog/luxus-familienhotel/) zusammengefasst. Wer noch zwischen griechischen Inseln schwankt, findet im Ratgeber [Rhodos mit Kindern](/blog/rhodos-mit-kindern/) den Vergleich zu einer kleineren Insel mit kurzen Wegen. Pauschalreisen nach Kreta mit Flug und Hotel können Sie zum Beispiel auf der Kreta-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-kreta) vergleichen. Das Reiseportal kennzeichnet dort Hotels, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
+Was ein Familienhotel der gehobenen Klasse ausmacht, haben wir im Ratgeber [Luxus-Familienhotel](/blog/luxus-familienhotel/) zusammengefasst. Wer noch zwischen griechischen Inseln schwankt, findet im Ratgeber [Rhodos mit Kindern](/blog/rhodos-mit-kindern/) den Vergleich zu einer kleineren Insel mit kurzen Wegen.
+
+**Hotel finden:** [Kreta-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-kreta). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
 ## Häufige Fragen
 

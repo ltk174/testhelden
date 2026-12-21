@@ -98,7 +98,7 @@ Ein Familienurlaub in Sri Lanka gelingt vor allem über die Unterkunft. Diese Pu
 4. **Transfer und Fahrer:** Wie lange der Weg vom Flughafen dauert und ob das Hotel Ausflüge mit Fahrer organisiert.
 5. **Arzt in der Nähe:** Hotelarzt oder Klinik, und wie der Transport im Notfall läuft.
 
-Pauschalreisen nach Sri Lanka mit Flug und Hotel können Sie zum Beispiel auf der Sri-Lanka-Seite von [sonnenklar.TV](anbieter:sonnenklar-tv-sri-lanka) vergleichen. Das Reiseportal kennzeichnet dort Hotels, die sich für Familien eignen, mit dem Merkmal „Familie“. Die Fragen oben stellen Sie trotzdem direkt dem Hotel, bevor Sie buchen.
+**Hotel finden:** [Sri-Lanka-Hotels mit Flug bei sonnenklar.TV vergleichen](anbieter:sonnenklar-tv-sri-lanka). Familiengeeignete Hotels erkennen Sie dort am Merkmal „Familie“; die Fragen oben klären Sie trotzdem direkt mit dem Hotel.
 
 Wenn Sie noch zwischen mehreren Fernzielen schwanken: [Thailand mit Kindern](/blog/thailand-mit-kindern/) bietet ähnlich viel Abwechslung, die [Malediven mit Kindern](/blog/malediven-mit-kindern/) sind ruhiger und ganz auf Badeurlaub ausgelegt.
 
