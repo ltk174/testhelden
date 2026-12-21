@@ -228,6 +228,11 @@ Regeln aus dem Sheet:
     `**Angebote vergleichen:** [Pauschalreisen nach Kreta mit Flug und Hotel bei sonnenklar.TV](anbieter:…).`,
     spätestens nach 300 Wörtern (Prüfskript); insgesamt mindestens 2 bis 3 Links in verschiedenen passenden
     Abschnitten (Einleitung, z. B. Reisezeit bzw. Empfehlung, Hotel/Buchung bzw. Produktabschnitt)
+  - **Angebotskasten** (Wunsch des Nutzers vom 21.12.2026): Ein Absatz, der mit fettem Text auf „:“ oder „?“
+    beginnt und direkt danach einen `anbieter:`- oder `produkt:`-Link hat, wird automatisch zum Kasten mit Button
+    (`remarkAngebot`, `packages/affiliate/src/angebot.js`); Text nach dem Link erscheint klein darunter. Je Artikel
+    der Absatz unter der Einleitung, bei langen Artikeln höchstens ein weiterer (z. B. Hotel/Buchung). Andere Links
+    bleiben normale Textlinks.
   - Produkte und Anbieter ohne Partnerprogramm dürfen und sollen fair verglichen werden (ohne Link)
 - Mindestens 2 interne Links auf passende Artikel desselben Blogs, Format `/blog/<slug>/`.
 - **Praxis-Notiz** (eigene Erfahrung, je Artikel höchstens eine):
@@ -364,7 +369,7 @@ Neue Regeln gehören ins Prüfskript (`packages/affiliate/src/check.js`) und als
 - **Markdown-Prozessor:** Astro 7; die Integration `affiliate()` setzt den unified-Prozessor aus
   `@astrojs/markdown-remark`, damit die Remark-Plugins laufen. Nicht entfernen und `affiliate()` vor `mdx()` lassen.
 - **Remark-Plugins** (`packages/affiliate/src/`): `remarkFaq`, `remarkPraxisNotiz`, `remarkBewertung` (Siegel und
-  Sterne als Inline-SVG), `remarkAnbieter`
+  Sterne als Inline-SVG), `remarkAngebot` (Angebotskasten mit Button), `remarkAnbieter`
   (`vergleich:` → Tabelle, `anbieter:` → Tracking-Link), `remarkProduktLinks` (`produkt:` →
   `https://www.amazon.de/dp/<ASIN>?tag=<amazonTag>`); alle Affiliate-Links mit `rel="sponsored nofollow noopener"`,
   `data-affiliate="<netzwerk>"` und Sternchen.

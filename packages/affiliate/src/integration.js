@@ -10,6 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { isUnifiedProcessor, unified } from '@astrojs/markdown-remark';
 import { findeBetreiberDatei, ladeAnbieter, ladeProdukte, ladeSiteConfig } from './config.js';
+import remarkAngebot from './angebot.js';
 import remarkBewertung from './bewertung.js';
 import remarkFaq from './faq.js';
 import remarkBildnachweis, { NACHWEISE_PFAD, ladeBildnachweise } from './fotos.js';
@@ -62,13 +63,15 @@ export default function affiliate() {
 					},
 				});
 
-				// FAQ zuerst auslesen (strukturierte Daten), dann Vergleichstabellen, anbieter:- und produkt:-Links einsetzen.
+				// FAQ zuerst auslesen (strukturierte Daten), dann Angebotskästen markieren, Vergleichstabellen, anbieter:- und
+				// produkt:-Links einsetzen.
 				/** @type {any[]} */
 				const plugins = [
 					remarkFaq,
 					remarkPraxisNotiz,
 					[remarkBildnachweis, { nachweise }],
 					[remarkBewertung, { name: site.name }],
+					remarkAngebot,
 					[remarkAnbieter, { anbieter }],
 					[remarkProduktLinks, { produkte, tag: site.amazonTag }],
 				];
