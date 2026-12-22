@@ -151,7 +151,8 @@ Regeln aus dem Sheet:
   Christian Tietze; Lena Bergmann und Jonas Winter) und KMU-Wissen (Lars-Timon Kohrt). Ihre Profiltexte sind auf die
   Themen des jeweiligen Blogs zugeschnitten (Wunsch des Nutzers) und nennen die anderen Blogs nicht.
   Luxus-Familienurlaub: Lena Bergmann (Familienhotels, Resorts, Kinderbetreuung) und Jonas Winter (Fernreisen,
-  Kreuzfahrten, Ferienhäuser, Reisegepäck, Reiseschutz), Profile vom Nutzer am 15.12.2026 freigegeben. Keine erfundenen Erfahrungen oder eigenen Tests in Profilen; Änderungen nur nach Freigabe durch den Nutzer.
+  Kreuzfahrten, Ferienhäuser, Reisegepäck, Reiseschutz), Profile vom Nutzer am 15.12.2026 freigegeben. Tester-Helden: Andreas Beyer zusätzlich GPS-Tracker, Alexander Meissner zusätzlich Nackenkissen
+  (Entscheidung des Nutzers vom 22.12.2026). Keine erfundenen Erfahrungen oder eigenen Tests in Profilen; Änderungen nur nach Freigabe durch den Nutzer.
 - Ich- oder Wir-Erfahrungen eines Autors nur in der Praxis-Notiz (siehe unten).
 
 ## Keyword-Kriterien
@@ -232,7 +233,9 @@ Regeln aus dem Sheet:
     beginnt und direkt danach einen `anbieter:`- oder `produkt:`-Link hat, wird automatisch zum Kasten mit Button
     (`remarkAngebot`, `packages/affiliate/src/angebot.js`); Text nach dem Link erscheint klein darunter. Je Artikel
     der Absatz unter der Einleitung, bei langen Artikeln höchstens ein weiterer (z. B. Hotel/Buchung). Andere Links
-    bleiben normale Textlinks.
+    bleiben normale Textlinks. Ausnahme Empfehlungsliste (Wunsch des Nutzers vom 22.12.2026: Links weit vorne und in
+    Boxen): Listenpunkte im selben Format (`- **Für die meisten:** [Name](produkt:…). Kurzbegründung`) im Abschnitt
+    „Unsere Empfehlung nach Bedarf“ direkt nach dem Kasten erscheinen als Kästen untereinander, ohne Aufzählungszeichen.
   - Produkte und Anbieter ohne Partnerprogramm dürfen und sollen fair verglichen werden (ohne Link)
 - Mindestens 2 interne Links auf passende Artikel desselben Blogs, Format `/blog/<slug>/`.
 - **Praxis-Notiz** (eigene Erfahrung, je Artikel höchstens eine):

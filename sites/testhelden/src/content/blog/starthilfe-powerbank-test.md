@@ -14,6 +14,8 @@ heroAlt: 'Starthilfegerät mit roten Klemmen im Motorraum eines verschneiten Aut
 
 Im aktuellen Test von AUTO BILD (März 2026) schnitt das Dino Kraftpaket 12V-600A mit der Note 1,4 am besten ab, vor der NOCO Boost GB40 mit 1,7. Bei der AUTO ZEITUNG (November 2025) lag eine Starthilfe-Powerbank von Featoo vorn. Beide Tests zeigen dasselbe Problem: Bei Frost bricht die Leistung vieler Geräte ein, deshalb zählt das Kälteergebnis mehr als jede Angabe zum Spitzenstrom.
 
+**Testsieger bei AUTO BILD:** [Dino Kraftpaket 12V-600A bei Amazon ansehen](produkt:dino-kraftpaket-600a). Note 1,4 im Test vom März 2026, gute Ergebnisse auch bei minus 12 Grad.
+
 ## Unsere Empfehlung nach Bedarf
 
 - **Für die meisten Pkw:** [Dino Kraftpaket 12V-600A](produkt:dino-kraftpaket-600a). Testsieger bei AUTO BILD, eines von nur zwei Geräten mit guten Ergebnissen bei minus 12 Grad.

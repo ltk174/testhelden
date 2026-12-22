@@ -14,6 +14,8 @@ heroAlt: 'Graue Haustür mit Video-Türklingel an der Hauswand und Pflanzen am E
 
 Die Stiftung Warentest hat im Oktober 2026 zwölf smarte Türklingeln mit Kamera geprüft (test 11/2026): Acht Modelle sind „gut“, darunter auch ein günstiges, die übrigen reichen bis „ausreichend“. Der größte Unterschied liegt bei den laufenden Kosten: Sieben Klingeln speichern Videos nur in der Cloud und brauchen dafür ein Abo, fünf speichern lokal. Wer kein Abo möchte, sollte deshalb zuerst auf die Speicherung achten.
 
+**Unsere Empfehlung ohne Abo:** [eufy Video Doorbell E340 bei Amazon ansehen](produkt:eufy-e340). Von der Stiftung Warentest geprüft (test 11/2026), speichert Videos laut Anker lokal.
+
 ## Unsere Empfehlung nach Bedarf
 
 Die Einzelnoten der Stiftung Warentest stehen nur im kostenpflichtigen Testbericht. Unsere Empfehlung richtet sich deshalb nach Speicherung, Stromversorgung und Ausstattung laut Hersteller. Alle drei Modelle hat die Stiftung Warentest geprüft, die Aqara-Klingel in der Variante Select, die sich laut Aqara nur durch ein längeres Cloud-Probeabo unterscheidet.

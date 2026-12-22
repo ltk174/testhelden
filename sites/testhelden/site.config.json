@@ -37,11 +37,12 @@
     "andreas-beyer": {
       "name": "Andreas Beyer",
       "foto": "andreas-beyer.jpg",
-      "beschreibung": "Andreas Beyer beschäftigt sich mit Technik für Haus und Auto: smarte Türschlösser, Videotürklingeln, Starthilfe-Powerbanks und praktisches Zubehör. Bei Tester-Helden bereitet er technische Details, Testergebnisse und Herstellerangaben verständlich auf. Sein Fokus liegt darauf, welches Gerät zur eigenen Situation passt, welche Funktionen im Alltag wirklich helfen und wann sich eine höhere Investition lohnt.",
+      "beschreibung": "Andreas Beyer beschäftigt sich mit Technik für Haus und Auto: smarte Türschlösser, Videotürklingeln, Starthilfe-Powerbanks, GPS-Tracker für Hunde und praktisches Zubehör. Bei Tester-Helden bereitet er technische Details, Testergebnisse und Herstellerangaben verständlich auf. Sein Fokus liegt darauf, welches Gerät zur eigenen Situation passt, welche Funktionen im Alltag wirklich helfen und wann sich eine höhere Investition lohnt.",
       "themen": [
         "Smart Home",
         "Sicherheit",
-        "Auto-Zubehör"
+        "Auto-Zubehör",
+        "GPS-Tracker"
       ]
     },
     "timon-berger": {
@@ -58,10 +59,11 @@
     "alexander-meissner": {
       "name": "Alexander Meissner",
       "foto": "alexander-meissner.jpg",
-      "beschreibung": "Alexander Meissner beschäftigt sich mit Training und Regeneration zu Hause. Bei Tester-Helden vergleicht er Massagegeräte für Nacken, Rücken und Füße und erklärt verständlich, worauf es bei Anwendung, Intensität und Bedienung ankommt. Sein Fokus liegt auf Geräten, die zum persönlichen Bedarf, zum Alltag und zum Budget passen.",
+      "beschreibung": "Alexander Meissner beschäftigt sich mit Training und Regeneration zu Hause. Bei Tester-Helden vergleicht er Massagegeräte für Nacken, Rücken und Füße sowie Nackenstützkissen und erklärt verständlich, worauf es bei Anwendung, Intensität und Bedienung ankommt. Sein Fokus liegt auf Geräten, die zum persönlichen Bedarf, zum Alltag und zum Budget passen.",
       "themen": [
         "Massage",
-        "Regeneration"
+        "Regeneration",
+        "Nackenkissen"
       ]
     },
     "christian-tietze": {

@@ -106,5 +106,65 @@
     "asin": "B0CRHS6W72",
     "keywordId": "K-0033",
     "geprueft": "2026-12-11"
+  },
+  "emma-classic-stuetzkissen": {
+    "name": "Emma Classic Stützkissen",
+    "asin": "B0F252GJ3S",
+    "keywordId": "K-0002",
+    "geprueft": "2026-12-22"
+  },
+  "ailigner-kissen": {
+    "name": "aiLigner Nackenkissen",
+    "asin": "B0CGXH97N9",
+    "keywordId": "K-0002",
+    "geprueft": "2026-12-22"
+  },
+  "blackroll-recovery-pillow": {
+    "name": "Blackroll Recovery Pillow",
+    "asin": "B07KCF3LHR",
+    "keywordId": "K-0002",
+    "geprueft": "2026-12-22"
+  },
+  "beatbot-sora-70": {
+    "name": "Beatbot Sora 70",
+    "asin": "B0GJZJDPQS",
+    "keywordId": "K-0003",
+    "geprueft": "2026-12-22"
+  },
+  "aiper-scuba-v3": {
+    "name": "Aiper Scuba V3",
+    "asin": "B0GFVRPQTF",
+    "keywordId": "K-0003",
+    "geprueft": "2026-12-22"
+  },
+  "beatbot-aquasense-x": {
+    "name": "Beatbot AquaSense X",
+    "asin": "B0GK1GPR8N",
+    "keywordId": "K-0003",
+    "geprueft": "2026-12-22"
+  },
+  "tractive-gps-dog": {
+    "name": "Tractive GPS Tracker Hund",
+    "asin": "B0D6Z4L6BW",
+    "keywordId": "K-0001",
+    "geprueft": "2026-12-22"
+  },
+  "tractive-xl": {
+    "name": "Tractive XL GPS Tracker",
+    "asin": "B0G52NY6HZ",
+    "keywordId": "K-0001",
+    "geprueft": "2026-12-22"
+  },
+  "paj-pet-finder-4g": {
+    "name": "PAJ GPS Pet Finder 4G 3.0",
+    "asin": "B0HT4JKQCW",
+    "keywordId": "K-0001",
+    "geprueft": "2026-12-22"
+  },
+  "weenect-dog-xs": {
+    "name": "Weenect Dog XS",
+    "asin": "B0CHRSTX64",
+    "keywordId": "K-0001",
+    "geprueft": "2026-12-22"
   }
 }
