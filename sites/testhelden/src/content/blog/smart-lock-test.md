@@ -14,6 +14,8 @@ heroAlt: 'Helle Haustür mit Schlüssel im Schloss, links nachtblaue Fläche mit
 
 In den Vergleichstests von connect (Ausgabe 02/2026) und PCgo/PC Magazin (Ausgabe 01/2026) liegt das Nuki Smart Lock Pro der 5. Generation mit 96 von 100 Punkten vorn, vor dem Nuki Smart Lock Ultra. Dahinter folgen tedee Lock Pro, Aqara U200, SwitchBot Lock Ultra, tedee Lock GO 2 und Yale Linus L2 dicht beieinander mit 77 bis 81 Punkten. Die wichtigsten Unterschiede liegen nicht in der Note, sondern bei Montage, Fernzugriff und Stromversorgung.
 
+**Unsere Empfehlung bei Amazon:** [Aqara Smart Lock U200 bei Amazon ansehen](produkt:aqara-u200). 80 von 100 Punkten bei connect 02/2026, Fingerabdruck-Keypad im Paket.
+
 ## Unsere Empfehlung nach Bedarf
 
 - **Mit Fingerabdruck-Keypad im Paket:** [Aqara Smart Lock U200](produkt:aqara-u200). 80 von 100 Punkten bei connect, Keypad mit Fingerabdruck im Lieferumfang.

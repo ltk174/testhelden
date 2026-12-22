@@ -14,6 +14,8 @@ heroAlt: 'Strickdecke auf einem Sofa vor einem Kamin im Winterlicht, links nacht
 
 Die beste Heizdecke im aktuellen Test der Stiftung Warentest (test 12/2024) ist die Cosi Home Luxury Heated Throw mit der Note 1,6, knapp vor der Promed KHP-2.3 mit 1,7. Alle neun geprüften Heizdecken zum Zudecken wärmen ordentlich, sie unterscheiden sich aber deutlich bei Aufheizzeit, Temperaturspanne und Waschbarkeit. Welche zu dir passt, hängt davon ab, ob dir schnelle Wärme, viele Stufen oder ein niedriger Stromverbrauch wichtiger ist.
 
+**Testsieger der Stiftung Warentest:** [Cosi Home Heizdecke bei Amazon ansehen](produkt:cosi-home-heizdecke). Note „gut“ (1,6) in test 12/2024, waschbar bei 40 Grad.
+
 ## Unsere Empfehlung nach Bedarf
 
 - **Für die meisten:** [Cosi Home Heizdecke](produkt:cosi-home-heizdecke). Testsieger der Stiftung Warentest mit „gut“ (1,6), laut Testberichten sehr gute Heizfunktion und Sicherheit, waschbar bei 40 Grad.

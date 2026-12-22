@@ -384,6 +384,16 @@ a.angebot-button:focus-visible {
 		display: block;
 	}
 }
+/* Empfehlungsliste: Listenpunkte mit Angebotskasten ohne Aufzählungszeichen, Kästen untereinander. */
+.prose ul:has(> li > .angebotskasten) {
+	padding-left: 0;
+}
+.prose li:has(> .angebotskasten) {
+	list-style: none;
+}
+.prose li > .angebotskasten {
+	margin: 0.75rem 0;
+}
 .angebot-hinweis {
 	display: block;
 	margin-top: 0.6rem;

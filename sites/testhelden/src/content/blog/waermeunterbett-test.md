@@ -14,6 +14,8 @@ heroAlt: 'Helles Schlafzimmer mit weiß bezogenem Bett, links nachtblaue Fläche
 
 Das beste Wärmeunterbett im Test der Stiftung Warentest (test 12/2024) ist das Promed UBS-2.4, gefolgt vom Medisana HU 665, beide mit dem Urteil „gut“. Das Beurer UB 60 heizt zwar gut, kam wegen Schwächen beim Waschen aber nur auf „befriedigend“. Ein Wärmeunterbett braucht laut test.de nur wenige Watt, weil Matratze und Bettdecke die Wärme gut halten.
 
+**Testsieger der Stiftung Warentest:** [Promed Wärmeunterbett UBS-2.4 bei Amazon ansehen](produkt:promed-ubs-2-4). Urteil „gut“ in test 12/2024, niedrigste Stromkosten aller 13 geprüften Modelle.
+
 ## Unsere Empfehlung nach Bedarf
 
 - **Für die meisten:** [Promed Wärmeunterbett UBS-2.4](produkt:promed-ubs-2-4). Testsieger bei den Wärmeunterbetten, laut Testauswertung die niedrigsten Stromkosten aller 13 geprüften Modelle.
