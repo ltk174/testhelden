@@ -108,6 +108,8 @@ Das Recovery Pillow von Blackroll ist laut Hersteller rund 50 × 30 × 11 Zentim
 
 Wer viel auf dem Bauch schläft, kommt mit einem hohen Nackenstützkissen meist schlecht zurecht, weil der Kopf dann nach hinten abknickt. Hier passt eher ein flaches Kissen. Auch wer nachts häufig die Lage wechselt, sollte ein Modell wählen, das in Seiten- und Rückenlage gut abstützt; laut test.de schaffen das nur vier der 14 Kissen. Und wenn du abends frierst und deshalb verkrampft liegst, kann Wärme mehr bringen als ein neues Kissen. Die Ergebnisse der Stiftung Warentest dazu findest du in unserem [Heizdecke Test](/blog/heizdecke-test/).
 
+Ein Kissen stützt den Nacken in der Nacht. Wer tagsüber verspannte Schultern lockern möchte, findet die Testergebnisse zu Massagegeräten in unserem [Nackenmassagegerät Test](/blog/nackenmassagegeraet-test/).
+
 ## Häufige Fragen
 
 ### Welches Nackenkissen ist laut Stiftung Warentest das beste?

@@ -111,6 +111,8 @@ Die Dog XS ist das einzige Modell dieser Auswahl, das in derselben Version im Te
 
 **Stärken:** sehr leicht, für kleine Hunde ab 3 Kilogramm. **Schwächen:** schwächere Testnote, kürzester Akku. **Für wen:** kleine Hunde, für die andere Tracker zu schwer sind. Zum Angebot: [Weenect Dog XS](produkt:weenect-dog-xs).
 
+Hast du auch eine Katze? Für Katzen gelten andere Grenzen bei Gewicht und Halsband; welche Tracker dort passen, steht in unserem Vergleich [GPS-Tracker für Katzen](/blog/gps-tracker-katze/).
+
 ## Für wen ein GPS-Tracker nicht nötig ist
 
 Läuft dein Hund nur an der Leine oder im eingezäunten Garten, brauchst du keinen GPS-Tracker mit Abo. Ein Bluetooth-Tracker kann dann reichen, um ein verlorenes Halsband wiederzufinden; die Stiftung Warentest hat solche Tracker in test 1/2026 separat geprüft. Auch die Kennzeichnung mit Chip und die Registrierung bei einem Haustierregister ersetzt ein Tracker nicht: Findet jemand deinen Hund, hilft der Chip beim Tierarzt, der Tracker nur dir. Wer zu Hause zusätzlich die Haustür absichern möchte, findet die Ergebnisse zu Nachrüst-Schlössern in unserem [Smart Lock Test](/blog/smart-lock-test/).
