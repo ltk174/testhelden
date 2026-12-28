@@ -166,5 +166,77 @@
     "asin": "B0CHRSTX64",
     "keywordId": "K-0001",
     "geprueft": "2026-12-22"
+  },
+  "tractive-cat-mini": {
+    "name": "Tractive GPS Tracker Katze Mini",
+    "asin": "B0GKGDZ726",
+    "keywordId": "K-0007",
+    "geprueft": "2026-12-28"
+  },
+  "weenect-cat-xs": {
+    "name": "Weenect Cat XS",
+    "asin": "B0CHMZCYZC",
+    "keywordId": "K-0007",
+    "geprueft": "2026-12-28"
+  },
+  "pawfit-lite-katze": {
+    "name": "Pawfit Lite für Katzen",
+    "asin": "B0F1TY598T",
+    "keywordId": "K-0007",
+    "geprueft": "2026-12-28"
+  },
+  "paj-cat-mini": {
+    "name": "PAJ GPS PET Finder 4G Mini für Katzen",
+    "asin": "B0HBCGS7BX",
+    "keywordId": "K-0007",
+    "geprueft": "2026-12-28"
+  },
+  "beurer-fm-90": {
+    "name": "Beurer FM 90",
+    "asin": "B089MXKW59",
+    "keywordId": "K-0010",
+    "geprueft": "2026-12-28"
+  },
+  "medisana-fm-885": {
+    "name": "Medisana FM 885",
+    "asin": "B079WXD7CP",
+    "keywordId": "K-0010",
+    "geprueft": "2026-12-28"
+  },
+  "beurer-fm-70": {
+    "name": "Beurer FM 70",
+    "asin": "B0BKQJVWC7",
+    "keywordId": "K-0010",
+    "geprueft": "2026-12-28"
+  },
+  "bob-and-brad-lite": {
+    "name": "Bob and Brad Lite",
+    "asin": "B0BYNQ5PCJ",
+    "keywordId": "K-0010",
+    "geprueft": "2026-12-28"
+  },
+  "beurer-fm-60": {
+    "name": "Beurer FM 60",
+    "asin": "B008UHA58M",
+    "keywordId": "K-0010",
+    "geprueft": "2026-12-28"
+  },
+  "beurer-mg-153": {
+    "name": "Beurer MG 153",
+    "asin": "B084287S3X",
+    "keywordId": "K-0014",
+    "geprueft": "2026-12-28"
+  },
+  "donnerberg-nackenmassagegeraet": {
+    "name": "Donnerberg Nackenmassagegerät",
+    "asin": "B017RJW8OW",
+    "keywordId": "K-0014",
+    "geprueft": "2026-12-28"
+  },
+  "beurer-mg-154": {
+    "name": "Beurer MG 154",
+    "asin": "B0DP4CQRX8",
+    "keywordId": "K-0014",
+    "geprueft": "2026-12-28"
   }
 }
